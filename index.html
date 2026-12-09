@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercado contra Estado</title>
+<meta name="claude:search" content="Guía de estudio interactiva, con citas y páginas, para el comentario de un fragmento de Antonio García-Trevijano sobre la autodeterminación y la economía política. Incluye resumen, estructura en seis partes, argumento formalizado en lógica, glosario de 27 conceptos, esquema de trece eras con grupos sociales, energía, moneda y sistema político, panel de funciones del Estado, exposición axiomática de la ortodoxia liberal, Pigou, Keynes y Friedman con notación, datos macroeconómicos, puntualizaciones, preguntas e índice onomástico con enlaces a la Wikipedia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE estudio académico, tono de semanario serio
+   IDEA página de análisis de un semanario: tesis arriba, gráfico grande, paneles separados por filetes
+   PICTURE un esquema por eras: Estado y mercado con pesos independientes, la sociedad debajo, pactos como líneas y la libertad política en una banda
+   COLOUR blanco, tinta, rojo #e3120b para el mercado, pizarra #2e6f8e para el Estado, paneles #e3ecf0
+   TYPE Source Serif 4 para titulares + Inter para texto
+   LAYOUT portátil: titular a todo ancho, esquema grande con ficha de la era al lado; móvil: titular, esquema, selector, ficha */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef0);--mute:light-dark(#545c62,#a3b3bb);--red:light-dark(#c8102e,#ff6b60);--slf:#2e6f8e;--redf:light-dark(#c8102e,#b3261e);--gf:light-dark(#4a5258,#3a4b54);--b2:light-dark(#f4f7f9,#152027);--toc-h:52px;--sl:light-dark(#2e6f8e,#6fb3d4);--pan:light-dark(#e3ecf0,#18262d);--rule:light-dark(#121212,#3a4b54);--soft:light-dark(#c9d6dc,#2a3a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 .8em;max-width:54rem}
+p,dd,.crit li,ol.chain li,.tv,.pair>div{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.wrap>h2{max-width:54rem}
+.in{margin-top:12px}
+h2 .sn{color:var(--mute);margin-right:.4em;font-variant-numeric:tabular-nums}
+a{color:var(--sl)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.fig{position:relative}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font-family:Inter,system-ui,sans-serif}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
+.note{font-size:14px;color:var(--mute)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.k-e{color:var(--sl);font-weight:600}.k-m{color:var(--red);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-top:6px solid var(--ink)}
+.tab{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:4px 10px;margin-bottom:18px}
+.top h1{font-size:clamp(32px,4.6vw,50px);font-weight:700;max-width:54rem}
+.lede{font-size:18px;margin-top:14px;text-align:left}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"eras eras" "fig card";align-items:start;gap:14px clamp(20px,3vw,40px);margin-top:22px;border-top:1px solid var(--rule);padding-top:18px}
+.card{container-type:inline-size}
+@container (max-width:420px){.ctl{grid-template-columns:minmax(0,1fr)}}
+.heras{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.heras .nav{margin:0}
+.heras .cnt{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;min-width:3.5em}
+@media(min-width:1181px){.hfig{position:sticky;top:calc(var(--toc-h) + 12px)}}
+@media(max-width:1180px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"eras" "fig" "card"}}
+.abs{border-top:2px solid var(--ink);padding-top:10px;margin-top:22px;max-width:54rem}
+.abs b{display:block;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:19px;margin-bottom:4px}
+.toc{background:var(--bg);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.toc .wrap{display:flex;gap:4px 20px;white-space:nowrap;overflow-x:auto;scrollbar-width:none;align-items:center}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc a{flex:none}
+.toc .gap{flex:none;width:1px;align-self:stretch;margin:12px 4px;background:var(--soft)}
+.toc a[aria-current=true]{border-bottom-color:var(--ink)}
+.toc a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:12px 0;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
+.toc a:hover,.toc a:focus-visible{border-bottom-color:var(--ink)}
+@media(min-width:900px){.toc{position:sticky;top:0;z-index:5}html{scroll-padding-top:60px}}
+.blk{background:light-dark(#121212,#1d2c34);color:light-dark(#fff,var(--ink));padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.blk .wrap{display:flex;gap:18px;align-items:baseline}
+.blk .bn{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:clamp(40px,5vw,60px);font-weight:700;line-height:.9}
+.blk h2{color:inherit}
+.blk p{margin:6px 0 0;color:inherit;opacity:.85}
+.alt{background:var(--b2)}
+.hfig{grid-area:fig}.card{grid-area:card}.heras{grid-area:eras}
+#bal{min-height:440px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.leg i{display:inline-block;width:22px;height:0;border-top:2.5px solid var(--ink);vertical-align:middle;margin-right:6px}
+.leg i.c{border-top:2.5px dashed var(--red)}
+.leg i.s{width:14px;height:12px;border:1.5px dashed var(--mute);border-top-width:1.5px}
+.leg svg{vertical-align:middle;margin-right:6px}
+.leg .res2{flex-basis:100%;color:var(--ink)}
+.eras{display:flex;flex-wrap:wrap;gap:6px}
+.eras button{border:1px solid var(--soft);background:var(--bg);color:var(--ink);padding:8px 12px;min-height:44px;font-size:14px;border-radius:2px}
+.eras button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.eras button:hover{border-color:var(--ink)}
+.nav{display:flex;gap:8px;align-items:center}
+.nav button{border:1px solid var(--ink);background:none;color:var(--ink);min-width:44px;min-height:44px;font-size:18px}
+.card{background:var(--pan);padding:22px 22px 14px;align-self:stretch}
+.card .yr{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:15px;color:var(--mute)}
+.card h3{font-size:26px;margin:4px 0 12px}
+.ctl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;border-top:1px solid var(--soft);padding:10px 0;font-size:15px;margin:0}
+.ctl dt{font-weight:600}
+.ctl dd{margin:0}
+.sq{display:inline-flex;gap:3px;vertical-align:middle;margin:0 16px 0 8px}
+.sq b{width:11px;height:11px;border:1.5px solid currentColor;display:inline-block}
+.sq b.f{background:currentColor}
+.who{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;margin-right:6px;color:#fff;border-radius:2px;white-space:nowrap}
+.hist{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.hist::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mute);margin-right:6px}
+.who.E{background:var(--slf)}.who.M{background:var(--redf)}.who.S{background:var(--gf)}.who.N{background:none;color:var(--mute);border:1px dashed var(--mute)}
+@media(max-width:820px){#bal{min-height:420px}}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <span class="tab">Guía de estudio · pp. 125–158</span>
+  <h1>Trevijano contra la autodeterminación: la nación, el mercado y el Estado</h1>
+  <p class="lede">Comentario de un fragmento de Antonio García-Trevijano sobre la autodeterminación de Cataluña y el País Vasco y sobre las causas económicas y políticas de la crisis de la conciencia nacional española.</p>
+  <div class="abs"><b>Resumen</b><p>El fragmento (pp. 125–158) pertenece a la primera parte de un libro de Antonio García-Trevijano (1927–2018), jurista y promotor de la Junta Democrática de España. La mención de doce años de política monetarista (p. 148) sitúa su redacción hacia 1994. Su tema es la autodeterminación de Cataluña y el País Vasco y, en particular, la crisis de la conciencia nacional que lleva a muchos jóvenes no nacionalistas a aceptarla.</p><p style="margin:0">La tesis tiene tres partes. En primer lugar, las naciones no nacen del ejercicio de un derecho ni de un contrato, sino de condiciones heredadas involuntariamente (pp. 126 y 136). En segundo lugar, la aceptación de la autodeterminación es un síntoma de la crisis de la conciencia nacional, que tiene una causa económica, el nuevo triunfo del mercado sobre el Estado nacional que culmina en Maastricht (p. 129), y una causa política decisiva, el consenso oligárquico de la transición (p. 147). En tercer lugar, solo una democracia política, con separación de poderes y sistema mayoritario, frenaría a la vez el separatismo y el centralismo (pp. 150 y 158). La causa económica se expone en un excurso de historia y economía política (pp. 127–136) que ocupa el centro del fragmento.</p></div>
+ </div>
+</header>
+<nav class="toc" aria-label="Secciones"><div class="wrap"><a href="#estructura">1.1 Estructura</a><a href="#argumento">1.2 Argumento</a><a href="#glosario">1.3 Glosario</a><span class="gap" aria-hidden="true"></span><a href="#esquema">2.1 Eras</a><a href="#palancas">2.2 Funciones del Estado</a><a href="#doctrinas">2.3 Doctrinas</a><a href="#golpes">2.4 Crisis</a><span class="gap" aria-hidden="true"></span><a href="#espana">3.1 España</a><a href="#debates">3.2 Debates</a><a href="#datos">3.3 Datos</a><a href="#criticas">3.4 Puntualizaciones</a><a href="#preguntas">3.5 Preguntas</a><span class="gap" aria-hidden="true"></span><a href="#indice">Índice onomástico</a></div></nav>
+<div class="blk"><div class="wrap"><span class="bn">1</span><div><h2>Lectura del texto</h2><p>El fragmento une una tesis filosófica sobre la naturaleza de la nación con un diagnóstico histórico de su crisis en España. La estructura, el argumento y el vocabulario muestran cómo se articulan ambas partes.</p></div></div></div>
+
+<style>
+.parts{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 clamp(20px,3vw,40px)}
+.parts li{border-top:1px solid var(--rule);padding:12px 0 14px;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:6px 10px}
+.parts .rn{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-weight:700;font-size:22px;color:var(--ink);line-height:1.1}
+.parts h3{font-size:18px;margin:0 0 2px}
+.parts .pg{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+.parts p{font-size:15px;margin:0}
+.ctx{background:var(--pan);padding:20px;margin-top:22px}
+.ctx table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px}
+.ctx td,.ctx th{border-top:1px solid var(--soft);padding:7px 8px 7px 0;text-align:left;vertical-align:top}
+.ctx th{font-size:13px;color:var(--mute);font-weight:600}
+.ctx td.n{white-space:nowrap}
+</style>
+<section class="band" id="estructura" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">1.1</span>Estructura del fragmento</h2>
+  <p class="in">El fragmento consta de seis partes. La primera plantea la cuestión de la autodeterminación; la segunda, un excurso histórico y económico, explica el debilitamiento del Estado nacional; las tres siguientes trasladan ese diagnóstico a la teoría de la nación y a la España de la transición, y la última propone un remedio institucional.</p>
+  <ol class="parts">
+   <li><span class="rn">I</span><div><h3>Planteamiento</h3><span class="pg">pp. 125–127</span><p>Trevijano interpela a los jóvenes no nacionalistas que aceptan la autodeterminación como un derecho democrático. Atribuye la oposición nacionalista al Estado no a una cuestión de derecho, sino a la «estadolatría», el culto al Estado propio que alimenta la ambición de poder de ciertos sectores profesionales. Distingue el separatismo de la libertad de residencia y sostiene que el terrorismo nace de la falta de libertad de expresión para las ideas separatistas. Por último, compara la filiación política con la filiación natural: ninguna de las dos se elige.</p></div></li>
+   <li><span class="rn">II</span><div><h3>Excurso histórico y económico</h3><span class="pg">pp. 127–136</span><p>La familia y el Estado aparecen como hallazgos culturales: el Estado nace con el regadío y la moneda, y es él quien engendra la familia, al contrario de lo que suponía Aristóteles (p. 128). Sigue la historia de la lucha del mercado contra el Estado hasta Maastricht, la función de la posmodernidad y el consenso español.</p></div></li>
+   <li><span class="rn">III</span><div><h3>Nación, pasiones colectivas y Estado moderno</h3><span class="pg">pp. 136–141</span><p>Las naciones no son productos jurídicos ni contratos. El texto critica la «hipóstasis personalista de la nación», es decir, el hábito de tratar a la nación como si fuera una persona, y propone una filosofía política que sea una terapia de las pasiones colectivas, en especial de la nacionalista. Explica el Estado moderno como un equilibrio entre tendencias particularistas y universalistas. También invoca a Michelet para afirmar que alsacianos, bretones y vascos franceses tomaron la iniciativa de la federación revolucionaria (p. 140).</p></div></li>
+   <li><span class="rn">IV</span><div><h3>España: dictadura, transición y consenso</h3><span class="pg">pp. 141–149</span><p>La Guerra Civil y la dictadura alteran el conflicto de clases y de nacionalidades. Los nacionalismos, el Partido Socialista y, sobre todo, los renegados del franquismo pactan un consenso que entierra la tradición liberal española. El resultado es una conciencia «anacional» en los jóvenes y un «patriotismo constitucional» vacío, hasta convertir España en «la mera expresión geográfica de un país» (p. 143).</p></div></li>
+   <li><span class="rn">V</span><div><h3>Diagnóstico: posmodernidad y democracia cultural</h3><span class="pg">pp. 149–156</span><p>Según Trevijano, las reformas necesarias serían el sistema mayoritario a doble vuelta y la separación de poderes, pero nadie las plantea porque lo impiden los intereses enquistados en las autonomías. La posmodernidad iguala todas las culturas, impide definir una mayoría social y sustituye la democracia política por una democracia cultural. El Estado cede esa democracia cultural a las autonomías, y el nacionalismo periférico encuentra en ellas «campo abonado» (p. 156).</p></div></li>
+   <li><span class="rn">VI</span><div><h3>Conclusión: parasitismo y remedio</h3><span class="pg">pp. 157–158</span><p>Trevijano aclara que no equipara nacionalismo y fascismo. Distingue dos alternativas de justicia, el interés nacional en un Estado mínimo y la justicia mínima de Rawls, y define los nacionalismos del Estado de partidos como oposiciones que viven parasitariamente del Estado al que se oponen. El remedio es la democracia política, que combinaría la institución representativa en el poder legislativo con la institución gubernativa en el poder ejecutivo. El fragmento cierra la primera parte del libro y anuncia una segunda, dedicada «a la génesis y a las pasiones básicas del Estado de partidos» (p. 157).</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.arg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:22px;align-items:start}
+.steps{list-style:none;margin:0;padding:0}
+.steps button{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--soft);color:var(--ink);padding:11px 0;min-height:44px;font-size:15px}
+.steps .nn{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-weight:700;font-size:20px;color:var(--mute);line-height:1.1}
+.steps .pg{font-size:13px;color:var(--mute);white-space:nowrap}
+.steps button[aria-pressed=true] .nn{color:var(--ink)}
+.steps button[aria-pressed=true]{background:var(--pan);padding-inline:8px}
+.steps b{display:block;font-weight:600}
+.qp{background:var(--pan);padding:22px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto}
+@media(min-width:900px){.qp{top:calc(var(--toc-h) + 16px);max-height:calc(100vh - var(--toc-h) - 32px)}}
+.qp blockquote{margin:8px 0 14px;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:20px;line-height:1.4;border-left:3px solid var(--ink);padding-left:14px}
+.qp .src{font-size:13px;color:var(--mute);margin-top:-8px;margin-bottom:12px}
+@media(max-width:820px){.arg{grid-template-columns:minmax(0,1fr)}.qp{position:static;margin:4px 0 10px}}
+.fm{border-top:1px solid var(--rule);margin-top:16px;padding-top:10px}
+.fm h4{margin:0 0 6px;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:17px}
+.fd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;font-size:13px;margin:0 0 8px}
+.fd div{display:contents}
+.fd dt{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-style:italic;white-space:nowrap}
+.fd dd{margin:0;color:var(--mute);text-align:left}
+.fl{list-style:none;margin:0;padding:0}
+.fl li{border-top:1px solid var(--soft);padding:6px 0;text-align:left}
+.fx{display:block;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:18px;overflow-x:auto;white-space:nowrap}
+.fg{display:block;font-size:14px;color:var(--mute)}
+.fv{font-size:14px;margin:8px 0 0;padding-top:8px;border-top:1px solid var(--soft)}
+</style>
+<section class="band" id="argumento" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">1.2</span>Argumento y formalización</h2>
+  <p class="in">Las seis partes sostienen un único argumento, que va de una tesis sobre la naturaleza de la nación a un remedio institucional. El excurso económico ocupa en él un lugar instrumental: explica por qué la base nacional del Estado se erosiona a la vez desde dentro, por las autonomías, y desde fuera, por Maastricht. La formalización de cada paso, en lógica de enunciados o de predicados, hace explícitas sus premisas y distingue las inferencias válidas de las analogías, las generalizaciones históricas y los entimemas, es decir, los razonamientos a los que les falta una premisa.</p>
+  <p class="note">Notación: ¬ (no), ∧ (y), ∨ (o), → (si…, entonces), ↔ (si y solo si), ∀x (para todo x), ∃x (existe al menos un x), ⊢ (luego), ≈ (es análogo a).</p>
+  <div class="arg">
+   <ol class="steps" id="steps"></ol>
+   <div class="qp" id="qp"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.glo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 clamp(20px,3vw,40px);margin-top:18px}
+.glo div{border-top:1px solid var(--rule);padding:12px 0 14px}
+.glo dt{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-weight:700;font-size:19px}
+.glo dd{margin:4px 0 0;font-size:15px}
+.glo q{display:block;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:16px;border-left:3px solid var(--rule);padding-left:10px;margin-top:6px;quotes:"«" "»"}
+.glo .pg{font-size:13px;color:var(--mute)}
+.gh{font-size:17px;margin:20px 0 0;color:var(--mute);font-weight:600}
+</style>
+<section class="band" id="glosario" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">1.3</span>Glosario</h2>
+  <p class="in">El argumento descansa en conceptos que Trevijano usa con un sentido propio, a menudo distinto del habitual en la ciencia política. Cada definición va acompañada del pasaje en que se apoya. Los conceptos económicos se definen en la sección 2.3.</p>
+  <details class="ecog"><summary>Conceptos políticos y culturales (27)</summary>
+  <h3 class="gh">Nación y nacionalismo</h3>
+  <dl class="glo">
+   <div><dt>Nación</dt><dd>Para Trevijano, la nación es un hecho de existencia colectiva que se hereda sin elegirlo, y no el resultado de una decisión. Por eso ninguna mayoría puede alterarla sin recurrir a la fuerza.<q>la cuestión nacional, como puro hecho de existencia colectiva, no depende de la voluntad de las personas</q><span class="pg">p. 126</span></dd></div>
+   <div><dt>Nacionalidad</dt><dd>En la Constitución de 1978, el término designa a las comunidades con identidad histórica propia dentro de la Nación española. Trevijano lo escribe entre comillas, señal de que no admite que esas comunidades sean naciones.<q>de fuera de una «nacionalidad» que sin ser nacionalistas no se oponen a la autodeterminación</q><span class="pg">p. 125</span></dd></div>
+   <div><dt>Autodeterminación</dt><dd>Es el supuesto derecho de un pueblo a decidir su estatuto político, incluida la separación del Estado al que pertenece. Trevijano niega que sea un derecho democrático y discute a quienes lo aceptan como tal.<q>porque creen que se trata de un derecho democrático que no se puede negar a ningún pueblo</q><span class="pg">p. 125, como creencia que se rechaza</span></dd></div>
+   <div><dt>Separatismo y libertad de residencia</dt><dd>El separatismo invoca un derecho colectivo de las nacionalidades a separarse; la libertad de residencia es el derecho individual a vivir donde y con quien se quiera. Según Trevijano, los jóvenes no nacionalistas confunden ambas cuestiones.<q>la cuestión del separatismo nacionalista, como supuesto derecho natural de las nacionalidades lingüísticas, y la cuestión de la libertad de residencia, como derecho humano de la persona individual</q><span class="pg">p. 126</span></dd></div>
+   <div><dt>Conciencia nacional</dt><dd>Es la percepción compartida de pertenecer a una nación. Su falta explica, según Trevijano, que los no nacionalistas acepten la autodeterminación, y resulta más difícil de comprender que el nacionalismo, cuya naturaleza es pasional.<q>la falta de conciencia nacional de los que, sin ser nacionalistas, admiten de buena o mala gana la autodeterminación</q><span class="pg">p. 125</span></dd></div>
+   <div><dt>Conciencia anacional y conciencia posnacional</dt><dd>Son las dos formas que adopta, tras la transición, la pérdida de la conciencia nacional: la anacional, cosmopolita y vacía, en los jóvenes; la posnacional, oportunista, en los adultos que desean olvidar su nacionalismo franquista.<q>una pobre conciencia anacional en los jóvenes y una mala conciencia de oportunismo posnacional en los adultos</q><span class="pg">p. 143</span></dd></div>
+   <div><dt>Estadolatría</dt><dd>Es la pasión por el Estado propio que, según Trevijano, explica la oposición nacionalista mejor que cualquier argumento jurídico.<q>la pasión de una estadolatría que alimenta la ambición de poder en determinados sectores profesionales</q><span class="pg">p. 125</span></dd></div>
+   <div><dt>Hipóstasis de la nación</dt><dd>En filosofía, hipostasiar es tratar una abstracción como si fuera una realidad sustancial. Aquí consiste en hablar de la nación como si fuera una persona, con alma y voluntad propias, un uso que Trevijano no considera políticamente inocente.<q>La hipóstasis personalista de la nación no fue inocente desde luego con las monarquías absolutas o estamentales</q><span class="pg">p. 137</span></dd></div>
+   <div><dt>Filiación política</dt><dd>Es la pertenencia a una comunidad estatal que el individuo recibe sin elegirla, igual que su filiación natural, y que lo protege.<q>Desde entonces, la filiación política a una sociedad estatal ha sido condición de supervivencia.</q><span class="pg">p. 128</span></dd></div>
+   <div><dt>Subnacionalismos</dt><dd>Son los nacionalismos periféricos, que se definen por su oposición al Estado nacional y que por eso no pueden vivir sin él.<q>subnacionalismos, esencialmente opositores al Estado nacional, y por tanto incapaces de vivir sin él</q><span class="pg">pp. 145–146</span></dd></div>
+   <div><dt>Nación cultural y nación política</dt><dd>La nación cultural se define por rasgos privados, como la lengua o las costumbres; la nación política, por su organización pública en un Estado soberano. Según Trevijano, el nacionalismo catalán se define en términos culturales mientras está en la oposición, y pasaría a definirse en términos políticos si alcanzara la independencia.<q>define la nación en términos privados, o sea, culturales, y sitúa la presoberanía en la sociedad civil de Cataluña</q><span class="pg">p. 158</span></dd></div>
+   <div><dt>Patriotismo constitucional</dt><dd>Es la lealtad política a los principios de una constitución democrática más que a una identidad étnica o cultural. El término procede de Dolf Sternberger (1979), y Jürgen Habermas lo difundió en 1986 para defender que Alemania debía asumir la memoria de Auschwitz. Trevijano le atribuye la intención contraria: eludir ese pasado.<q>ese “patriotismo constitucional” que los alemanes tuvieron que inventarse para no tener que asumir el pasado nacionalista del holocausto hitleriano</q><span class="pg">p. 143</span></dd></div>
+  </dl>
+  <h3 class="gh">Régimen político</h3>
+  <dl class="glo">
+   <div><dt>Estado moderno</dt><dd>Es la forma política que, desde el Renacimiento, integra comunidades regionales en un equilibrio estable entre tendencias particularistas y universalistas.<q>mediante su integración en un nuevo producto histórico: el Estado moderno</q><span class="pg">p. 139</span></dd></div>
+   <div><dt>Soberanía</dt><dd>Es el poder supremo del Estado sobre su territorio. En el texto, su expansión frente a los particularismos regionales define la historia del Estado moderno, y la oposición de los nuevos nacionalismos renueva la de los antiguos fueros señoriales.<q>La expansión de la soberanía estatal de los monarcas se vio contenida por otros estados exteriores y por la oposición de los estamentos nacionales interiores.</q><span class="pg">p. 139</span></dd></div>
+   <div><dt>Libertad política y libertades civiles</dt><dd>La libertad política es la capacidad de los ciudadanos de decidir sobre el poder del Estado; las libertades civiles son derechos individuales en la vida privada. Para Trevijano, el consenso concedió las segundas para negar la primera. La distinción recuerda la de Benjamin Constant entre la libertad de los antiguos y la de los modernos (1819).<q>la libertad (política) fue sacrificada en el consenso de la transición a las libertades (civiles)</q><span class="pg">p. 152; véase también la p. 133</span></dd></div>
+   <div><dt>Democracia formal</dt><dd>Es la democracia como forma de gobierno, con representación de los electores y separación de poderes. Trevijano usa la expresión en sentido positivo, al contrario que la tradición marxista, que oponía la democracia formal a la democracia «real».<q>por qué no hay en la sociedad política una democracia formal</q><span class="pg">p. 148</span></dd></div>
+   <div><dt>Democracia política y democracia social</dt><dd>La primera es vertical y afecta a la forma del poder; la segunda es horizontal y afecta a las relaciones sociales. El texto niega que la segunda pueda alcanzarse sin la primera.<q>la democracia social (horizontal) puede alcanzarse sin democracia política (vertical)</q><span class="pg">pp. 150–151, como creencia que se rechaza</span></dd></div>
+   <div><dt>Sistema mayoritario y separación de poderes</dt><dd>Son las dos reformas institucionales que Trevijano propone: el sistema mayoritario uninominal a doble vuelta, en lugar de las listas de partido, y la separación entre el poder legislativo y el ejecutivo, que exige un régimen presidencialista compatible incluso con la Monarquía.<q>introducir el sistema mayoritario uninominal a doble vuelta y eliminar el sistema antidemocrático de las listas cerradas o abiertas de partido</q><span class="pg">p. 150</span></dd></div>
+   <div><dt>Estado de partidos</dt><dd>Es el régimen en que los partidos monopolizan la representación y el acceso al poder. Para Trevijano no es una democracia, sino una oligarquía sin correspondencia con la sociedad civil. El gobierno de partidos es anterior a 1945, y ya lo criticaron Ostrogorski y Michels; la novedad de la posguerra es su reconocimiento constitucional, por ejemplo en la Ley Fundamental alemana o en el artículo 6 de la Constitución española.<q>Un régimen de poder político en el Estado donde prosperan con naturalidad todas las ambiciones organizadas.</q><span class="pg">p. 157; véase también la p. 155</span></dd></div>
+   <div><dt>Oligarquía de partidos</dt><dd>Es la expresión con que Trevijano designa el régimen nacido de la transición: el gobierno de los dirigentes de los partidos, que no responde ante la sociedad civil. La opone a la democracia.<q>una nueva transición de la oligarquía de partidos a la democracia</q><span class="pg">p. 150</span></dd></div>
+   <div><dt>Consenso</dt><dd>Designa el método político de la transición. Para Trevijano no es un procedimiento conciliador, sino una forma oligárquica de luchar por el poder repartiéndolo entre los competidores.<q>La forma característica de todas las oligarquías.</q><span class="pg">p. 147; en la p. 156, «la participación de todos en el abuso y la corrupción»</span></dd></div>
+   <div><dt>Parasitismo</dt><dd>Es el rasgo que, según Trevijano, define a los nacionalismos del Estado de partidos: viven del Estado al que se oponen y, cuando su debilidad amenaza el equilibrio, lo apoyan.<q>oposiciones que necesitan vivir parasitariamente, por ambición de poder, en el seno del Estado al que se oponen</q><span class="pg">p. 158</span></dd></div>
+   <div><dt>Interés nacional</dt><dd>Es el criterio de justicia de los partidos nacionalistas no fascistas. Trevijano lo considera tan difícil de conocer como la voluntad general de Rousseau y advierte de que tiende al Estado total.<q>La idea del interés nacional, tan difícil de conocer como la voluntad general de Rousseau, tiende a un Estado total</q><span class="pg">p. 157</span></dd></div>
+  </dl>
+  <h3 class="gh">Cultura y sociedad</h3>
+  <dl class="glo">
+   <div><dt>Posmodernidad</dt><dd>En el uso de Trevijano, es la corriente cultural que iguala el valor de todas las expresiones y fragmenta la cultura en una infinidad de culturas. Su función política, según el texto, es ocultar la falta de democracia política.<q>La demagogia cultural de la posmodernidad tiene como finalidad hacer que pase desapercibida la ausencia de democracia política o hacerla indeseable.</q><span class="pg">p. 151</span></dd></div>
+   <div><dt>Democracia cultural</dt><dd>Es la equiparación de cualquier producción cultural con la obra artística, intelectual o científica. Según Trevijano, esa igualación disuelve las mayorías sociales y deja a las mayorías políticas sin razón social.<q>Esta democratización de la cultura pulveriza la misma noción de mayorías sociales</q><span class="pg">p. 154</span></dd></div>
+   <div><dt>Interés general y mayoría social</dt><dd>El interés general es el de la mayoría social. Sin mayorías sociales homogéneas, sostiene Trevijano, ese interés no puede conocerse, y la mayoría electoral solo representa un conglomerado accidental de minorías.<q>la democratización de la cultura impide saber dónde está el interés general, el interés de la mayoría</q><span class="pg">p. 155</span></dd></div>
+   <div><dt>Autosistema</dt><dd>Es el sistema político que ya no representa a mayorías sociales y se alimenta de sí mismo, mientras cede la democracia cultural a las autonomías.<q>El sistema político se ha transformado en autosistema. Vive y se alimenta de sí mismo.</q><span class="pg">p. 156</span></dd></div>
+  </dl>
+  </details>
+ </div>
+</section>
+
+
+<div class="blk"><div class="wrap"><span class="bn">2</span><div><h2>El excurso de economía política</h2><p>Para explicar por qué se ha debilitado la base nacional del Estado, Trevijano intercala en las pp. 127–136 una historia de la lucha entre el mercado y el Estado, desde los imperios fluviales hasta Maastricht.</p></div></div></div>
+<section class="band alt" id="esquema">
+ <div class="wrap">
+  <h2><span class="sn">2.1</span>Las eras del Estado y del mercado</h2>
+  <p class="in">El excurso descansa en un supuesto materialista que Trevijano formula así: <b>«la nueva distribución de la riqueza produjo una nueva distribución del poder»</b> (p. 129). La riqueza depende, a su vez, de quién controla la energía y la moneda. Cada era se caracteriza, por tanto, por los grupos sociales que ocupan el <span class="k-e">Estado</span>, el <span class="k-m">mercado</span> y la sociedad, por los pactos que los unen y por su sistema político. La etiqueta «Dato histórico» señala la información que no procede del texto.</p>
+  <div class="hero">
+   <div class="hfig">
+    <div class="fig" id="bal" role="img" aria-label="Esquema de la era seleccionada: grupos sociales en el Estado, el mercado y la sociedad, con sus pactos y el sistema político"><svg id="balsvg"></svg></div>
+    <div class="leg" id="leg"></div>
+    <p class="note" style="margin-top:8px">Las eras siguen un orden cronológico aproximado, sin escala temporal. Los cuadros de 0 a 3 indican el peso que Trevijano atribuye al Estado y al mercado en cada era, no el tamaño real del sector público.</p>
+   </div>
+   <aside class="card" id="card"></aside>
+   <div class="heras"><div class="nav"><button id="prev" aria-label="Era anterior">←</button><button id="next" aria-label="Era siguiente">→</button><span class="cnt" id="cnt"></span></div><div class="eras" id="eras" role="group" aria-label="Eras"></div><p class="sr-only" id="live" aria-live="polite"></p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.lv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"lev fig" "lev mod";gap:18px clamp(20px,3vw,40px);margin-top:22px;align-items:start}
+.levs{grid-area:lev}.lvfig{grid-area:fig}.mods{grid-area:mod}
+#lfig{min-height:380px;background:var(--pan)}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px;align-items:center}
+.pre button{border:1px solid var(--ink);background:none;color:var(--ink);padding:8px 12px;min-height:44px;font-size:14px;border-radius:2px}
+.pre button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;border-top:1px solid var(--soft);padding:10px 0;align-items:center}
+.lev .nm{font-weight:600}
+.lev .ds{grid-column:1/-1;font-size:14px;color:var(--mute);margin:0}
+.lev cite,.mrow cite{font-style:normal;white-space:nowrap;color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:2px}
+.seg button{border:0;background:var(--bg);color:var(--ink);min-height:44px;padding:0 12px;font-size:14px}
+.seg button+button{border-left:1px solid var(--ink)}
+.seg button.e[aria-pressed=true]{background:var(--slf);color:#fff}
+.seg button.m[aria-pressed=true]{background:var(--redf);color:#fff}
+.now{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:26px;font-weight:700;line-height:1.1;margin:4px 0 6px}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 5.5em;gap:4px 12px;border-top:1px solid var(--soft);padding:9px 0;font-size:15px}
+.mrow .mb{grid-column:1/-1;height:8px;background:var(--pan)}
+.mrow .mb i{display:block;height:100%;background:var(--mute)}
+.mrow.ok .mb i{background:var(--ink)}
+.mrow .ct{text-align:right;white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums}
+.mrow p{grid-column:1/-1;margin:2px 0 0;font-size:14px}
+.mrow .miss{grid-column:1/-1;font-size:13px;color:var(--mute)}
+@media(max-width:820px){.lv{grid-template-columns:minmax(0,1fr);grid-template-areas:"fig" "lev" "mod"}}
+</style>
+<section class="band alt" id="palancas" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">2.2</span>Las funciones económicas del Estado</h2>
+  <p class="in">Las eras se distinguen también por las funciones económicas que el Estado asume o deja al mercado. Siete funciones bastan para caracterizar los cuatro modelos que el texto describe con suficiente detalle: el imperio fluvial, el Estado liberal, el Estado de bienestar y el monetarismo de Maastricht. Cada modelo fija solo las funciones sobre las que el texto se pronuncia, y las demás quedan indeterminadas. La clasificación de un banco central independiente como parte del mercado es una tesis de Trevijano; también puede entenderse como una autoridad pública sometida a reglas.</p>
+  <div class="pre" id="pre"><span class="note">Modelos:</span></div>
+  <div class="lv">
+   <div class="levs" id="levs"></div>
+   <div class="lvfig"><div class="fig" id="lfig" role="img" aria-label="Funciones apiladas del lado del Estado o del mercado"><svg id="lsvg"></svg></div></div>
+   <div class="mods"><div class="note">La combinación actual es compatible con</div><div class="now" id="now"></div><div id="mods"></div>
+    <p class="note" style="margin-top:10px">Los totalitarismos no figuran entre los modelos: Trevijano afirma que el comunismo y el fascismo conquistan el Estado, pero no detalla qué funciones económicas asumen.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ecog{margin-top:16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.ecog summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.dtabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.dtabs button{border:1px solid var(--soft);background:var(--bg);color:var(--ink);padding:8px 14px;min-height:44px;font-size:15px;border-radius:2px}
+.dtabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.doc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:16px;border-top:1px solid var(--rule);padding-top:18px}
+.doc .auth{display:block;font-size:14px;color:var(--mute);margin-bottom:10px}
+.doc h3{margin:14px 0 6px;font-size:18px}
+.ax{list-style:none;padding:0;margin:0}
+.ax li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--soft);font-size:15px}
+.ax .id{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-weight:700;color:var(--sl)}
+.ax.pr .id{color:var(--red)}
+.ax li>span:last-child{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.eq{display:block;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:19px;margin:6px 0 2px;overflow-x:auto;white-space:nowrap}
+.pol{background:var(--pan);padding:12px 14px;margin-top:12px;font-size:15px}
+.nt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;font-size:14px;margin:0}
+.nt div{display:contents}
+.nt dt{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:16px;white-space:nowrap}
+.nt dd{margin:0;text-align:left;color:var(--mute)}
+.wg{background:var(--pan);padding:18px}
+.rg{display:grid;grid-template-columns:minmax(0,1fr) 4.2em;gap:2px 12px;align-items:center;margin:6px 0}
+.rg label{grid-column:1/-1;font-size:14px}
+.rg output{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+input[type=range]{width:100%;accent-color:var(--sl);height:32px;margin:0}
+.res{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:clamp(26px,3vw,34px);font-weight:700;line-height:1.1;margin:12px 0 6px}
+.wsub{font-size:14px;font-weight:600;margin-top:16px;border-top:1px solid var(--soft);padding-top:10px}
+.tre{margin-top:16px;font-size:15px}
+.tre h3{margin-top:0}
+@media(max-width:820px){.doc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.eq{font-size:16px;white-space:normal}.ctl{grid-template-columns:minmax(0,1fr)}.bl button{grid-template-columns:minmax(0,1fr)}.parts li{grid-template-columns:minmax(0,1fr)}}
+.meter{display:grid;grid-template-columns:4em minmax(0,1fr);gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.track{height:20px;background:var(--bg);position:relative}
+.bar{height:100%;background:var(--sl);transition:width .4s ease}
+.bar.dn{background:var(--red)}
+</style>
+<section class="band alt" id="doctrinas" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">2.3</span>Las doctrinas económicas</h2>
+  <p class="in">El paso del Estado liberal al Estado de bienestar, y de este al monetarismo, se corresponde con cuatro doctrinas que Trevijano resume en pocas líneas: la ortodoxia liberal, la economía del bienestar de Pigou, la teoría de Keynes y el monetarismo de Friedman. Cada doctrina se expone a partir de sus supuestos (A), de los que se derivan sus proposiciones (P) y la política económica correspondiente. Las formulaciones son las habituales en la historia del pensamiento económico, no las de Trevijano, cuya posición se resume al final de cada doctrina.</p>
+  <p>Trevijano también subraya una ironía en el origen del Estado de bienestar, que descansa en dos pilares: la redistribución de la renta y el gasto con déficit. El primer pilar procede de la propia teoría liberal, que lo «regalaba así a sus adversarios», mientras que el segundo «no vino de las ideas sino contra ellas» (p. 130).</p>
+  <details class="ecog"><summary>Conceptos económicos (12)</summary>
+  <dl class="glo eco">
+   <div><dt>Macroeconomía y microeconomía</dt><dd>La macroeconomía estudia los agregados de toda la economía, como la producción, el empleo o el nivel de precios; la microeconomía estudia las decisiones de hogares y empresas en mercados concretos.</dd></div>
+   <div><dt>Utilidad marginal</dt><dd>Es la satisfacción que añade una unidad más de un bien. Que sea decreciente significa que cada euro adicional satisface menos que el anterior; en notación, u′ es la utilidad marginal y u″ &lt; 0 indica que disminuye.</dd></div>
+   <div><dt>Propensión marginal a consumir</dt><dd>Es la parte de cada euro adicional de renta que se gasta en consumo. Si vale 0,6, de cada euro nuevo se gastan 60 céntimos y se ahorran 40.</dd></div>
+   <div><dt>Multiplicador</dt><dd>Es el número de veces que un gasto inicial aumenta la renta total, porque lo que unos gastan es renta de otros, que a su vez gastan una parte.</dd></div>
+   <div><dt>Pleno empleo y paro involuntario</dt><dd>Hay pleno empleo cuando quien quiere trabajar al salario vigente encuentra empleo. El paro involuntario es el de quienes aceptarían ese salario y no encuentran trabajo.</dd></div>
+   <div><dt>Mercado que se vacía</dt><dd>Es un mercado en el que el precio se ajusta hasta que la cantidad ofrecida coincide con la demandada, sin excedentes ni escasez.</dd></div>
+   <div><dt>Preferencia por la liquidez</dt><dd>Es el deseo de conservar riqueza en dinero en lugar de en bonos u otros activos. Aumenta con la incertidumbre y frena la inversión.</dd></div>
+   <div><dt>Velocidad de circulación</dt><dd>Es el número de veces que cada unidad de dinero cambia de manos en un año para pagar la producción.</dd></div>
+   <div><dt>Tasa natural de paro</dt><dd>Es el paro que persiste cuando la inflación coincide con la esperada. Según Friedman, la política monetaria no puede reducirlo de forma duradera.</dd></div>
+   <div><dt>Competencia imperfecta y margen</dt><dd>En la competencia imperfecta, empresas, sindicatos o Estados tienen poder para fijar precios. El margen es lo que la empresa añade a sus costes para fijar el precio.</dd></div>
+   <div><dt>Déficit y deuda pública</dt><dd>El déficit es lo que el Estado gasta por encima de sus ingresos en un año; la deuda es la suma acumulada de lo que debe.</dd></div>
+   <div><dt>Patrón oro y tipos de cambio flotantes</dt><dd>Con el patrón oro, cada moneda tiene un precio fijo en oro y su cantidad queda atada a las reservas. Con tipos flotantes, el valor de cada moneda frente a las demás lo fija el mercado de divisas.</dd></div>
+  </dl>
+  </details>
+  <div class="dtabs" id="dtabs" role="group" aria-label="Doctrinas"></div>
+  <div id="doc"></div>
+ </div>
+</section>
+
+
+<style>
+.blows{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:22px}
+#temple{min-height:0;height:400px;align-self:start;background:var(--pan)}
+.bl{display:grid;gap:8px;align-content:start}
+.bli{border-top:1px solid var(--rule);padding:10px 0 4px}
+.bl button{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:12px;align-items:baseline;text-align:left;border:0;background:none;color:var(--ink);padding:4px 0;min-height:44px;width:100%}
+.bl .y{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:28px;font-weight:700;line-height:1;color:var(--mute);white-space:nowrap}
+.bl button[aria-pressed=true] .y{color:var(--ink)}
+.bl b{display:block;font-size:17px}
+.bl p.t{font-size:15px;margin:4px 0 6px}
+@media(max-width:520px){.bl button{grid-template-columns:minmax(0,1fr);gap:2px}}
+.reset{justify-self:start;border:1px solid var(--ink)!important;padding:8px 14px!important;min-height:44px;display:block!important;font-size:14px}
+@media(min-width:821px){#temple{position:sticky;top:calc(var(--toc-h) + 12px)}}
+@media(max-width:820px){.blows{grid-template-columns:minmax(0,1fr)}#temple{position:sticky;top:0;z-index:2;height:260px}}
+</style>
+<section class="band alt" id="golpes" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">2.4</span>La crisis del Estado de bienestar</h2>
+  <p class="in">Las doctrinas de Pigou y de Keynes proporcionan los dos pilares del Estado de bienestar: la redistribución de la renta y el gasto con déficit. Ambos descansan sobre una base, la ética de la producción. Según el texto, la manipulación de los precios por los grandes agentes económicos y el abuso del déficit público empezaron a socavar esos pilares (p. 131). Trevijano describe después tres episodios. La primera reacción «no vino de la economía, sino de la cultura» (p. 131); la crisis energética de 1973 fue el «segundo atentado», y el monetarismo asestó el «golpe decisivo» (p. 135). La correspondencia entre cada episodio y la parte del edificio que afecta es interpretativa.</p>
+  <p class="note">Existen lecturas alternativas de la misma crisis desde la economía política marxista y poskeynesiana. Michał Kalecki explicó en 1943 por qué los empresarios se resisten al pleno empleo duradero; James O'Connor (1973) y Claus Offe (1984) analizaron la crisis fiscal y las contradicciones del Estado de bienestar; David Harvey (2005) estudió el neoliberalismo como restauración del poder de clase. Llegan a conclusiones próximas a las de Trevijano por un camino distinto, el del conflicto entre clases.</p>
+  <div class="blows">
+   <div class="fig" id="temple" role="img" aria-label="Edificio del Estado de bienestar con sus dos pilares y su base"><svg id="tsvg"></svg></div>
+   <div class="bl" id="bl"></div>
+  </div>
+ </div>
+</section>
+
+<div class="blk"><div class="wrap"><span class="bn">3</span><div><h2>Contraste y valoración</h2><p>El diagnóstico económico desemboca en una tesis política sobre la transición española, que puede contrastarse con la historiografía, con los debates académicos y con las series estadísticas.</p></div></div></div>
+<style>
+.es{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:22px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 2.2em minmax(0,1fr);align-items:stretch;gap:8px;margin:16px 0}
+.pair>div{background:var(--pan);padding:14px}
+.pair .y{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:30px;font-weight:700;color:var(--ink);line-height:1;margin-bottom:6px}
+.pair>.sim{text-align:center;font-size:26px;font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;background:none;padding:0;align-self:center}
+ol.chain{list-style:none;margin:0;padding:0;counter-reset:c}
+ol.chain li{counter-increment:c;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;border-top:1px solid var(--soft);padding:10px 0}
+ol.chain li::before{content:counter(c);font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-weight:700;font-size:22px;color:var(--mute);line-height:1.1}
+ol.chain li.end::before{color:var(--ink)}
+@media(max-width:820px){.es{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.pair{grid-template-columns:minmax(0,1fr)}.pair .sim{display:none}}
+</style>
+<section class="band" id="espana">
+ <div class="wrap">
+  <h2><span class="sn">3.1</span>España y la transición</h2>
+  <p class="in">El excurso termina con el nuevo triunfo del mercado sobre el Estado, pero en España la causa decisiva de la crisis nacional es, para Trevijano, política: «Y con esto llegamos ya a la causa política que ha destruido la idea de nación española, al método político de la transición. Al célebre consenso» (p. 147). Las consecuencias económicas se derivan de esa causa, y no a la inversa.</p>
+  <div class="es">
+   <div>
+    <h3 style="margin-bottom:8px">Los responsables, según Trevijano (pp. 142–146)</h3>
+    <ol class="chain">
+     <li>El mérito principal corresponde a los renegados del franquismo: «Todo el mérito de la obra de “deconstrucción” nacional de España le corresponde a quien de verdad lo tiene: a los renegados del nacionalismo franquista» (p. 146).</li>
+     <li>Los nacionalismos periféricos y el Partido Socialista son responsables de que la conciencia unitaria del Estado solo sea el soporte de «un inmoral artificio constitucional» (p. 142).</li>
+     <li class="end">El pueblo español tampoco queda absuelto, porque «no puede ser considerado en modo alguno como simple víctima inocente del egoísmo de sus clases dirigentes» (p. 146).</li>
+    </ol>
+    <p style="margin-top:16px">La economía política aporta un paralelo histórico. Según Trevijano, Maastricht es «una renovación del pacto de la clase política y las finanzas que dio origen al Estado liberal con la corrupción del Directorio» (pp. 135–136).</p>
+    <div class="pair">
+     <div><div class="y">1795</div>Según la lectura social clásica de la Revolución que sigue Trevijano (Lefebvre, Soboul), el capital financiero pacta con el inmobiliario y nace el Estado liberal. Cobban y Furet discutieron esa lectura.</div>
+     <div class="sim">≈</div>
+     <div><div class="y">1992</div>Según Trevijano, Maastricht entrega la política económica a los banqueros con bancos centrales autónomos, tipos altos y una «prohibición constitucional del déficit». El Tratado limitó el déficit al 3 % del PIB, sin prohibirlo.</div>
+    </div>
+   </div>
+   <div>
+    <h3 style="margin-bottom:8px">El balance de la operación (pp. 148–149)</h3>
+    <ol class="chain">
+     <li>El texto describe la transición como «una operación concebida y patrocinada por Estados Unidos y Alemania para evitar en España una democracia genuina» (p. 148). Esa operación, añade, homologó a España con los Estados de partidos europeos.</li>
+     <li>Según el texto, la mejor parte de la industria española pasó a manos del capital extranjero.</li>
+     <li>La pequeña y mediana empresa habría quedado indefensa en el mercado de la Unión Europea.</li>
+     <li>Trevijano habla de doce años de política monetarista del Fondo Monetario Internacional (FMI). España no tuvo ningún programa del FMI en esos años, de modo que la expresión alude a la orientación general de la política económica.</li>
+     <li class="end">El resultado habría sido la depresión, el paro y la crisis del Estado de bienestar, con una rentabilidad extraordinaria para el capital financiero, crediticio y especulativo. Los datos de la sección 3.3 matizan este balance.</li>
+    </ol>
+    <p style="margin-top:16px">Este balance enlaza con una conclusión política que el texto ya había anticipado: los demócratas no nacionalistas tienen razones para oponerse al «proyecto oligárquico y monetarista de la Unión Europea» (p. 129). Más adelante, el texto añade que el capital financiero, a través del FMI y del Banco Mundial, puede dictar la misma política a estructuras sociales tan distintas como las de Argentina, España o Costa de Marfil, y a partidos tanto de derecha como de izquierda (p. 155).</p>
+   </div>
+  </div>
+  <details class="ctx" style="margin-top:26px">
+   <summary style="cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;font-family:&quot;Source Serif 4&quot;,&quot;Source Serif Pro&quot;,Georgia,serif;font-size:20px">La transición en la historiografía</summary>
+   <p style="margin-top:8px">El texto da por conocidos los hechos de la transición. La oposición pasó de la Junta Democrática (1974), que Trevijano promovió, a la Platajunta (1976) y de la ruptura a la reforma pactada. Siguieron la Ley para la Reforma Política (1976), las elecciones de 1977, los Pactos de la Moncloa y la Constitución de 1978. Su artículo 2 se fundamenta en «la indisoluble unidad de la Nación española» y reconoce el derecho a la autonomía de las «nacionalidades y regiones». El término «nacionalidades» explica las comillas con que el texto escribe «nacionalidad» (p. 125), y la afirmación de la unidad de la Nación matiza la tesis de un «borrón y cuenta nueva de la identidad nacional» (p. 142). Los Estatutos catalán y vasco son de 1979.</p>
+   <p>La tesis de que los nacionalismos pactaron el consenso también necesita matices. El PNV recomendó la abstención en el referéndum constitucional, y en el País Vasco votó menos de la mitad del censo. En cambio, Miquel Roca, de la minoría catalana, fue uno de los ponentes de la Constitución. Conviene recordar que Trevijano fue parte interesada en estos hechos: quedó marginado tras la fusión de la Junta en la Platajunta y estuvo varios meses en prisión en 1976.</p>
+   <p>La historiografía discute varias de sus afirmaciones. Sobre el «pacto de silencio» (p. 142), Paloma Aguilar (1996) estudió la memoria y el olvido de la Guerra Civil, y Santos Juliá («Echar al olvido», 2003) lo discutió. Sobre el «miedo a peligros irreales» (p. 146), la Operación Galaxia (1978), el golpe del 23 de febrero de 1981 y el estudio de Sophie Baby sobre la violencia de la transición muestran que el peligro existía. Sobre la «operación concebida y patrocinada por Estados Unidos y Alemania» (p. 148), Charles Powell (<i>El amigo americano</i>, 2011) y Antonio Muñoz Sánchez (<i>El amigo alemán</i>, 2012) documentan un apoyo real, por ejemplo de la Fundación Ebert al PSOE, pero no una operación concebida desde fuera. Gregorio Morán (1991) ofrece una lectura crítica cercana a la de Trevijano.</p>
+   <p>El contexto de redacción también ayuda a leer el texto. Hacia 1993–1994, CiU sostenía en el Congreso al Gobierno socialista en minoría, situación a la que alude la frase «los dirigentes del parasitismo tienen que apoyar al Gobierno» (p. 158). Al mismo tiempo, el Gobierno afrontaba los escándalos de corrupción y el caso GAL.</p>
+  </details>
+ </div>
+</section>
+
+<style>
+.deb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:0 clamp(20px,3vw,40px);margin-top:18px}
+.deb article{border-top:2px solid var(--ink);padding:12px 0 16px}
+.deb h3{font-size:19px;margin-bottom:6px}
+.deb p{font-size:15px}
+.deb .tv{background:var(--pan);padding:10px 12px;font-size:15px;margin-bottom:10px}
+</style>
+<section class="band" id="debates" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">3.2</span>Debates académicos</h2>
+  <p class="in">Las tesis del fragmento intervienen en seis debates de la ciencia política, la historia y la economía política. En cada uno, el recuadro resume la posición de Trevijano.</p>
+  <div class="deb">
+   <article><h3>Las teorías de la nación</h3>
+    <div class="tv">Trevijano rechaza a la vez la nación voluntarista («plebiscito diario», «proyecto sugestivo de vida en común») y la nación orgánica del «espíritu del pueblo» (p. 137). Para él, la nación es un hecho heredado de «veinticinco generaciones precedentes» (p. 125).</div>
+    <p>Su contraste entre Francia, con identidad adquirida por el Estado, y Alemania, con identidad cultural frente al Estado (p. 140), reproduce la distinción de Friedrich Meinecke entre nación política y nación cultural (1908), cercana a la de Hans Kohn entre nacionalismo cívico y étnico. Renan, por otra parte, no era un voluntarista puro: su nación incluía el legado de recuerdos heredado. Además, escribió en 1882 en respuesta a la anexión de Alsacia, más que para acallar la conciencia de clase, como sugiere el texto.</p>
+    <p>La tesis de las veinticinco generaciones se acerca al perennialismo, la teoría según la cual las naciones existen desde antes de la época moderna. Los modernistas (Gellner, Anderson, Hobsbawm) la rechazan, porque sitúan el origen de las naciones en la modernidad, y Anthony Smith la matiza con su enfoque etnosimbolista. En España, la tesis de una «débil nacionalización» en el siglo XIX (Borja de Riquer, Álvarez Junco) discute que todos los españoles vivieran «sin distinción regional, la misma experiencia» (p. 141).</p>
+    <p>El marxismo tuvo su propio debate sobre la cuestión nacional. Lenin defendió en 1914 el derecho de las naciones a la autodeterminación, mientras que Rosa Luxemburgo lo rechazaba como una concesión al nacionalismo burgués, y Otto Bauer y los austromarxistas propusieron en 1907 una autonomía cultural sin separación territorial. Stalin, por su parte, definió en 1913 la nación por la lengua, el territorio, la vida económica y la psicología comunes. Ese debate explica que los partidos de izquierda reivindicaran la autodeterminación durante la clandestinidad, como recuerda el texto (p. 145).</p></article>
+   <article><h3>La secesión en el derecho y en la filosofía política</h3>
+    <div class="tv">Trevijano niega que la autodeterminación sea un derecho democrático: la nación no depende de una mayoría, y «la opinión nacionalista, por mayoritaria que sea, no puede alterar» sus condiciones sin la fuerza (p. 126).</div>
+    <p>El derecho internacional apoya en parte esta posición. Las resoluciones 1514 (1960) y 2625 (1970) de la ONU limitan la autodeterminación externa a los casos coloniales y protegen la integridad territorial de los Estados. El dictamen del Tribunal Supremo de Canadá sobre Quebec (1998) negó un derecho unilateral de secesión, aunque reconoció un deber de negociar ante una mayoría clara.</p>
+    <p>En filosofía política, las teorías del derecho remedial (Allen Buchanan, 1991), que conciben la secesión como remedio, solo la admiten ante injusticias graves. Las teorías plebiscitarias (Harry Beran, 1984; Christopher Wellman, 2005) la admiten por decisión mayoritaria; es la posición de los «jóvenes liberales» a los que Trevijano interpela. La objeción de Trevijano encuentra su mejor reconstrucción filosófica en el problema de la delimitación del <i>demos</i>, es decir, del pueblo que decide (Robert Dahl, Frederick Whelan): la regla de la mayoría no puede decidir quién forma la mayoría.</p></article>
+   <article><h3>Democracia, partidos y consenso</h3>
+    <div class="tv">Para Trevijano, el Estado de partidos no es una democracia sino una oligarquía, y el consenso es «la forma característica de todas las oligarquías» (p. 147).</div>
+    <p>La distinción entre libertad política y libertades civiles tiene un antecedente clásico en Benjamin Constant (1819), que advertía del riesgo de que el disfrute de la libertad privada hiciera renunciar a la participación política. Isaiah Berlin (1958) y el republicanismo de Hannah Arendt o Philip Pettit continúan ese debate.</p>
+    <p>La crítica de la oligarquía de partidos procede de Moisei Ostrogorski (1902), Robert Michels y su «ley de hierro de la oligarquía» (1911) y Gaetano Mosca, de quien viene la expresión «clase política». Gerhard Leibholz teorizó el <i>Parteienstaat</i>, y Richard Katz y Peter Mair describieron en 1995 el «partido cártel», muy próximo a lo que Trevijano denuncia. La posición contraria es la democracia de consenso de Arend Lijphart, que usa «consenso» en un sentido distinto del de Trevijano: designa instituciones que reparten el poder entre muchos partidos. Hay que tener en cuenta que Trevijano usa una definición exigente de democracia: con las definiciones mínimas de Schumpeter o Dahl, centradas en la competencia electoral, la ciencia política considera a España una democracia consolidada desde 1977–1982 (Linz y Stepan, 1996).</p></article>
+   <article><h3>El remedio institucional</h3>
+    <div class="tv">Trevijano propone el sistema mayoritario uninominal a doble vuelta y la separación de poderes, y sostiene que su combinación «no permitiría el desarrollo de sentimientos separatistas en las regiones» (p. 158).</div>
+    <p>El sistema a doble vuelta es el de la Quinta República francesa, y sus efectos sobre los partidos remiten a las leyes de Maurice Duverger. Juan Linz advirtió de los riesgos del presidencialismo en «The Perils of Presidentialism» (1990).</p>
+    <p>La predicción sobre el separatismo admite contraejemplos: hubo movimientos secesionistas fuertes en Quebec y Escocia con escrutinio mayoritario, en Córcega con doble vuelta y en los Estados Unidos de 1861 con separación de poderes. Los sistemas mayoritarios suelen favorecer, además, a los partidos regionales con voto concentrado.</p></article>
+   <article><h3>La formación del Estado moderno</h3>
+    <div class="tv">Trevijano sostiene que la monarquía inglesa «no encontró oposiciones significativas a la centralización del Gobierno», que la ejecución de Carlos I «no dio lugar» a una alternativa republicana y que «detrás de cada fuero popular había un feudo señorial» (p. 139).</div>
+    <p>Las dos primeras afirmaciones requieren un matiz: el gobierno personal de Carlos I desembocó en la guerra de los Tres Reinos, y en 1649 el Parlamento abolió la monarquía y proclamó la Commonwealth. Para España, John H. Elliott describe la monarquía de los Austrias como una «monarquía compuesta», cuya unificación llegó con los decretos de Nueva Planta (1707–1716); los fueros vascos se mantuvieron hasta 1839–1876. Nicholas Henshall (1992) discute incluso el alcance real del absolutismo.</p>
+    <p>Hay además un pequeño desajuste de fechas: el texto ilustra «la teoría del Estado de los grandes filósofos del XVI» (p. 138) con obras de 1649 y 1651, es decir, del siglo XVII.</p></article>
+   <article><h3>Trevijano y el marxismo</h3>
+    <div class="tv">Trevijano no nombra el marxismo como escuela, pero dialoga con él. Su supuesto de que «la nueva distribución de la riqueza produjo una nueva distribución del poder» (p. 129) es materialista, y describe las instituciones como «superestructuras o correspondencias de las estructuras nacionales de producción» (p. 155). A la vez, llama al socialismo real «capitalismo de Estado» (p. 132) y critica a la Escuela de Fráncfort (pp. 132–133).</div>
+    <p>Las coincidencias de método son claras. La secuencia del excurso, en la que el excedente del regadío divide la sociedad y da origen a la esclavitud y al Estado, recuerda <i>El origen de la familia, la propiedad privada y el Estado</i> de Engels (1884). Pero las conclusiones difieren: Engels ve en la familia monógama un producto de la propiedad privada que acompaña al nacimiento del Estado, mientras que Trevijano sostiene que el Estado es «el padre de la institución familiar» (p. 128). Del mismo modo, sus pactos entre fracciones del capital recuerdan el análisis de <i>El 18 Brumario</i> de Marx (1852) y el «bloque en el poder» de Nicos Poulantzas, y su Estado convertido en botín de coaliciones puede contrastarse con la hegemonía de Gramsci y con el debate entre Ralph Miliband y Poulantzas sobre la autonomía del Estado.</p>
+    <p>La diferencia central está en la categoría que organiza el análisis. Para el marxismo es la clase social; para Trevijano, la libertad política. Por eso puede describirse como un materialista no marxista: explica el poder por la riqueza, pero su remedio no es la transformación de las relaciones de producción, sino una reforma institucional que haga posible la democracia política.</p></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.data{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 clamp(20px,3vw,40px);margin-top:18px}
+.dp{border-top:1px solid var(--rule);padding:16px 0 18px}
+.dp h3{font-size:19px;margin-bottom:8px}
+.dp p{font-size:15px}
+.dr{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.6em;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.dr .tr{height:18px;background:var(--pan)}
+.dr .tr i{display:block;height:100%;background:var(--mute)}
+.dr.hi .tr i{background:var(--ink)}
+.dr b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.grp{font-size:13px;color:var(--mute);margin-top:10px}
+.dp .src{font-size:13px;color:var(--mute);margin:8px 0 0}
+.dp table{border-collapse:collapse;width:100%;font-size:14px;margin-top:6px}
+.dp td,.dp th{border-top:1px solid var(--soft);padding:6px 6px 6px 0;text-align:left;vertical-align:top}
+.dp th{font-weight:600;font-size:13px;color:var(--mute)}
+.dp td.n{white-space:nowrap}
+</style>
+<section class="band" id="datos" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">3.3</span>Datos macroeconómicos</h2>
+  <p class="in">Trevijano apenas ofrece cifras, pero las series disponibles permiten contrastar sus afirmaciones principales. Algunas coinciden con su relato en la dirección de los cambios y otras lo matizan; ninguna demuestra por sí sola las causas que Trevijano atribuye a esos cambios. La barra oscura señala el dato al que se refiere cada afirmación.</p>
+  <div class="data">
+
+   <div class="dp">
+    <h3>Paro registrado en Alemania, 1933–1937</h3>
+    <p>Trevijano afirma que el plan de obras «casi suprimió en tres años el paro» (p. 130). Los datos matizan esa rapidez: los parados registrados bajaron de unos seis millones en enero de 1933 a 2,52 millones en enero de 1936, es decir, todavía quedaba el 42 %.</p>
+    <div class="dr hi"><span>Enero 1933</span><span class="tr"><i style="width:100%"></i></span><b>6,01 M</b></div>
+    <div class="dr"><span>Enero 1934</span><span class="tr"><i style="width:62.7%"></i></span><b>3,77 M</b></div>
+    <div class="dr"><span>Enero 1935</span><span class="tr"><i style="width:49.4%"></i></span><b>2,97 M</b></div>
+    <div class="dr"><span>Enero 1936</span><span class="tr"><i style="width:41.9%"></i></span><b>2,52 M</b></div>
+    <div class="dr"><span>Enero 1937</span><span class="tr"><i style="width:30.8%"></i></span><b>1,85 M</b></div>
+    <p class="src">Las cifras corresponden a los parados registrados a final de mes según el <a href="https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1937/pdf/514401303_0401.pdf">Statistisches Jahrbuch de 1937</a>. Desde julio de 1933, la estadística oficial contaba como ocupados a los inscritos en los programas de empleo, como advierte la <a href="https://pages.uoregon.edu/dluebke/NaziGermany443/410Unemployment1928-1938.html">Universidad de Oregón</a>. En Estados Unidos, el paro pasó del 3,2 % en 1929 a una cuarta parte de la población activa en 1933 y no bajó del 5 % hasta la Segunda Guerra Mundial (<a href="https://statista.com/statistics/1315397/united-states-unemployment-number-rate-historical">Statista</a>), lo que matiza que Roosevelt «sacó a la economía americana de la depresión» (p. 130). Buena parte de la historiografía, como Romer (1992), atribuye la recuperación estadounidense más a la expansión monetaria que al déficit.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Crecimiento económico en Europa occidental, 1950–2000</h3>
+    <p>Trevijano atribuye a la vía de Roosevelt veinticinco años de prosperidad para la economía estadounidense (p. 130). Europa occidental vivió una fase paralela: entre 1950 y 1973, las economías de Europa occidental crecieron a un 5 % anual, casi el doble que en cualquier fase anterior. Entre 1973 y 2000, el crecimiento se redujo al 2,1 % anual. Eichengreen, sin embargo, explica esa edad de oro sobre todo por la recuperación del atraso respecto de Estados Unidos y por las instituciones de posguerra, más que por la gestión keynesiana de la demanda.</p>
+    <div class="dr hi"><span>1950–1973</span><span class="tr"><i style="width:100%"></i></span><b>5,0 %</b></div>
+    <div class="dr"><span>1973–2000</span><span class="tr"><i style="width:42%"></i></span><b>2,1 %</b></div>
+    <p class="grp">Crecimiento medio anual del PIB de Europa occidental.</p>
+    <p class="src">Fuentes: <a href="https://mpra.ub.uni-muenchen.de/24304/">Singh (2008)</a> para 1950–1973 y <a href="https://www.jstor.org/stable/j.ctt7rpfs.1">Eichengreen, <i>The European Economy since 1945</i></a> para 1973–2000. Las dos fuentes no son estrictamente homogéneas.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Precio del petróleo, 1973–1981</h3>
+    <p>Trevijano sostiene que en 1973 los países árabes recuperaron el control de la distribución del petróleo (p. 135). El precio del barril pasó de 2,90 dólares antes del embargo a 11,65 dólares en enero de 1974. Tras la revolución iraní, el precio se estabilizó en torno a 32 dólares en 1981.</p>
+    <div class="dr"><span>Antes del embargo</span><span class="tr"><i style="width:9.1%"></i></span><b>2,90 $</b></div>
+    <div class="dr hi"><span>Enero 1974</span><span class="tr"><i style="width:36.4%"></i></span><b>11,65 $</b></div>
+    <div class="dr"><span>1981</span><span class="tr"><i style="width:100%"></i></span><b>32 $</b></div>
+    <p class="grp">Precio nominal del barril de crudo.</p>
+    <p class="src">Fuentes: <a href="https://www.federalreservehistory.org/essays/oil-shock-of-1973-74">Federal Reserve History</a> y <a href="https://www.britannica.com/topic/oil-crisis">Britannica</a>.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Inflación y tipos de interés en Estados Unidos, 1965–1983</h3>
+    <p>Trevijano atribuye al monetarismo una subida de los tipos de interés que aumenta la rentabilidad del negocio bancario (p. 135). En Estados Unidos, la inflación subió del 1,6 % en 1965 al 13,5 % en 1980. Para frenarla, la Reserva Federal llevó el tipo de los fondos federales del 10 % a comienzos de 1979 al 19 % a mediados de 1981. El resultado fue una recesión, pero también la desinflación: la inflación bajó a un 3,2 % de media en 1983. Estos datos no muestran por sí solos que los bancos ganaran con la subida de tipos.</p>
+    <p class="grp">Inflación anual</p>
+    <div class="dr"><span>1965</span><span class="tr"><i style="width:8.4%"></i></span><b>1,6 %</b></div>
+    <div class="dr"><span>1980</span><span class="tr"><i style="width:71.1%"></i></span><b>13,5 %</b></div>
+    <p class="grp">Tipo de los fondos federales</p>
+    <div class="dr"><span>Inicio de 1979</span><span class="tr"><i style="width:52.6%"></i></span><b>10 %</b></div>
+    <div class="dr hi"><span>Mediados de 1981</span><span class="tr"><i style="width:100%"></i></span><b>19 %</b></div>
+    <p class="src">Fuentes: <a href="https://www.stlouisfed.org/publications/page-one-economics/2012/10/01/the-great-inflation-a-historical-overview-and-lessons-learned">Federal Reserve Bank of St. Louis</a> y, para 1983, <a href="https://en.wikipedia.org/wiki/Paul_Volcker">la biografía de Paul Volcker</a>.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Paro y gasto público en España, 1973–1994</h3>
+    <p>Trevijano atribuye el paro a doce años de política monetarista, es decir, a los gobiernos iniciados en 1982 (pp. 148–149). La serie homogénea del INE muestra que los parados ya se habían multiplicado por más de tres entre 1976 y 1982. Después siguieron un ciclo: subieron hasta 1985, bajaron hasta 1990 y alcanzaron un máximo a comienzos de 1994.</p>
+    <div class="dr"><span>III trim. 1976</span><span class="tr"><i style="width:16.8%"></i></span><b>0,59 M</b></div>
+    <div class="dr hi"><span>IV trim. 1982</span><span class="tr"><i style="width:62.9%"></i></span><b>2,21 M</b></div>
+    <div class="dr"><span>IV trim. 1985</span><span class="tr"><i style="width:81.6%"></i></span><b>2,87 M</b></div>
+    <div class="dr"><span>III trim. 1990</span><span class="tr"><i style="width:63.9%"></i></span><b>2,24 M</b></div>
+    <div class="dr"><span>I trim. 1994</span><span class="tr"><i style="width:100%"></i></span><b>3,51 M</b></div>
+    <p class="grp">Parados, en millones, según la definición de la EPA de 2002.</p>
+    <p>Los datos del mismo periodo matizan también la crisis del Estado de bienestar. En 1973 el gasto público español equivalía al 22 % del PIB, frente al 44 % de la media comunitaria, y hacia mediados de los noventa se acercaba al 46–47 %. Al menos en España, el Estado de bienestar se expandió durante esos años en lugar de retroceder.</p>
+    <p class="src">Fuentes: <a href="https://ine.es/daco/daco42/daco4211/epa_reest_paro_pdftot.pdf">INE, enlace de las series de paro 1976–2000</a> y <a href="https://ddd.uab.cat/pub/artpub/1997/212725/gespolpub_a1997v6n2p391.pdf"><i>Gestión y Análisis de Políticas Públicas</i> (1997)</a>.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Autonomía del Banco de España (1994)</h3>
+    <p>Trevijano critica que Maastricht entregue la política monetaria a bancos centrales autónomos (p. 135). En España, la Ley 13/1994, de Autonomía del Banco de España, adaptó el banco central al Tratado de la Unión Europea. Su exposición de motivos recuerda que el Decreto-ley de nacionalización de 1962 había configurado el Banco como «un apéndice directo del Gobierno» que mantenía su función tradicional de financiar al Estado. La nueva ley prohibió que el Tesoro incurriera en descubiertos en su cuenta y que el Banco adquiriera directamente valores emitidos por el Tesoro.</p>
+    <p class="src">Fuentes: <a href="https://www.congreso.es/public_oficiales/L5/SEN/BOCG/II/II0024A.PDF">proyecto de ley publicado por las Cortes</a> y <a href="https://boe.es/boe/dias/1994/06/02/pdfs/A17400-17408.pdf">BOE de 2 de junio de 1994</a>.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Criterios de convergencia de Maastricht (1992)</h3>
+    <p>El Tratado, firmado el 7 de febrero de 1992, estableció cuatro criterios de convergencia. El primero se refería a la estabilidad de precios: la inflación no podía exceder en más de 1,5 puntos la de los tres Estados con mejores resultados. El segundo afectaba a las finanzas públicas: el déficit no debía superar el 3 % del PIB, ni la deuda el 60 %. El tercero exigía dos años dentro de los márgenes del Sistema Monetario Europeo sin tensiones graves, un requisito relevante para España tras las devaluaciones de la peseta de 1992 y 1993. El cuarto limitaba los tipos de interés a largo plazo. La «prohibición constitucional del déficit» de la que habla Trevijano (p. 135) es, por tanto, una forma enfática de describir esos límites. Lo que el Tratado sí prohibió fue la financiación monetaria del déficit, y la regla constitucional española no llegó hasta la reforma del artículo 135 en 2011.</p>
+    <p class="src">Fuentes: <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Convergence_criteria">Eurostat</a> e <a href="https://www.insee.fr/en/metadonnees/definition/c1348">INSEE</a>.</p>
+   </div>
+
+   <div class="dp">
+    <h3>Ventas de empresas del INI a grupos extranjeros, 1985–1991</h3>
+    <p>Trevijano afirma que la transición entregó lo mejor de la industria española al capital extranjero (p. 148). Entre las ventas directas del Instituto Nacional de Industria figuran las tres operaciones siguientes.</p>
+    <table class="stack"><thead><tr><th>Año</th><th>Empresa</th><th>Comprador</th></tr></thead><tbody>
+     <tr><td class="n">1985</td><td>SKF Española (98,8 %)</td><td>SKF (Suecia)</td></tr>
+     <tr><td class="n">1986 y 1990</td><td>SEAT (75 % y 25 %)</td><td>Volkswagen (Alemania)</td></tr>
+     <tr><td class="n">1991</td><td>ENASA-Pegaso (100 %)</td><td>Fiat-Iveco (Italia)</td></tr>
+    </tbody></table>
+    <p class="src">Fuente: <a href="https://www.mintur.gob.es/Publicaciones/Publicacionesperiodicas/EconomiaIndustrial/RevistaEconomiaIndustrial/330/17jve.pdf">revista <i>Economía Industrial</i>, Ministerio de Industria</a>.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+
+<style>
+.crit{margin:14px 0 0;padding-left:1.2em;max-width:68ch}
+.crit li{margin-bottom:8px;break-inside:avoid}
+@media(min-width:1024px){.crit{max-width:none;columns:2 34ch;column-gap:48px}}
+</style>
+<section class="band" id="criticas" style="background:var(--pan)">
+ <div class="wrap">
+  <h2><span class="sn">3.4</span>Puntualizaciones</h2>
+  <p class="in">Las puntualizaciones siguientes reúnen las objeciones señaladas en las secciones anteriores y añaden otras. Conviene leerlas teniendo en cuenta que el libro se dirige al público general y no es un tratado académico: en la mayoría de los casos matizan una afirmación sin invalidar el argumento.</p>
+  <ul class="crit">
+   <li>La reducción del paro en la Alemania nazi se debió también al rearme, al servicio de trabajo obligatorio y a la salida de muchas mujeres de las estadísticas de empleo.</li>
+   <li>La tesis de que el Estado precede a la familia se aparta de la mayoría de los estudios antropológicos, que documentan formas familiares en sociedades sin Estado.</li>
+   <li>En los primeros imperios fluviales, el medio de cambio era la plata pesada o el grano; la moneda acuñada aparece en Lidia hacia el siglo VII a. C. La tesis hidráulica recuerda, además, la de Wittfogel (1957), que la arqueología ha discutido.</li>
+   <li>La identificación de la orden del Temple con un banco central es una imagen: las órdenes militares y las primeras casas de banca prestaban, custodiaban y transferían fondos, pero no emitían moneda.</li>
+   <li>La analogía entre filiación natural y filiación política traslada a la nación rasgos propios de la familia, y convive con la crítica que el propio texto dirige a la «hipóstasis personalista de la nación» (p. 137).</li>
+   <li>Existe una tensión entre afirmar que la cuestión nacional «no depende de la voluntad de las personas» (p. 126) y sostener que el consenso ha destruido «la idea de nación española» (p. 147). Trevijano podría responder que el consenso destruye la conciencia y la idea de nación, pero no el hecho nacional.</li>
+   <li>Una parte del argumento contra los nacionalismos se dirige a la conducta de sus dirigentes en la transición más que a la autodeterminación misma: «Sólo por esto no están en condiciones de exigirnos que respetemos su deseo de autodeterminación» (p. 142).</li>
+   <li>Trevijano rechaza la hipótesis de que la identidad nacional compense la pérdida de identidad estamental porque «no puede demostrarse con datos extraídos de la historia o de estudios científicos» (p. 140). El mismo criterio podría aplicarse a su propio supuesto sobre la energía y la moneda.</li>
+   <li>La utilidad marginal decreciente de la renta ya estaba en Bentham y Edgeworth; Pigou sistematizó el argumento más que «desmontar» una creencia general.</li>
+   <li>El monetarismo de Friedman es más matizado que la versión del texto: Friedman no defendía bancos centrales independientes, sino una regla monetaria fijada por ley, y la inflación de los años setenta tuvo también causas no monetarias.</li>
+   <li>Maastricht no prohibió el déficit, sino que lo limitó al 3 % del PIB y prohibió su financiación por el banco central.</li>
+   <li>En España, el gasto público y el Estado de bienestar se expandieron durante los «doce años», y el paro ya se había triplicado antes de 1982.</li>
+   <li>En la p. 135, el informe del Club de Roma sobre los límites del crecimiento (1972) aparece después de la crisis del petróleo, aunque es anterior a ella.</li>
+   <li>La iniciativa regional que el texto atribuye a alsacianos, bretones y vascos franceses en la federación revolucionaria requiere matiz: las primeras federaciones surgieron en el Delfinado y el Vivarais, y en 1794 el informe de Barère sobre las lenguas señaló a bretones, alsacianos y vascos como focos de oposición a la República.</li>
+   <li>Algunas generalizaciones históricas son más amplias que los hechos: no «toda la Europa continental» cayó en el totalitarismo, y la ejecución de Carlos I dio paso en 1649 a la Commonwealth republicana.</li>
+   <li>La explicación del terrorismo por la falta de libertad de expresión debe confrontarse con la historia de ETA, cuya violencia alcanzó su máximo entre 1978 y 1980, ya en democracia.</li>
+   <li>La historiografía documenta el apoyo de Estados Unidos y Alemania a la transición, pero no una operación «concebida y patrocinada» desde fuera.</li>
+   <li>El texto no recoge los argumentos de quienes defendieron el consenso, como evitar la repetición de 1936 y neutralizar el veto militar (Przeworski, 1991), ni el punto de vista de los nacionalismos, que recordaban la represión lingüística del franquismo.</li>
+   <li>Como corresponde a un ensayo para el público general, el texto usa la historia para ilustrar una tesis más que para reconstruirla con detalle. Su relato de la transición es, además, el de uno de sus protagonistas.</li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.qz{margin-top:18px;display:grid;gap:0}
+.qz details{border-top:1px solid var(--rule);padding:12px 0}
+.qz summary{cursor:pointer;font-weight:600;font-size:16px;min-height:44px;display:flex;gap:10px;align-items:flex-start;list-style:none;padding-top:8px}
+.qz summary::-webkit-details-marker{display:none}
+.qz summary::before{content:'+';font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:22px;line-height:1;width:1em;flex:none}
+.qz details[open] summary::before{content:'−'}
+.qz details p{margin:8px 0 4px 1.6em;font-size:15px;background:var(--pan);padding:12px 14px;border-left:3px solid var(--ink)}
+</style>
+<section class="band" id="preguntas" style="border-top:1px solid var(--rule)">
+ <div class="wrap">
+  <h2><span class="sn">3.5</span>Preguntas de repaso</h2>
+  <p class="in">Las siete primeras preguntas son de comprensión y las tres últimas, de valoración.</p>
+  <div class="qz">
+   <details><summary>1. ¿Por qué niega Trevijano que la autodeterminación sea un derecho democrático?</summary><p>Porque las naciones no son productos jurídicos del ejercicio de un derecho ni frutos de un contrato de sociedad (p. 136). La cuestión nacional depende de factores involuntarios que ninguna mayoría puede alterar sin la fuerza (p. 126). Un individuo puede cambiar de nacionalidad, pero una mayoría territorial no puede crear por acuerdo una nueva nación.</p></details>
+   <details><summary>2. ¿Qué distingue el separatismo de la libertad de residencia?</summary><p>La libertad de residencia es un derecho humano de la persona individual, que puede vivir donde y con quien quiera. El separatismo invoca un supuesto derecho natural de las nacionalidades lingüísticas, es decir, un derecho colectivo que el texto no reconoce (pp. 126 y 136).</p></details>
+   <details><summary>3. ¿Qué función cumple el excurso de economía política dentro del fragmento?</summary><p>Explica el proceso que ha llevado a la crisis del Estado de bienestar y al nuevo triunfo del mercado sobre el Estado. Sin conocerlo, según Trevijano, no se entiende la facilidad con que se socava la base nacional del Estado desde las autonomías y desde Maastricht (p. 129).</p></details>
+   <details><summary>4. ¿Cómo enlaza el texto el monetarismo con el nacionalismo regional?</summary><p>Afirma que el monetarismo inspiró Maastricht y despertó sentimientos nacionalistas en las regiones (p. 131), pero no explica el mecanismo. Una lectura posible enlaza ese pasaje con las pp. 155–156: la posmodernidad impide definir el interés general, el Estado cede la democracia cultural a las autonomías y el nacionalismo periférico encuentra en ellas «campo abonado».</p></details>
+   <details><summary>5. ¿Qué diferencia hay entre libertad política y libertades civiles, y cómo se aplica a la transición?</summary><p>La libertad política es la capacidad de los ciudadanos de decidir sobre el poder del Estado; las libertades civiles son derechos individuales en la vida privada. Según Trevijano, el 68 dio prioridad a las libertades civiles sobre la libertad política (p. 133), y el consenso de la transición sacrificó la libertad política a las libertades civiles (p. 152). Por eso el consenso perpetuó la falta de libertad política de la dictadura «dando muchas libertades» (p. 136).</p></details>
+   <details><summary>6. ¿A quién atribuye Trevijano la principal responsabilidad en la «deconstrucción» nacional de España?</summary><p>A los renegados del nacionalismo franquista (p. 146). También responsabiliza a los nacionalismos periféricos y al Partido Socialista (p. 142), y advierte que el pueblo español no es una simple víctima inocente de sus clases dirigentes (p. 146).</p></details>
+   <details><summary>7. ¿Por qué califica de parasitarios a los nacionalismos y qué remedio propone?</summary><p>Porque son oposiciones que necesitan vivir, por ambición de poder, en el seno del Estado al que se oponen, y por eso a veces apoyan al Gobierno (p. 158). El remedio es la democracia política, que combinaría la institución representativa en el legislativo con la gubernativa en el ejecutivo y no permitiría ni el separatismo ni el centralismo (p. 158).</p></details>
+   <details><summary>8. Valoración: ¿es compatible la tesis de la nación como hecho involuntario con el artículo 2 de la Constitución de 1978?</summary><p>Hay argumentos en ambos sentidos. El artículo 2 se fundamenta en «la indisoluble unidad de la Nación española», lo que coincide con la tesis de que la nación precede a la voluntad constituyente. Pero también reconoce «nacionalidades y regiones». Trevijano escribe entre comillas el término «nacionalidad» (p. 125), lo que indica que no lo acepta. La respuesta debe aclarar qué entiende cada parte por nación.</p></details>
+   <details><summary>9. Valoración: ¿cómo respondería un defensor de la teoría plebiscitaria de la secesión?</summary><p>Diría que, si un territorio tiene una mayoría clara y estable a favor de separarse, negarle ese derecho viola la autonomía política de sus habitantes (Beran, Wellman). Trevijano replicaría que la mayoría no puede decidir quién forma el pueblo que decide, que es el problema de la delimitación del <i>demos</i> señalado por Dahl y Whelan, y que la nación depende de factores involuntarios (pp. 126 y 136).</p></details>
+   <details><summary>10. Valoración: ¿se sostiene la explicación del terrorismo que ofrece el texto?</summary><p>Trevijano afirma que «hay terrorismo no porque haya radicalismo nacionalista, sino porque no hay total libertad de expresión para las ideas separatistas» (p. 126). Los datos obligan a matizarla: ETA cometió más asesinatos que nunca entre 1978 y 1980, cuando las ideas independentistas ya se defendían públicamente y Herri Batasuna concurría a las elecciones.</p></details>
+  </div>
+ </div>
+</section>
+
+<style>
+.idx{list-style:none;margin:18px 0 0;padding:0;font-size:14px}
+.idx li{break-inside:avoid;padding:5px 0;border-top:1px solid var(--soft)}
+.idx b{font-weight:600}
+.idx .pg{color:var(--mute);white-space:nowrap}
+@media(min-width:900px){.idx{columns:2 30ch;column-gap:48px}}
+</style>
+<section class="band" id="indice" style="border-top:6px solid var(--ink)">
+ <div class="wrap">
+  <h2>Índice onomástico</h2>
+  <p class="in">Personas citadas por Trevijano o en los comentarios, con enlace a su artículo de la Wikipedia en inglés cuando existe. Las páginas remiten al fragmento, y «alusión» indica que el texto evoca a la persona o su obra sin nombrarla; los números precedidos de § remiten a las secciones anteriores.</p>
+  <ul class="idx">
+   <li><b>Aguilar, Paloma</b>. Politóloga; estudió la memoria de la Guerra Civil en la transición (1996). <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Alberto_Alesina">Alesina, Alberto</a></b> (1957–2020). Economista; con Enrico Spolaore relacionó la integración económica con el tamaño de las naciones. <span class="pg">§ 1.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/José_Álvarez_Junco">Álvarez Junco, José</a></b>. Historiador de la nacionalización española en el siglo XIX. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Benedict_Anderson">Anderson, Benedict</a></b> (1936–2015). Teórico de la nación como «comunidad imaginada». <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Hannah_Arendt">Arendt, Hannah</a></b> (1906–1975). Filósofa política; libertad y acción pública. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Aristotle">Aristóteles</a></b> (384–322 a. C.). Trevijano invierte su tesis de que el Estado nace de la agrupación de familias. <span class="pg">p. 128</span></li>
+   <li><b>Baby, Sophie</b>. Historiadora de la violencia política en la transición. <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Bertrand_Barère">Barère, Bertrand</a></b> (1755–1841). Miembro de la Convención; autor del informe de 1794 sobre las lenguas regionales. <span class="pg">§ 3.4</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Robert_Barro">Barro, Robert</a></b>. Economista; con David Gordon formuló en 1983 el argumento de la credibilidad monetaria. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Otto_Bauer">Bauer, Otto</a></b> (1881–1938). Austromarxista; propuso la autonomía cultural de las nacionalidades. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Jeremy_Bentham">Bentham, Jeremy</a></b> (1748–1832). Fundador del utilitarismo; ya admitía la utilidad decreciente de la riqueza. <span class="pg">§ 2.3</span></li>
+   <li><b>Beran, Harry</b>. Filósofo; teoría plebiscitaria de la secesión (1984). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Isaiah_Berlin">Berlin, Isaiah</a></b> (1909–1997). <i>Dos conceptos de libertad</i> (1958). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Otto_von_Bismarck">Bismarck, Otto von</a></b> (1815–1898). Canciller alemán; creó los primeros seguros sociales. <span class="pg">pp. 129–130</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Allen_Buchanan">Buchanan, Allen</a></b>. Filósofo; teoría remedial de la secesión (1991). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Charles_I_of_England">Carlos I de Inglaterra</a></b> (1600–1649). Su ejecución precedió a la Commonwealth. <span class="pg">p. 139</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Alfred_Cobban">Cobban, Alfred</a></b> (1901–1968). Historiador; criticó la interpretación social de la Revolución Francesa. <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Benjamin_Constant">Constant, Benjamin</a></b> (1767–1830). Distinguió la libertad de los antiguos y la de los modernos (1819). <span class="pg">§§ 1.3 y 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Robert_A._Dahl">Dahl, Robert A.</a></b> (1915–2014). Politólogo; problema de la delimitación del <i>demos</i>. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Charles_de_Gaulle">De Gaulle, Charles</a></b> (1890–1970). Presidente de Francia; citado a propósito de 1968. <span class="pg">p. 133</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/René_Descartes">Descartes, René</a></b> (1596–1650). «El filósofo del método»; <i>Las pasiones del alma</i> (1649). <span class="pg">p. 138</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Georges_Dumézil">Dumézil, Georges</a></b> (1898–1986). Teoría de las tres funciones indoeuropeas, a la que alude el texto. <span class="pg">p. 127</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Maurice_Duverger">Duverger, Maurice</a></b> (1917–2014). Leyes sobre los efectos de los sistemas electorales. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Francis_Ysidro_Edgeworth">Edgeworth, Francis Ysidro</a></b> (1845–1926). Dedujo en 1897 la progresividad fiscal de la utilidad decreciente. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Barry_Eichengreen">Eichengreen, Barry</a></b>. Historiador económico de la Europa de posguerra. <span class="pg">§ 3.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/John_Elliott_(historian)">Elliott, John H.</a></b> (1930–2022). Historiador; concepto de «monarquía compuesta». <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Friedrich_Engels">Engels, Friedrich</a></b> (1820–1895). <i>El origen de la familia, la propiedad privada y el Estado</i> (1884). <span class="pg">p. 128 (alusión); § 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Francisco_Franco">Franco, Francisco</a></b> (1892–1975). Dictador; citado como «el general Franco». <span class="pg">p. 133</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Milton_Friedman">Friedman, Milton</a></b> (1912–2006). Economista de la Escuela de Chicago; monetarismo. <span class="pg">p. 135; § 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/François_Furet">Furet, François</a></b> (1927–1997). Historiador revisionista de la Revolución Francesa. <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/John_Kenneth_Galbraith">Galbraith, John Kenneth</a></b> (1908–2006). Economista; poder de mercado y precios administrados. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Antonio_García-Trevijano">García-Trevijano, Antonio</a></b> (1927–2018). Jurista y notario; promotor de la Junta Democrática de España (1974) y crítico del régimen de la transición. El título del libro al que pertenece el fragmento no figura en él y debe tomarse de la edición que se maneje. <span class="pg">pp. 125–158</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Ernest_Gellner">Gellner, Ernest</a></b> (1925–1995). Teoría modernista del nacionalismo. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Felipe_González">González, Felipe</a></b>. Presidente del Gobierno entre 1982 y 1996. <span class="pg">pp. 144 y 153</span></li>
+   <li><b>Gordon, David B.</b> Economista; véase Barro. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Antonio_Gramsci">Gramsci, Antonio</a></b> (1891–1937). Teoría de la hegemonía. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Jürgen_Habermas">Habermas, Jürgen</a></b>. Difundió el «patriotismo constitucional» en 1986. <span class="pg">§ 1.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/David_Harvey">Harvey, David</a></b>. Geógrafo marxista; el neoliberalismo como restauración del poder de clase (2005). <span class="pg">§ 2.4</span></li>
+   <li><b>Henshall, Nicholas</b>. Historiador; discute el alcance del absolutismo (1992). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Johann_Gottfried_Herder">Herder, Johann Gottfried</a></b> (1744–1803). Inspirador de la idea romántica de «espíritu del pueblo». <span class="pg">p. 137 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/John_Hicks">Hicks, John</a></b> (1904–1989). Su síntesis de 1937 leyó a Keynes como un caso particular. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Adolf_Hitler">Hitler, Adolf</a></b> (1889–1945). Inició en 1933 un plan de obras financiado con déficit. <span class="pg">p. 130</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Thomas_Hobbes">Hobbes, Thomas</a></b> (1588–1679). <i>Leviatán</i> (1651). <span class="pg">p. 138</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Eric_Hobsbawm">Hobsbawm, Eric</a></b> (1917–2012). Historiador; teoría modernista de la nación. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Lyndon_B._Johnson">Johnson, Lyndon B.</a></b> (1908–1973). Presidente de Estados Unidos; citado a propósito de 1968. <span class="pg">p. 133</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Juan_Carlos_I">Juan Carlos I</a></b>. Rey de España entre 1975 y 2014. <span class="pg">pp. 144–146</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Santos_Juliá">Juliá, Santos</a></b> (1940–2019). Historiador; discutió la tesis del «pacto de silencio» (2003). <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Nicholas_Kaldor">Kaldor, Nicholas</a></b> (1908–1986). Economista; dinero endógeno. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Michał_Kalecki">Kalecki, Michał</a></b> (1899–1970). Aspectos políticos del pleno empleo (1943). <span class="pg">§ 2.4</span></li>
+   <li><b>Katz, Richard S.</b> Politólogo; con Peter Mair, el «partido cártel» (1995). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/John_Maynard_Keynes">Keynes, John Maynard</a></b> (1883–1946). <i>Teoría general de la ocupación, el interés y el dinero</i> (1936). <span class="pg">pp. 130–131; § 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Hans_Kohn">Kohn, Hans</a></b> (1891–1971). Distinción entre nacionalismo cívico y étnico. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Finn_E._Kydland">Kydland, Finn E.</a></b> Economista; con Prescott, la inconsistencia temporal de la política (1977). <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Étienne_de_La_Boétie">La Boétie, Étienne de</a></b> (1530–1563). <i>Discurso de la servidumbre voluntaria</i>. <span class="pg">pp. 151 y 156 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Georges_Lefebvre">Lefebvre, Georges</a></b> (1874–1959). Historiador de la interpretación social de la Revolución. <span class="pg">§ 3.1</span></li>
+   <li><b>Leibholz, Gerhard</b> (1901–1982). Teórico del Estado de partidos (<i>Parteienstaat</i>). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Vladimir_Lenin">Lenin, Vladímir</a></b> (1870–1924). Defendió en 1914 el derecho de las naciones a la autodeterminación. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Arend_Lijphart">Lijphart, Arend</a></b>. Teoría de la democracia de consenso. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Juan_José_Linz">Linz, Juan José</a></b> (1926–2013). Distinción entre regímenes autoritarios y totalitarios; riesgos del presidencialismo. <span class="pg">§§ 2.1 y 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/David_Lloyd_George">Lloyd George, David</a></b> (1863–1945). Primer ministro británico; seguros sociales. <span class="pg">pp. 129–130</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Rosa_Luxemburg">Luxemburgo, Rosa</a></b> (1871–1919). Rechazó la autodeterminación como concesión al nacionalismo. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Peter_Mair">Mair, Peter</a></b> (1951–2011). Politólogo; véase Katz. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Joseph_de_Maistre">Maistre, Joseph de</a></b> (1753–1821). Trevijano invierte su frase sobre el gobierno que merece cada nación. <span class="pg">p. 147 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Herbert_Marcuse">Marcuse, Herbert</a></b> (1898–1979). Escuela de Fráncfort; citado a propósito de 1968. <span class="pg">p. 132</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Alfred_Marshall">Marshall, Alfred</a></b> (1842–1924). Suponía constante la utilidad marginal del dinero para gastos pequeños. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Karl_Marx">Marx, Karl</a></b> (1818–1883). Base económica y superestructura (1859); <i>El 18 Brumario</i> (1852). <span class="pg">p. 155 (alusión); § 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Gardiner_Means">Means, Gardiner</a></b> (1896–1988). Acuñó la noción de «precios administrados». <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Friedrich_Meinecke">Meinecke, Friedrich</a></b> (1862–1954). Distinción entre nación política y nación cultural (1908). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Klemens_von_Metternich">Metternich, Klemens von</a></b> (1773–1859). Calificó a Italia de mera expresión geográfica. <span class="pg">p. 143 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Jules_Michelet">Michelet, Jules</a></b> (1798–1874). Historiador de la Revolución Francesa. <span class="pg">p. 140</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Robert_Michels">Michels, Robert</a></b> (1876–1936). «Ley de hierro de la oligarquía» (1911). <span class="pg">§§ 1.3 y 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Ralph_Miliband">Miliband, Ralph</a></b> (1924–1994). Debate con Poulantzas sobre la autonomía del Estado. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/José_Millán-Astray">Millán-Astray, José</a></b> (1879–1954). Se le atribuye el grito «¡muera la inteligencia!» (Salamanca, 1936); Severiano Delgado (2019) ha puesto en duda la versión canónica de la escena. <span class="pg">p. 151 (alusión)</span></li>
+   <li><b>Morán, Gregorio</b>. Periodista; lectura crítica de la transición (1991). <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Gaetano_Mosca">Mosca, Gaetano</a></b> (1858–1941). Acuñó la expresión «clase política». <span class="pg">passim</span></li>
+   <li><b>Muñoz Sánchez, Antonio</b>. <i>El amigo alemán</i> (2012). <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Gunnar_Myrdal">Myrdal, Gunnar</a></b> (1898–1987). Economista sueco; déficit anticíclico. <span class="pg">p. 130</span></li>
+   <li><b>O'Connor, James</b>. <i>La crisis fiscal del Estado</i> (1973). <span class="pg">§ 2.4</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Claus_Offe">Offe, Claus</a></b>. Contradicciones del Estado de bienestar (1984). <span class="pg">§ 2.4</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/José_Ortega_y_Gasset">Ortega y Gasset, José</a></b> (1883–1955). «Proyecto sugestivo de vida en común», <i>España invertebrada</i> (1921). <span class="pg">p. 137 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Moisey_Ostrogorsky">Ostrogorski, Moiséi</a></b>. Crítico de la organización de los partidos (1902). <span class="pg">§§ 1.3 y 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Vilfredo_Pareto">Pareto, Vilfredo</a></b> (1848–1923). Teoría de la circulación de las élites. <span class="pg">p. 144 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Philip_Pettit">Pettit, Philip</a></b>. Republicanismo. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Edmund_Phelps">Phelps, Edmund</a></b>. Curva de Phillips aumentada con expectativas (1967). <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Arthur_Cecil_Pigou">Pigou, Arthur Cecil</a></b> (1877–1959). <i>The Economics of Welfare</i> (1920). <span class="pg">p. 130; § 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Karl_Polanyi">Polanyi, Karl</a></b> (1886–1964). <i>La gran transformación</i> (1944), análogo clásico de la lucha entre mercado y Estado. <span class="pg">§ 2.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Nicos_Poulantzas">Poulantzas, Nicos</a></b> (1936–1979). Noción de «bloque en el poder». <span class="pg">§ 3.2</span></li>
+   <li><b>Powell, Charles</b>. <i>El amigo americano</i> (2011). <span class="pg">§ 3.1</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Edward_C._Prescott">Prescott, Edward C.</a></b> (1940–2022). Economista; véase Kydland. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Adam_Przeworski">Przeworski, Adam</a></b>. Politólogo; teoría de las transiciones pactadas (1991). <span class="pg">§ 3.4</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/John_Rawls">Rawls, John</a></b> (1921–2002). <i>Teoría de la justicia</i> (1971), que el texto fecha en 1972. <span class="pg">p. 157</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Ernest_Renan">Renan, Ernest</a></b> (1823–1892). «Plebiscito diario», <i>¿Qué es una nación?</i> (1882). <span class="pg">p. 137 (alusión)</span></li>
+   <li><b>Riquer, Borja de</b>. Historiador; tesis de la «débil nacionalización» española. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Lionel_Robbins">Robbins, Lionel</a></b> (1898–1984). Criticó en 1932 las comparaciones interpersonales de utilidad. <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Maximilien_Robespierre">Robespierre, Maximilien</a></b> (1758–1794). Dirigente jacobino durante el Terror. <span class="pg">p. 129</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Christina_Romer">Romer, Christina</a></b>. Economista; causas de la recuperación estadounidense (1992). <span class="pg">§ 3.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Franklin_D._Roosevelt">Roosevelt, Franklin D.</a></b> (1882–1945). Presidente de Estados Unidos; New Deal. <span class="pg">p. 130</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau">Rousseau, Jean-Jacques</a></b> (1712–1778). Noción de voluntad general. <span class="pg">p. 157</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Joseph_Schumpeter">Schumpeter, Joseph</a></b> (1883–1950). Economista; definición mínima de democracia. <span class="pg">p. 131; § 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Anna_Schwartz">Schwartz, Anna</a></b> (1915–2012). Con Friedman, <i>Historia monetaria de los Estados Unidos</i> (1963). <span class="pg">§ 2.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Jean-Jacques_Servan-Schreiber">Servan-Schreiber, Jean-Jacques</a></b> (1924–2006). Periodista y político francés; acto de 1968 en Madrid. <span class="pg">p. 133</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Emmanuel_Joseph_Sieyès">Sieyès, Emmanuel-Joseph</a></b> (1748–1836). Opuso la «Re-pública» a la «Re-total». <span class="pg">p. 157</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Anthony_D._Smith">Smith, Anthony D.</a></b> (1939–2016). Enfoque etnosimbolista de la nación. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Albert_Soboul">Soboul, Albert</a></b> (1914–1982). Historiador de la interpretación social de la Revolución. <span class="pg">§ 3.1</span></li>
+   <li><b>Spolaore, Enrico</b>. Economista; véase Alesina. <span class="pg">§ 1.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Joseph_Stalin">Stalin, Iósif</a></b> (1878–1953). Definió la nación en 1913. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Alfred_Stepan">Stepan, Alfred</a></b> (1936–2017). Con Linz, consolidación democrática (1996). <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Dolf_Sternberger">Sternberger, Dolf</a></b> (1907–1989). Acuñó el «patriotismo constitucional» (1979). <span class="pg">§ 1.3</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Adolfo_Suárez">Suárez, Adolfo</a></b> (1932–2014). Presidente del Gobierno entre 1976 y 1981. <span class="pg">pp. 144 y 146</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Virgil">Virgilio</a></b> (70–19 a. C.). <i>Eneida</i>; piedad de Eneas hacia Anquises. <span class="pg">p. 137 (alusión)</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Paul_Volcker">Volcker, Paul</a></b> (1927–2019). Presidente de la Reserva Federal entre 1979 y 1987. <span class="pg">§ 3.3</span></li>
+   <li><b>Wellman, Christopher</b>. Filósofo; teoría plebiscitaria de la secesión (2005). <span class="pg">§ 3.2</span></li>
+   <li><b>Whelan, Frederick</b>. Politólogo; problema de la delimitación del <i>demos</i>. <span class="pg">§ 3.2</span></li>
+   <li><b><a href="https://en.wikipedia.org/wiki/Karl_August_Wittfogel">Wittfogel, Karl August</a></b> (1896–1988). <i>Despotismo oriental</i> (1957), «sociedad hidráulica». <span class="pg">p. 128 (alusión); § 3.4</span></li>
+  </ul>
+  <p class="note" style="margin-top:18px">Las citas entre comillas angulares con indicación de página reproducen literalmente el fragmento de Antonio García-Trevijano (pp. 125–158). Javier Valenzuela Reina, 2026. Esta guía se publica con la licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, que no se aplica a las citas del libro.</p>
+ </div>
+</section>
+
+<script>
+{
+const WK='https://en.wikipedia.org/wiki/';
+const ERAS=[
+ {n:'Imperios fluviales',y:'Edad del Bronce',p:'pp. 127–128',wE:3,wM:0,mE:'',mM:'Sin leyes de mercado',
+  sys:['Monarquía aristocrática y esclavista','Trevijano describe una sociedad estatal fundada «sobre una base aristocrática y esclavista» (p. 128), en la que productores y esclavos no participan en el poder.'],
+  en:'agua de regadío y trabajo esclavo',mo:'plata al peso y grano',
+  e:['E','La nobleza sacerdotal y militar monopoliza la distribución del agua de regadío (p. 128).'],
+  m:['E','Según Trevijano, la misma nobleza monopoliza la acuñación de la moneda (p. 128). Conviene precisar que la moneda acuñada aparece en Lidia hacia el siglo VII a. C.; los primeros Estados usaban como divisa la plata pesada y el grano. La tesis de fondo, el control estatal del medio de cambio, se mantiene.',[]],
+  A:[['no','Nobleza sacerdotal y militar','E'],['pr','Productores y esclavos','S',1]],L:[['no','pr','c']],
+  t:'El excedente que produce el regadío divide la sociedad en las tres funciones de guerreros, sacerdotes y productores, y da origen a la esclavitud y al Estado (pp. 127–128). Como esa sociedad descansa sobre una base aristocrática y esclavista, no necesita calcular los costes de producción, y su economía carece de leyes de mercado. Las nociones de precio justo y salario justo someten la práctica económica a la moral distributiva: «lo suyo no lo definía el mercado, sino la equidad» (p. 128).'},
+ {n:'Edad Media',y:'Siglos V–XV',p:'p. 128',wE:0,wM:1,mE:'Sin Estado nacional',mM:'',
+  sys:['Feudalismo','Trevijano subraya la falta de Estado nacional (p. 128). El poder político se reparte entre el rey, los señores, la Iglesia y las ciudades, y no existe una ciudadanía política.',[]],
+  en:'trabajo de siervos ligados a la tierra',mo:'moneda señorial y letras de cambio',
+  e:['S','La energía es la fuerza de trabajo de los siervos, ligados a la tierra de sus señores por vínculos de vasallaje. El texto habla de un «modo feudal de producción» (p. 128).'],
+  m:['M','Según Trevijano, «la orden de los Templarios era el banco central» (p. 128). La fórmula vale en sentido amplio: las órdenes militares y las primeras casas de banca italianas prestaban, custodiaban y transferían dinero entre reinos, mientras el derecho de acuñar se repartía entre reyes, señores, obispados y ciudades.',[['https://revistas.ucm.es/index.php/DOCU/article/download/DOCU0404220121A/19151/20094','De Francisco Olmos, revista Documenta & Instrumenta']]],
+  A:[['or','Órdenes militares y banqueros','M'],['se','Señores feudales y clero','S'],['si','Siervos','S',1]],L:[['se','si','c']],
+  t:'Como no existe un Estado nacional, el mercado europeo es homogéneo: comparte «una misma lengua (latín), una misma religión (cristiandad), un mismo derecho (romano)» y un mismo modo feudal de producción (p. 128). Trevijano sostiene que el Mercado Común añora precisamente esa homogeneidad.'},
+ {n:'Estado absoluto',y:'Siglo XVI–1789',p:'pp. 128–129',wE:3,wM:1,mE:'',mM:'',
+  sys:['Monarquía absoluta','Según Trevijano, los monarcas españoles y franceses tuvieron que recurrir al absolutismo para asegurar la unidad del Estado moderno (p. 139).'],
+  en:'trabajo agrícola ligado a la tierra',mo:'oro y plata acuñados por la Corona',
+  e:['S','La distribución de la energía sigue ligada a la propiedad feudal y a la agricultura hasta la máquina de vapor (pp. 128–129).'],
+  m:['E','La acuñación de moneda es una regalía, es decir, un derecho exclusivo del rey.',[['https://dialnet.unirioja.es/descarga/articulo/6596817.pdf','Cano Borrego, «El derecho monetario castellano en la Edad Moderna»']]],
+  A:[['mo','Monarquía y aristocracia terrateniente','E'],['bu','Burguesía: fabricantes y comerciantes','M',1],['ca','Campesinado','S',1]],L:[['mo','bu','c']],
+  t:'El Estado renace tras la Edad Media. Bajo el Estado absoluto, el poder de la propiedad agrícola domina y humilla a fabricantes y comerciantes (p. 129). Este orden dura hasta que la máquina de vapor independiza la energía de la propiedad feudal y de la agricultura.'},
+ {n:'Revolución Francesa',y:'1789–1794',p:'p. 129',wE:2,wM:2,mE:'',mM:'La burguesía mercantil ocupa ahora el Estado',
+  sys:['Monarquía constitucional y República jacobina','La burguesía conquista el poder legislativo «en el marco constitucional de la soberanía del Estado monárquico»; después, el «Terror nacionalista del Estado jacobino» desemboca en la dictadura de Robespierre (p. 129).',null,['Monarquía constitucional','República jacobina']],
+  en:'trabajo agrícola y primeras máquinas de vapor',mo:'asignados (papel moneda)',
+  e:['N','El texto vincula el cambio a la máquina de vapor (p. 129). Conviene precisar que en la Francia de 1789–1794 su uso era todavía escaso; la revolución industrial fue sobre todo británica.',[]],
+  m:['E','El Gobierno revolucionario emite su propio papel moneda, los asignados, que acaban depreciándose.',[['https://napoleononline.ca/2011/01/banque-de-france','Napoleon Online, «Banque de France»']]],
+  A:[['bu','Burguesía del Tercer Estado','E'],['pu','Pueblo llano','S'],['ar','Aristocracia terrateniente','S',1]],L:[['bu','pu','p'],['bu','ar','c']],
+  t:'Fabricantes y comerciantes se toman la revancha sobre la propiedad agrícola que los había humillado. Con la ayuda del pueblo conquistan el poder legislativo, que el texto califica de nacional, dentro de la soberanía del Estado monárquico (p. 129).'},
+ {n:'Estado liberal',y:'1795–1929',p:'pp. 129–130',wE:1,wM:3,mE:'Estado mínimo al servicio del pacto',mM:'',
+  sys:['Liberalismo censitario','Según Trevijano, las revoluciones europeas de 1848 cambiaron en sentido democrático la idea liberal (p. 134). Durante buena parte del siglo XIX, sin embargo, el sufragio fue censitario: solo votaban los propietarios.',[]],
+  en:'carbón y máquina de vapor',mo:'patrón oro y billetes de bancos privados',
+  e:['M','Con la máquina de vapor, la energía queda en manos de fabricantes y comerciantes (pp. 128–129).'],
+  m:['M','El nuevo capital financiero pacta con el antiguo capital inmobiliario. El Banco de Francia, fundado en 1800, es una sociedad privada de accionistas que emite los billetes.',[['https://www.banque-france.fr/en/banque-de-france/institution-rooted-history/founding-history-banque-de-france','Banque de France, historia de la institución']]],
+  A:[['fi','Burguesía financiera','M'],['in','Propietarios inmobiliarios','M'],['pu','Clases trabajadoras','S',1]],L:[['fi','in','p']],
+  t:'El Terror jacobino enseña a la burguesía que su interés no está en la alianza con los pobres. Tras la caída de Robespierre, el capital financiero pacta con el inmobiliario y deja al pueblo fuera del pacto. Según Trevijano, ese pacto expresa «la clara victoria del mercado sobre el Estado» (p. 129), aunque en esta misma época Bismarck y Lloyd George crean los seguros sociales (pp. 129–130).'},
+ {n:'Comunismo',y:'Rusia, desde 1917',p:'pp. 129 y 132',wE:3,wM:0,mE:'',mM:'Mercado sustituido por el plan',
+  sys:['Totalitarismo de partido único','El texto cuenta el comunismo entre los «dos modelos de Estado totalitario» (p. 129).'],
+  en:'carbón, petróleo y electricidad planificados',mo:'banca única del Estado',
+  e:['E','El plan GOELRO de electrificación (1920) y los planes quinquenales sitúan la energía bajo el control directo del Estado.',[[WK+'GOELRO_plan','GOELRO']]],
+  m:['E','El Banco del Estado (Gosbank), creado en 1921, concentra la emisión de moneda y el crédito al servicio del plan.',[[WK+'Gosbank','State Bank of the USSR']]],
+  A:[['pc','Burocracia del partido comunista','E'],['ob','Clase obrera','S']],L:[['pc','ob','p']],
+  t:'Poco antes de la Gran Depresión surgen «los dos grandes enemigos estatales del mercado: el comunismo en Rusia y el fascismo en Italia» (p. 129). El comunismo conquista el Estado apoyándose en la clase obrera. Más adelante, Trevijano llama al socialismo real «capitalismo de Estado» (p. 132).'},
+ {n:'Fascismo',y:'Italia, 1922–1943; Alemania, 1933–1945',p:'pp. 129–130',wE:3,wM:1,mE:'',mM:'Empresas privadas subordinadas al Estado',
+  sys:['Totalitarismo de partido único','Según Trevijano, «toda la Europa continental cae bajo uno de los dos modelos de Estado totalitario» (p. 129). Conviene matizar la generalización: Francia, el Benelux, Escandinavia, Suiza y Checoslovaquia hasta 1938 siguieron siendo democracias, y muchas dictaduras de la época eran autoritarias más que totalitarias, según la distinción de Juan Linz.',[]],
+  en:'carbón e industria pesada dirigidos por el Estado',mo:'moneda inconvertible y deuda encubierta',
+  e:['E','En Italia, el Instituto para la Reconstrucción Industrial (IRI), creado en 1933, convierte al Estado en propietario de buena parte de la industria pesada y de la banca.',[[WK+'Istituto_per_la_Ricostruzione_Industriale','Istituto per la Ricostruzione Industriale']]],
+  m:['E','En Alemania, el Reichsbank de Hjalmar Schacht financia desde 1934 el rearme con los efectos Mefo, una forma encubierta de deuda pública.',[[WK+'Mefo_bills','Mefo bill']]],
+  A:[['pf','Burocracia del partido fascista','E'],['pb','Pequeña burguesía','S']],L:[['pf','pb','p']],
+  t:'El fascismo conquista el Estado apoyándose en la pequeña burguesía (p. 129). En Alemania, Hitler inicia en 1933 «un vasto plan de obras, financiado con el déficit presupuestario» (p. 130), que según Trevijano casi suprimió el paro en tres años; los datos de la sección 3.3 matizan esa rapidez.'},
+ {n:'New Deal',y:'Estados Unidos, 1933–1945',p:'pp. 129–130',wE:2,wM:2,mE:'',mM:'',
+  sys:['Democracia liberal','Según Trevijano, durante la crisis los países anglosajones piden al Estado que intervenga en la economía y proteja a los damnificados por el mercado «sin perder las libertades» (p. 129).'],
+  en:'petróleo, carbón e hidroelectricidad',mo:'dólar desligado del oro',
+  e:['E','El New Deal crea en 1933 la Autoridad del Valle del Tennessee, una corporación federal que produce y distribuye energía hidroeléctrica.',[['https://www.archives.gov/milestone-documents/tennessee-valley-authority-act','National Archives, Tennessee Valley Authority Act']]],
+  m:['E','Estados Unidos abandona el patrón oro en 1933, y el Gobierno federal recupera el control de su moneda. El gasto con déficit que cita el texto pertenece, en cambio, a la política fiscal.',[]],
+  A:[['cp','Clase política demócrata (Roosevelt)','E'],['em','Gran empresa y banca','M'],['da','Damnificados por el mercado','S']],L:[['cp','da','p']],
+  t:'Roosevelt adopta la «vía heterodoxa» del gasto con déficit, que según Trevijano sacó a la economía estadounidense de la depresión, la condujo a la victoria en la guerra y le abrió «una era de veinticinco años de prosperidad» (p. 130). La Teoría general de Keynes (1936) proporcionó después la justificación de esas medidas improvisadas.'},
+ {n:'Guerra Civil y franquismo',y:'España, 1936–1975',p:'pp. 141–142',wE:3,wM:2,mE:'',mM:'',
+  sys:['Dictadura','La dictadura continúa la guerra mediante la represión física y moral de los vencidos (p. 141).'],
+  en:'carbón, electricidad e industria pública',mo:'peseta emitida por un banco central dependiente',
+  e:['E','El Instituto Nacional de Industria, creado en 1941, concentra buena parte de la energía y de la industria pública.',[]],
+  m:['E','El Banco de España, nacionalizado en 1962, funciona como «un apéndice directo del Gobierno» que financia al Estado.',[['https://www.congreso.es/public_oficiales/L5/SEN/BOCG/II/II0024A.PDF','Proyecto de Ley de Autonomía del Banco de España']]],
+  A:[['di','Burocracia militar y del Movimiento','E'],['gi','Oligarquía financiera e industrial','M'],['co','Clase obrera','S',1],['na','Nacionalismos catalán y vasco','S',1]],L:[['di','gi','p'],['di','co','c'],['di','na','c']],
+  t:'Esta era y la de la transición son españolas; las demás describen Europa, Rusia o Estados Unidos. La Guerra Civil rompe el equilibrio entre clases y nacionalidades, y la dictadura lo altera definitivamente. Según Trevijano, ni la conciencia obrera ni los nacionalismos salen de ella con la autenticidad moral que tuvieron bajo la represión, y los mismos grupos de interés económico conservan el control del Estado después (pp. 141–142).'},
+ {n:'Estado de bienestar',y:'1945–1973',p:'pp. 129–132',wE:3,wM:2,mE:'',mM:'',
+  sys:['Estado de partidos','Tras 1945, según Trevijano, la victoria de Estados Unidos «instaura el Estado de partidos» en Europa (p. 129). En 1968 se pone de manifiesto la falta de libertad política para participar en lo público fuera de los cauces parlamentarios (p. 132).'],
+  en:'petróleo barato; carbón y electricidad nacionalizados',mo:'bancos centrales públicos y sistema de Bretton Woods',
+  e:['E','Tras la guerra se nacionaliza la energía: el Reino Unido aprueba en 1946 la nacionalización del carbón, y Francia nacionaliza ese mismo año la electricidad y el gas.',[['https://en.wikipedia.org/wiki/Coal_Industry_Nationalisation_Act_1946','Coal Industry Nationalisation Act 1946'],['https://www.cambridge.org/core/journals/american-political-science-review/article/nationalised-industries-in-britain-and-france/61230109148186EA25C998DF4068D40A','APSR, «Nationalised Industries in Britain and France»']]],
+  m:['E','Los bancos centrales pasan a manos públicas: el Banco de Francia, por una ley de diciembre de 1945, y el Banco de Inglaterra en 1946.',[['https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006072686/','Légifrance, ley de 2 de diciembre de 1945'],['https://en.wikipedia.org/wiki/Bank_of_England_Act_1946','Bank of England Act 1946']]],
+  A:[['cp','Clase política','E'],['mn','Monopolios','M'],['ob','Clase obrera','S'],['jv','Estudiantes e intelectuales','S',1]],L:[['cp','mn','p'],['ob','mn','p'],['jv','cp','c']],
+  t:'Con Pigou y Keynes, el Estado gana la hegemonía mediante la macroeconomía, mientras el mercado conserva la microeconomía. La vida oficial queda ordenada por el Estado y los monopolios, y las capas obreras se convierten en aliadas leales del capital. En 1968, los estudiantes y los intelectuales se rebelan contra ese orden.'},
+ {n:'Crisis',y:'1968–1979',p:'pp. 131–135',wE:2,wM:2,mE:'',mM:'',
+  sys:['Estado de partidos','El Estado de partidos instaurado tras 1945 sigue vigente (p. 129).'],
+  en:'petróleo controlado por los países productores',mo:'monedas fiduciarias con cambios flotantes',
+  e:['S','Los países árabes vuelven a ligar las fuentes de energía a la propiedad territorial (p. 135).'],
+  m:['M','En 1971, Estados Unidos suspende la convertibilidad del dólar en oro, y hacia 1973 los tipos de cambio de las grandes monedas pasan a flotar en el mercado. La clasificación admite matices, porque el fin del patrón dólar-oro también amplió el margen de los bancos centrales.',[['https://history.state.gov/milestones/1969-1976/nixon-shock','Office of the Historian, «Nixon and the End of the Bretton Woods System»']]],
+  A:[['cp','Clase política','E'],['ga','Monopolios, patronales y sindicatos','M'],['ar','Países árabes productores','S']],L:[],
+  t:'Según Trevijano, gobiernos, monopolios, oligopolios, multinacionales, patronales y sindicatos actúan como grandes agentes de los precios. Su manipulación de los precios y el abuso del déficit socavan el Estado de bienestar. Siguen una reacción cultural, la de 1968; un «segundo atentado», la crisis energética de 1973; y un golpe decisivo, que el texto atribuye a la espiral inflacionaria y, «mejor dicho», al monetarismo.'},
+ {n:'Monetarismo y Maastricht',y:'Hasta 1992',p:'pp. 135–136',wE:1,wM:3,mE:'',mM:'',
+  sys:['Estado de partidos','Según Trevijano, la sociedad política oligárquica del Estado de partidos no corresponde a la sociedad civil (p. 155).'],
+  en:'energía privatizada',mo:'moneda gestionada por bancos centrales autónomos',
+  e:['M','En España, la privatización de Endesa comienza en 1988 con la venta en bolsa del 18 % de su capital.',[['https://sepi.es/en/node/615','SEPI, privatizaciones 1984–1996']]],
+  m:['M','Los bancos centrales, autónomos frente a los gobiernos, dirigen la política monetaria (p. 135).'],
+  A:[['cp','Clase política','E'],['fi','Capital financiero','M'],['bc','Banqueros centrales autónomos','M']],L:[['cp','fi','p']],
+  t:'Friedman atribuye la inflación al crecimiento de la masa monetaria. Según Trevijano, de esa doctrina se sigue que basta con entregar la política económica a banqueros autónomos. Trevijano presenta como «exactamente» ese programa el Tratado de Maastricht, que interpreta como una renovación del pacto entre la clase política y las finanzas que fundó el Estado liberal.'},
+ {n:'Transición española',y:'1976–1994',p:'pp. 136 y 141–149',wE:2,wM:3,mE:'',mM:'',
+  sys:['Monarquía parlamentaria','Para Trevijano, el consenso entre la clase política y el poder financiero «ha perpetuado la falta de libertad política de la dictadura dando muchas libertades» (p. 136).'],
+  en:'petróleo importado; privatización de Repsol',mo:'peseta; Banco de España dependiente hasta 1994',
+  e:['M','La privatización de Repsol, el grupo petrolero público creado en 1987, comienza en 1989, bajo los gobiernos de González, y concluye en 1997, ya con Aznar en el Gobierno.',[['https://core.ac.uk/download/19576339.pdf','Bosch Badía, «Repsol: de empresa pública a multinacional del petróleo»']]],
+  m:['E','El Banco de España depende del Gobierno hasta la Ley de Autonomía de 1994, que lo adapta a Maastricht. Trevijano habla, por su parte, de doce años de política monetarista del FMI (pp. 148–149).',[['https://www.congreso.es/public_oficiales/L5/SEN/BOCG/II/II0024A.PDF','Proyecto de Ley de Autonomía del Banco de España']]],
+  A:[['rf','Reformistas del franquismo','E'],['op','Partidos de la antigua oposición','E'],['pf','Poder financiero','M'],['na','Nacionalismos periféricos','S'],['ex','Estados Unidos y Alemania','S']],L:[['rf','op','p'],['op','pf','p'],['na','op','p'],['ex','rf','p']],
+  t:'Según Trevijano, la transición descansa en un pacto secreto entre la legalidad burocrática de la dictadura y la oposición clandestina, que entra así en el Estado de partidos. A ese pacto se suman los nacionalismos y el consenso entre la clase política y el poder financiero, y todo ello forma, a su juicio, una operación patrocinada por Estados Unidos y Alemania. La historiografía documenta el apoyo exterior, aunque no una operación concebida desde fuera (sección 3.1).'}
+];
+const L={E:'Estado',M:'Mercado',S:'Tierra',N:'Sin dato'};
+let cur=0;
+const erasEl=document.getElementById('eras'),card=document.getElementById('card'),bs=document.getElementById('balsvg');
+erasEl.innerHTML=ERAS.map((e,i)=>`<button id="era${i}" data-i="${i}" aria-pressed="false">${e.n}</button>`).join('');
+function wrap(t,max){if(t.length<=max)return [t];const w=t.split(' ');let a='',lines=[];for(const x of w){if((a+' '+x).trim().length>max&&a){lines.push(a);a=x}else a=(a+' '+x).trim()}lines.push(a);return lines.length>3?[lines[0],lines[1],lines.slice(2).join(' ')]:lines}
+const PH=l=>l===1?30:l===2?44:58;
+function tok(kind,col,x,y,r){return kind==='e'
+ ?`<g transform="translate(${x},${y})"><circle r="${r}" fill="${col}"/><path d="M${-r*0.18} ${-r*0.6}L${-r*0.42} ${r*0.08}H${-r*0.04}L${-r*0.2} ${r*0.62}L${r*0.42} ${-r*0.12}H${r*0.02}L${r*0.22} ${-r*0.6}Z" fill="#fff"/></g>`
+ :`<g transform="translate(${x},${y})"><circle r="${r}" fill="${col}"/><text y="${r*0.36}" text-anchor="middle" font-size="${r*1.05}" font-weight="700" fill="#fff" style="stroke:none">$</text></g>`}
+function drawBal(){
+ const W=bs.clientWidth,H=bs.clientHeight;if(!W||!H)return;
+ const e=ERAS[cur],n=W<520,gp=8,bandH=34,fy=bandH+10,sH=n?104:92,fh=H-fy-sH-gp,zw=(W-gp)/2;
+ const Z={E:{x:0,y:fy,w:zw,h:fh,c:'var(--sl)',f:'var(--slf)'},M:{x:zw+gp,y:fy,w:zw,h:fh,c:'var(--red)',f:'var(--redf)'},S:{x:0,y:H-sH,w:W,h:sH,c:'var(--ink)',f:'var(--gf)'}};
+ let s='';
+ const sy=e.sys,fs=n?12:14;
+ if(sy[3]){const hw=(W-gp)/2;sy[3].forEach((lb,k)=>{const x=k*(hw+gp);s+=`<rect x="${x+1}" y="1" width="${hw-2}" height="${bandH-2}" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="${x+10}" y="22" font-size="${fs}" font-weight="600" fill="var(--ink)" style="stroke:none">${lb}</text>`})}
+ else s+=`<rect x="1" y="1" width="${W-2}" height="${bandH-2}" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="10" y="22" font-size="${fs}" font-weight="600" fill="var(--ink)" style="stroke:none">${n?'':'Sistema político: '}${sy[0]}</text>`;
+ const sq=(x,y,k,c)=>[0,1,2].map(i=>`<rect x="${x+i*14}" y="${y}" width="10" height="10" fill="${i<k?c:'none'}" stroke="${c}" stroke-width="1.5"/>`).join('');
+ for(const k of ['E','M']){const z=Z[k];s+=`<rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}" fill="${z.c}" fill-opacity=".09" stroke="${z.c}" stroke-opacity=".35"/><text x="${z.x+12}" y="${z.y+24}" font-size="${n?15:17}" font-weight="700" fill="${z.c}">${L[k]}</text>${sq(n?z.x+12:z.x+96,n?z.y+34:z.y+14,k==='E'?e.wE:e.wM,z.c)}`;
+  const msg=(k==='E'?e.mE:e.mM)||'El texto no sitúa grupos aquí';if(!e.A.some(a=>a[2]===k)){const ml=wrap(msg,Math.floor((z.w-20)/7.6));s+=ml.map((l,j)=>`<text x="${z.x+z.w/2}" y="${z.y+z.h/2+6+(j-(ml.length-1)/2)*18}" text-anchor="middle" font-size="${n?13:14}" fill="var(--mute)">${l}</text>`).join('')}}
+ const zs=Z.S;s+=`<rect x="0" y="${zs.y}" width="${W}" height="${zs.h}" fill="var(--pan)"/><text x="12" y="${zs.y+20}" font-size="13" font-weight="600" fill="var(--mute)">Sociedad y tierra</text>`;
+ const pos={};
+ for(const k of ['E','M','S']){const as=e.A.filter(a=>a[2]===k),z=Z[k],cnt=as.length;if(!cnt)continue;
+  if(k!=='S'){const pw=Math.min(z.w-(n?36:24),220),max=Math.floor((pw-14)/8.2),av=z.h-(n?68:56);
+   as.forEach((a,i)=>{const ln=wrap(a[1],max),ph=PH(ln.length),cx=z.x+z.w/2,cy=z.y+(n?58:46)+(i+0.5)*(av/cnt);pos[a[0]]={cx,cy,pw,ph,ln,k,sub:a[3]}})}
+  else{const slot=(W-24)/cnt,pw=Math.min(slot-12,210),max=Math.floor((pw-14)/8.2);
+   as.forEach((a,i)=>{const ln=wrap(a[1],max),ph=PH(ln.length),cx=12+slot*(i+0.5),cy=z.y+28+(z.h-28)/2;pos[a[0]]={cx,cy,pw,ph,ln,k,sub:a[3]}})}}
+ const rs=Object.entries(pos).map(([id,p])=>({id,x:p.cx-p.pw/2,y:p.cy-p.ph/2,w:p.pw,h:p.ph}));
+ for(const k of ['E','M']){const z=Z[k];rs.push({id:'h'+k,x:z.x+6,y:z.y+6,w:n?84:150,h:n?42:26},{id:'t'+k,x:z.x+z.w-70,y:z.y+4,w:66,h:34})}
+ rs.push({id:'hS',x:6,y:Z.S.y+4,w:140,h:22},{id:'tS',x:W-70,y:Z.S.y+2,w:66,h:30});
+ const OB=new Set(['tE','tM','tS']),OB2=new Set(['hE','tE','hM','tM','hS','tS']);
+ const hit=(A,B,mx,my,ia,ib,strict)=>{for(let t=0.06;t<0.95;t+=0.03){const u=1-t,x=u*u*A.cx+2*u*t*mx+t*t*B.cx,y=u*u*A.cy+2*u*t*my+t*t*B.cy;if(x<3||x>W-3)return true;for(const r of rs){if(r.id===ia||r.id===ib||(strict===1&&OB.has(r.id))||(strict===2&&OB2.has(r.id)))continue;if(x>r.x-4&&x<r.x+r.w+4&&y>r.y-4&&y<r.y+r.h+4)return true}}return false};
+ for(const [a,b,t] of e.L){const A=pos[a],B=pos[b];if(!A||!B)continue;
+  const bx=(A.cx+B.cx)/2+(A.k===B.k&&A.k!=='S'?Math.min(70,zw*0.3):0),by=(A.cy+B.cy)/2+(A.k===B.k&&A.k==='S'?-30:0);
+  let mx=bx,my=by;const side=A.k==='M'||B.k==='M'?1:-1;
+  const DS=[0,1,2,3,4,5,6,7,8,-1,-2,-3];let found=false;for(const st of [0,1,2]){for(const dy of [0,-40,40,-80,80]){for(const d of DS){const cx=bx+side*d*50;if(!hit(A,B,cx,by+dy,a,b,st)){mx=cx;my=by+dy;found=true;break}}if(found)break}if(found)break}
+  if(!found){mx=side<0?-60:W+60;my=by}
+  s+=`<path d="M${A.cx} ${A.cy}Q${mx} ${my} ${B.cx} ${B.cy}" fill="none" stroke="${t==='c'?'var(--red)':'var(--ink)'}" stroke-width="2.5" ${t==='c'?'stroke-dasharray="7 5"':''}/>`}
+ for(const id in pos){const p=pos[id],x=p.cx-p.pw/2,y=p.cy-p.ph/2,fill=p.sub?'var(--bg)':Z[p.k].f,tc=p.sub?'var(--mute)':'#fff';
+  s+=`<rect x="${x}" y="${y}" width="${p.pw}" height="${p.ph}" rx="3" fill="${fill}" ${p.sub?'stroke="var(--mute)" stroke-dasharray="4 3" stroke-width="1.5"':''}/>`+p.ln.map((l,i)=>`<text x="${p.cx}" y="${p.cy+5+(i-(p.ln.length-1)/2)*16}" text-anchor="middle" font-size="13" font-weight="600" fill="${tc}" style="stroke:none">${l}</text>`).join('')}
+ const r=n?12:14,tk=[];if(e.e[0]!=='N')tk.push(['e',e.e[0]]);if(e.m[0]!=='N')tk.push(['m',e.m[0]]);
+ const used={};for(const [kind,zn] of tk){const z=Z[zn],i=used[zn]=(used[zn]||0)+1;const x=zn==='S'?W-12-r-(i-1)*(2*r+6):z.x+z.w-12-r-(i-1)*(2*r+6),y=zn==='S'?z.y+16:z.y+20;s+=tok(kind,z.f,x,y,r)}
+ bs.innerHTML=s;
+}
+const hs=s=>Array.isArray(s)?`<span class="hist">Dato histórico${s.length?': '+s.map(x=>`<a href="${x[0]}">${x[1]}</a>`).join('; '):''}</span>`:'';
+function show(i){cur=(i+ERAS.length)%ERAS.length;const e=ERAS[cur];
+ erasEl.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===cur?'true':'false'));
+ document.getElementById('cnt').textContent=(cur+1)+' / '+ERAS.length;document.getElementById('live').textContent='Era: '+e.n+', '+e.y;document.getElementById('bal').setAttribute('aria-label','Esquema de la era '+e.n+' ('+e.y+'): grupos sociales en el Estado, el mercado y la sociedad y sus pactos; sistema político: '+e.sys[0]);
+ const mk=k=>`<svg width="22" height="22" aria-hidden="true">${tok(k,'var(--gf)',11,11,10)}</svg>`;
+ document.getElementById('leg').innerHTML=`<span><i></i>Pacto o alianza</span><span><i class="c"></i>Oposición o dominio</span><span><i class="s"></i>Grupo subordinado o excluido</span><span class="res2">${mk('e')}Energía: ${e.en}</span><span class="res2">${mk('m')}Moneda: ${e.mo}</span><span>Cada símbolo aparece en el ámbito que controla ese recurso.</span>`;
+ const sq=k=>`<span class="sq">${[0,1,2].map(j=>`<b class="${j<k?'f':''}"></b>`).join('')}</span>`;
+ card.innerHTML=`<div class="yr">${e.y} · ${e.p}</div><h3>${e.n}</h3>
+ <p><span class="k-e">Estado</span>${sq(e.wE)}<span class="k-m">Mercado</span>${sq(e.wM)}</p>
+ <dl class="ctl"><dt>Sistema político</dt><dd><b>${e.sys[0]}.</b> ${e.sys[1]}${hs(e.sys[2])}</dd></dl>
+ <dl class="ctl"><dt>Energía</dt><dd><span class="who ${e.e[0]}">${L[e.e[0]]}</span>${e.e[1]}${hs(e.e[2])}</dd></dl>
+ <dl class="ctl"><dt>Moneda</dt><dd><span class="who ${e.m[0]}">${L[e.m[0]]}</span>${e.m[1]}${hs(e.m[2])}</dd></dl>
+ <p style="border-top:1px solid var(--soft);padding-top:10px">${e.t}</p>`;
+ drawBal();}
+erasEl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)show(+b.dataset.i)});
+document.getElementById('prev').onclick=()=>show(cur-1);
+document.getElementById('next').onclick=()=>show(cur+1);
+document.querySelector('.hero').addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'){show(cur-1);ev.preventDefault()}if(ev.key==='ArrowRight'){show(cur+1);ev.preventDefault()}});
+const roB=new ResizeObserver(drawBal);roB.observe(bs);
+show(0);
+
+const ST=[
+ {t:'Tesis',s:'Origen involuntario de las naciones',p:'pp. 126 y 136',q:[['Las naciones no han sido, y no serán, productos jurídicos del ejercicio de un derecho, ni frutos de un contrato de sociedad.','p. 136'],['la cuestión del separatismo nacionalista, como supuesto derecho natural de las nacionalidades lingüísticas, y la cuestión de la libertad de residencia, como derecho humano de la persona individual','p. 126']],c:'Esta es la tesis que el excurso debe sostener. Según Trevijano, los jóvenes no nacionalistas confunden un derecho individual, el de residir donde y con quien se quiera, con un supuesto derecho colectivo de las nacionalidades a separarse.',
+  f:{d:[['N(x)','x es una nación'],['D(x)','x es producto del ejercicio de un derecho'],['C(x)','x es fruto de un contrato'],['H(x)','x depende de condiciones heredadas involuntariamente']],
+   l:[['∀x (N(x) → ¬D(x) ∧ ¬C(x))','Ninguna nación es producto de un derecho ni de un contrato (p. 136).'],['∀x (N(x) → H(x))','Toda nación depende de condiciones heredadas (pp. 125–126).'],['⊢ ¬∃x (N(x) ∧ D(x))','Luego no hay ninguna nación que deba su existencia a un derecho, tampoco al de autodeterminación.']],
+   v:'La conclusión se sigue de la primera premisa por equivalencia entre cuantificadores. La segunda premisa no interviene en la deducción, pero da a la tesis su fundamento material.'}},
+ {t:'Filiación',s:'Analogía entre filiación natural y filiación política',p:'pp. 127–128',q:[['les da, sin preguntarles, la enorme ventaja de la identidad de su filiación política','p. 127'],['Desde entonces, la filiación política a una sociedad estatal ha sido condición de supervivencia.','p. 128']],c:'La analogía con la familia enlaza la tesis con el excurso económico. Si la familia no es un hecho natural espontáneo, sino un hallazgo cultural que nace con el Estado, la filiación política tampoco es un contrato revocable. Es, según Trevijano, la condición que ha permitido sobrevivir a las sociedades estatales.',
+  f:{d:[['n','la filiación natural'],['p','la filiación política'],['E(x)','x se elige'],['S(x)','x es condición de supervivencia']],
+   l:[['¬E(n)','Nadie elige su filiación natural.'],['S(p)','La filiación política es condición de supervivencia (p. 128).'],['p ≈ n','La filiación política es análoga a la natural.'],['⊢ ¬E(p)','Luego la filiación política tampoco se elige.']],
+   v:'Es un argumento por analogía y no es deductivamente válido: su fuerza depende de que la semejanza entre la familia y el Estado sea pertinente para la propiedad que se transfiere, la de no ser elegido.'}},
+ {t:'Planteamiento',s:'Función explicativa del excurso',p:'p. 129',q:[['El auge actual de la ideología liberal y nacionalista me obliga a recordar a los jóvenes no nacionalistas el proceso que ha llevado a la crisis del Estado de bienestar y al nuevo triunfo del mercado sobre el Estado.','p. 129'],['Sin conocer este proceso no se puede comprender la facilidad con la que se socava en España, desde las autonomías y desde Maastricht, la base nacional del Estado','p. 129']],c:'El excurso tiene una doble función argumentativa. Por una parte, explica la erosión de la base nacional por dos vías: una interior, las autonomías, y otra exterior, Maastricht. Por otra, justifica que los demócratas no nacionalistas tengan razones para oponerse al proyecto «oligárquico y monetarista» de la Unión Europea.',
+  f:{d:[['A','el Estado cede poder a las autonomías'],['M','se aplica el Tratado de Maastricht'],['B','se socava la base nacional del Estado'],['O','los demócratas no nacionalistas tienen razones para oponerse al proyecto europeo']],
+   l:[['(A → B) ∧ (M → B)','Cada una de las dos vías socava la base nacional.'],['A ∧ M','Ambas vías están en marcha.'],['⊢ B','Luego la base nacional se socava (modus ponens).'],['M → O','Maastricht da razones para oponerse al proyecto europeo.']],
+   v:'La inferencia es válida. El excurso no demuestra las premisas condicionales, sino que las explica históricamente.'}},
+ {t:'Supuesto',s:'Primacía de la distribución de la riqueza',p:'pp. 128–129',q:[['La sociedad estatal surgió a consecuencia de los profundos cambios que produjo, en la estructura social de la comunidad primitiva, el control de la energía hidráulica y la difusión de la economía monetaria.','p. 128'],['La nueva distribución de la riqueza produjo una nueva distribución del poder.','p. 129']],c:'Esta premisa ordena todo el excurso. Cada vez que cambia el control de la energía (el regadío, la máquina de vapor, el petróleo) o el de la moneda (la acuñación, el Temple, los bancos centrales), el poder se redistribuye entre el Estado y el mercado. Trevijano la aplica incluso a Europa: la Unión habría comenzado «con el control de la energía en la Comunidad del Carbón y del Acero» y terminado «con el control de la moneda en Maastricht» (p. 128). En ese pasaje, Maastricht es el acto de un Estado europeo que se apropia de la moneda; en la p. 135, en cambio, es una victoria del mercado sobre el Estado nacional. El comentario puede señalar esta tensión.',
+  f:{d:[['E(t)','en el periodo t cambia el control de la energía'],['M(t)','en t cambia el control de la moneda'],['R(t)','en t cambia la distribución de la riqueza'],['P(t)','en t cambia la distribución del poder']],
+   l:[['∀t (E(t) ∨ M(t) → R(t))','Los cambios en la energía o en la moneda redistribuyen la riqueza (p. 128).'],['∀t (R(t) → P(t))','La nueva distribución de la riqueza redistribuye el poder (p. 129).'],['⊢ ∀t (E(t) ∨ M(t) → P(t))','Luego el control de la energía y de la moneda decide el reparto del poder (silogismo hipotético).']],
+   v:'La inferencia es válida. Lo que puede discutirse es la primera premisa, porque otros factores, como la guerra o las ideas, también redistribuyen la riqueza.'}},
+ {t:'Péndulo',s:'Alternancia de la hegemonía entre mercado y Estado',p:'pp. 129–130',q:[['Este pacto es el fundamento del Estado liberal, que expresó la clara victoria del mercado sobre el Estado.','p. 129'],['Y su genialidad consistió en el hallazgo de un ardid que permitió dar al Estado la hegemonía sobre el mercado.','p. 130']],c:'Los dos pasajes describen momentos opuestos. El pacto entre el capital financiero y el inmobiliario que sigue a la caída de Robespierre da el triunfo al mercado. Keynes invierte después esa relación, porque confía la macroeconomía a la «mano visible» del Estado.',
+  f:{d:[['H(x, t)','x tiene la hegemonía en el periodo t'],['m','el mercado'],['e','el Estado']],
+   l:[['∀t ¬(H(m, t) ∧ H(e, t))','La hegemonía de uno excluye la del otro.'],['H(m, 1795–1929)','El Estado liberal expresa la victoria del mercado (p. 129).'],['H(e, 1945–1973)','Keynes da al Estado la hegemonía (p. 130).'],['H(m, desde 1992)','Maastricht supone el «nuevo triunfo del mercado sobre el Estado» (p. 129).']],
+   v:'Es una generalización histórica y no una deducción: describe una alternancia sin enunciar la ley que la produciría.'}},
+ {t:'Crisis',s:'Del monetarismo al nacionalismo regional',p:'p. 131',q:[['la manipulación de los grandes agentes económicos sobre los precios y el abuso del déficit público produjeron unas alteraciones sociales que comenzaron a socavar los pilares del Estado de bienestar','p. 131'],['El monetarismo ha inspirado el Tratado de Maastricht entre estados nacionales y ha provocado el despertar de sentimientos nacionalistas en las regiones.','p. 131']],c:'Este pasaje enuncia el puente entre la economía y la cuestión nacional: el monetarismo inspira Maastricht y, a la vez, despierta el nacionalismo en las regiones. El texto no explica el mecanismo de ese segundo efecto, que puede leerse a la luz de las pp. 155–156 (paso 9). Un complemento ajeno al texto es la tesis de Alesina y Spolaore: la integración económica reduce los costes de ser un Estado pequeño y, por eso, favorece la secesión.',
+  f:{d:[['G','los grandes agentes manipulan los precios'],['D','se abusa del déficit público'],['S','se socavan los pilares del Estado de bienestar'],['Mo','predomina el monetarismo'],['Ma','se firma el Tratado de Maastricht'],['R','despiertan los nacionalismos regionales']],
+   l:[['G ∧ D → S','La manipulación de los precios y el abuso del déficit socavan el Estado de bienestar.'],['Mo → Ma','El monetarismo inspira Maastricht.'],['Mo → R','El monetarismo despierta los nacionalismos regionales.']],
+   v:'La tercera premisa es un entimema: falta el eslabón entre Mo y R. El paso 9 propone una premisa intermedia.'}},
+ {t:'Maastricht',s:'Maastricht como renovación del pacto liberal',p:'pp. 135–136',q:[['basta con entregar la dirección de la política económica a los banqueros.','p. 135'],['Una renovación del pacto de la clase política y las finanzas que dio origen al Estado liberal con la corrupción del Directorio.','pp. 135–136']],c:'Con este paso se cierra el círculo. Maastricht no aparece como una novedad, sino como la repetición del pacto que fundó el Estado liberal, de modo que el mercado vuelve a vencer al Estado.',
+  f:{d:[['I','hay inflación'],['X','la cantidad de dinero crece en exceso'],['B','la política económica se entrega a banqueros autónomos'],['L','se renueva el pacto del Estado liberal']],
+   l:[['I → X','Toda inflación procede de un exceso de dinero (tesis que el texto atribuye a Friedman).'],['¬X → ¬I','Basta con evitar ese exceso (contraposición de la premisa anterior).'],['B → ¬X','Los banqueros autónomos evitan el exceso de dinero.'],['⊢ B → ¬I','Luego «basta con entregar la dirección de la política económica a los banqueros» (p. 135).'],['B → L','Ese programa renueva el pacto del Estado liberal (pp. 135–136).']],
+   v:'La inferencia es válida si se aceptan sus premisas. La objeción de Trevijano a Friedman (p. 135) ataca precisamente la primera: también los grandes agentes de los precios generan inflación.'}},
+ {t:'Cultura',s:'Libertades civiles sin libertad política',p:'p. 136',q:[['se puede comprender la función que ha desempeñado la posmodernidad en el desprestigio cultural de la familia, del trabajo productivo, del pensamiento serio, de la estética, de la moral de responsabilidad, de la democracia, del Estado y de la nación.','p. 136'],['el consenso entre la clase política y el poder financiero ha perpetuado la falta de libertad política de la dictadura dando muchas libertades. Tan variadas que los españoles han creído tener hasta la de hacer o deshacer naciones, la de separarse de la única que tienen.','p. 136']],c:'Aquí el excurso vuelve a su punto de partida: la autodeterminación aparece como una de esas «libertades» concedidas en lugar de la libertad política. La distinción entre las libertades civiles y la libertad política se formula con precisión en la p. 133, a propósito del 68, y en la p. 152, a propósito de la transición.',
+  f:{d:[['C','el consenso concede libertades civiles'],['P','existe libertad política'],['S','los españoles creen tener la libertad de separarse']],
+   l:[['C ∧ ¬P','El consenso dio muchas libertades sin libertad política (p. 136).'],['C ∧ ¬P → S','Esas libertades se extienden, en la creencia común, a la de deshacer naciones.'],['⊢ S','Luego se cree en una libertad de separarse (modus ponens).']],
+   v:'Con el paso 1, del que se sigue que no hay un derecho a constituir naciones, la creencia S resulta falsa: es una libertad que no existe.'}},
+ {t:'Democracia cultural',s:'Cesión de la cultura a las autonomías',p:'pp. 154–156',q:[['la democratización de la cultura impide saber dónde está el interés general, el interés de la mayoría.','p. 155'],['El poder del Estado ha cedido la expresión y la realización de la democracia cultural a las esferas de las autonomías.','p. 156']],c:'Este paso completa el paso 6 con una conexión que Trevijano no hace explícita. Si no hay mayorías sociales identificables, el Estado no puede representar un interés general y cede la cultura a las autonomías. En ese clima, el nacionalismo periférico encuentra «campo abonado para su brutal simplificación ideológica» (p. 156).',
+  f:{d:[['Dc','la cultura se democratiza'],['Ms','hay mayorías sociales identificables'],['Ig','se conoce el interés general'],['Ce','el Estado cede la democracia cultural a las autonomías'],['Na','el nacionalismo periférico encuentra campo abonado']],
+   l:[['Dc → ¬Ms','La democratización de la cultura pulveriza las mayorías sociales (p. 154).'],['¬Ms → ¬Ig','Sin mayorías sociales no se conoce el interés general (p. 155).'],['¬Ig → Ce','Sin interés general, el Estado cede la cultura a las autonomías (premisa interpretativa).'],['Ce → Na','La cesión ofrece campo abonado al nacionalismo (p. 156).'],['⊢ Dc → Na','Luego la democracia cultural favorece el nacionalismo periférico (encadenamiento de condicionales).']],
+   v:'La tercera premisa es interpretativa. Con ella, la cadena proporciona el eslabón que faltaba en el paso 6.'}},
+ {t:'Alternativas',s:'Interés nacional y justicia mínima',p:'pp. 157–158',q:[['la del interés nacional en un Estado mínimo y la del interés de la minoría más desfavorecida en un Estado de justicia mínima','p. 157'],['Para no caer en el totalitarismo, los nacionalistas liberales se aferran a la idea del Estado mínimo y del mercado máximo.','p. 158']],c:'Antes de exponer las dos alternativas, Trevijano advierte que «mi crítica al nacionalismo no supone que todas sus variantes estén impregnadas de fascismo» (p. 157). Según el texto, la primera alternativa es la de los partidos nacionalistas no fascistas, «como los de Cataluña y Galicia» (p. 157), y el nacionalismo catalán, para no ser fascista, se alinea con el mercado: «para no ser fascistas han de ser reaccionarios» (p. 158). La segunda alternativa es la de Rawls.',
+  f:{d:[['Ms','hay mayorías sociales homogéneas'],['J','el gobierno es mínimamente justo'],['In','se sigue el interés nacional en un Estado mínimo'],['Jm','se sigue el interés del más desfavorecido en un Estado de justicia mínima'],['T','se cae en el totalitarismo'],['Mx','se adopta el mercado máximo']],
+   l:[['¬Ms → (J → In ∨ Jm)','Sin mayorías sociales, solo caben dos formas de gobierno mínimamente justo (p. 157).'],['In ∧ ¬T → Mx','El nacionalismo liberal evita el totalitarismo adoptando el mercado máximo (p. 158).']],
+   v:'La primera premisa plantea una disyunción exhaustiva. Puede discutirse si esas dos alternativas agotan las formas de gobierno justo.'}},
+ {t:'Parasitismo y remedio',s:'Diagnóstico de los nacionalismos y remedio institucional',p:'p. 158',q:[['oposiciones que necesitan vivir parasitariamente, por ambición de poder, en el seno del Estado al que se oponen','p. 158'],['la instalación de la democracia política cambiaría este triste panorama','p. 158']],c:'El fragmento termina con un diagnóstico y un remedio. El rasgo que define a los nacionalismos del Estado de partidos no es expresar naciones, sino vivir del Estado. La democracia política, con un legislativo representativo y un ejecutivo separado, impediría tanto el separatismo como el centralismo.',
+  f:{d:[['N(x)','x es un nacionalismo del Estado de partidos'],['O(x)','x se opone al Estado'],['V(x)','x vive del Estado'],['Dp','hay democracia política'],['Se','hay separatismo'],['Ce','hay centralismo']],
+   l:[['∀x (N(x) → O(x) ∧ V(x))','Todo nacionalismo del Estado de partidos se opone al Estado y vive de él (p. 158).'],['Dp → ¬Se ∧ ¬Ce','La democracia política impediría el separatismo y el centralismo (p. 158).']],
+   v:'La primera premisa es una definición; la segunda, una predicción empírica, para la que la sección 3.2 recoge contraejemplos.'}}
+];
+const stepsEl=document.getElementById('steps'),qp=document.getElementById('qp');
+stepsEl.innerHTML=ST.map((s,i)=>`<li><button id="st-${i}" data-i="${i}" aria-pressed="false"><span class="nn">${i+1}</span><span><b>${s.t}</b>${s.s}</span><span class="pg">${s.p}</span></button></li>`).join('');
+const argGrid=qp.parentElement,mqA=matchMedia('(max-width:820px)');let curS=0;
+function step(i,user){curS=i;stepsEl.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));const s=ST[i];
+ if(mqA.matches){const li=stepsEl.children[i];if(qp.parentElement!==li)li.appendChild(qp)}else if(qp.parentElement!==argGrid)argGrid.appendChild(qp);
+ qp.innerHTML=`<div class="note">Paso ${i+1}: ${s.t}</div>`+s.q.map(q=>`<blockquote>«${q[0]}»</blockquote><div class="src">${q[1]}</div>`).join('')+`<p style="margin:0">${s.c}</p><div class="fm"><h4>Formalización</h4><dl class="fd">${s.f.d.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl><ol class="fl">${s.f.l.map(x=>`<li><span class="fx">${x[0]}</span><span class="fg">${x[1]}</span></li>`).join('')}</ol><p class="fv">${s.f.v}</p></div>`;}
+stepsEl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)step(+b.dataset.i,1)});
+step(0);
+if(mqA.addEventListener)mqA.addEventListener('change',()=>step(curS));
+
+const LEV=[
+ {k:'en',n:'Energía',s:'Energía',i:'La nobleza sacerdotal y militar, que encarna el poder político, reparte el agua de regadío.',ic:'p. 128',o:'La máquina de vapor independiza la energía de la tierra, y su control pasa a fabricantes y comerciantes.',oc:'pp. 128–129'},
+ {k:'mo',n:'Moneda',s:'Moneda',i:'Según Trevijano, la misma nobleza que reparte el agua monopoliza la acuñación de la moneda.',ic:'p. 128',o:'La moneda queda en manos de banqueros: el Temple en la Edad Media, según Trevijano, o los bancos centrales autónomos, que él asimila al mercado.',oc:'pp. 128 y 135'},
+ {k:'pr',n:'Precios y salarios',s:'Precios',i:'La moral distributiva fija el precio justo y el salario justo, según la norma de dar a cada uno lo suyo.',ic:'p. 128',o:'El mercado fija los precios, porque Keynes deja la microeconomía a la mano invisible.',oc:'p. 130'},
+ {k:'re',n:'Redistribución de la renta',s:'Renta',i:'El Estado traspasa renta de los ricos a los pobres, lo que según Pigou aumenta la satisfacción total.',ic:'p. 130',o:'El Estado no redistribuye, porque, según Trevijano, los economistas liberales creían que el dinero no perdía utilidad para el rico.',oc:'p. 130'},
+ {k:'ss',n:'Seguros sociales',s:'Seguros',i:'El Estado crea los seguros sociales, incluido el de desempleo, como hicieron Bismarck y Lloyd George.',ic:'pp. 129–130',o:'Los seguros sociales se financian solo con las aportaciones de sus beneficiarios directos, según la vieja idea liberal.',oc:'p. 135'},
+ {k:'em',n:'Política económica',s:'Pol. económica',i:'El Estado dirige la demanda agregada para sostener el empleo, porque el pleno empleo es un asunto de la macroeconomía.',ic:'p. 131',o:'El Estado se abstiene, porque se supone que el ahorro se iguala por sí solo con la inversión y que el mercado tiende al pleno empleo.',oc:'pp. 130–131'},
+ {k:'de',n:'Presupuesto',s:'Presupuesto',i:'El presupuesto puede cerrarse con déficit: el Estado absorbe con deuda el ahorro ocioso y gasta más de lo que ingresa.',ic:'p. 131',o:'El presupuesto debe equilibrarse, como exige la ortodoxia liberal. Trevijano atribuye a Maastricht una «prohibición constitucional del déficit»; el Tratado fijó un límite del 3 % del PIB.',oc:'pp. 130 y 135'}
+];
+const MOD=[
+ {k:'flu',n:'Imperio fluvial',f:{en:1,mo:1,pr:1},d:'La economía carece de leyes de mercado porque descansa sobre una base aristocrática y esclavista. La equidad, y no el mercado, define lo que corresponde a cada uno.',c:'p. 128'},
+ {k:'lib',n:'Estado liberal',f:{en:0,pr:0,re:0,em:0,de:0},d:'El pacto entre el nuevo capital financiero y el antiguo capital inmobiliario funda el Estado liberal y expresa la victoria del mercado sobre el Estado.',c:'p. 129'},
+ {k:'bien',n:'Estado de bienestar',f:{pr:0,re:1,ss:1,em:1,de:1},d:'El Estado gana la hegemonía sobre el mercado, porque controla la macroeconomía y deja la microeconomía a la mano invisible.',c:'pp. 130–131'},
+ {k:'mon',n:'Monetarismo (Maastricht)',f:{mo:0,de:0},d:'Según la lectura de Trevijano, del monetarismo se sigue que contra la inflación no hay que pedir nada al Estado y que basta con entregar la política económica a los banqueros. Trevijano interpreta ese programa como una renovación del pacto que fundó el Estado liberal.',c:'pp. 135–136'}
+];
+const lv={en:0,mo:0,pr:0,re:1,ss:1,em:1,de:1};
+const levs=document.getElementById('levs'),pre=document.getElementById('pre'),ls=document.getElementById('lsvg'),nowEl=document.getElementById('now'),modsEl=document.getElementById('mods');
+pre.insertAdjacentHTML('beforeend',MOD.map((m,i)=>`<button id="pre-${m.k}" data-i="${i}" aria-pressed="false">${m.n}</button>`).join(''));
+function renderLev(){
+ levs.innerHTML=LEV.map(l=>{const v=lv[l.k];return `<div class="lev"><span class="nm">${l.n}</span><span class="seg" role="group" aria-label="${l.n}"><button id="lv-${l.k}-e" class="e" data-k="${l.k}" data-v="1" aria-pressed="${v?'true':'false'}">Estado</button><button id="lv-${l.k}-m" class="m" data-k="${l.k}" data-v="0" aria-pressed="${v?'false':'true'}">Mercado</button></span><p class="ds">${v?l.i:l.o} <cite>${v?l.ic:l.oc}</cite></p></div>`}).join('');
+ const sc=MOD.map(m=>{const ks=Object.keys(m.f),ok=ks.filter(k=>lv[k]===m.f[k]);return {m,t:ks.length,h:ok.length,miss:ks.filter(k=>lv[k]!==m.f[k])}});
+ sc.sort((a,b)=>(b.h===b.t)-(a.h===a.t)||b.t-a.t||b.h/b.t-a.h/a.t);
+ const full=sc.filter(s=>s.h===s.t);
+ nowEl.innerHTML=full.length?full[0].m.n+(full.length>1?`<span class="note" style="display:block;font-family:Inter,system-ui,sans-serif;font-weight:400;margin-top:6px">También es compatible con ${full.slice(1).map(s=>s.m.n).join(' y ')}, que fija menos funciones.</span>`:''):'Ningún modelo descrito en el texto';
+ const nm=k=>LEV.find(l=>l.k===k).n.toLowerCase();
+ modsEl.innerHTML=sc.map(s=>`<div class="mrow${s.h===s.t?' ok':''}"><b>${s.m.n}</b><span class="ct">${s.h} de ${s.t}</span><span class="mb"><i style="width:${s.h/s.t*100}%"></i></span>${s.h===s.t?`<p>${s.m.d} <cite>${s.m.c}</cite></p>`:`<span class="miss">Discrepa en: ${s.miss.map(nm).join(', ')}.</span>`}</div>`).join('');
+ drawLev();
+}
+function drawLev(){
+ const W=ls.clientWidth,H=ls.clientHeight;if(!W||!H)return;
+ const n=W<520,ins=LEV.filter(l=>lv[l.k]),outs=LEV.filter(l=>!lv[l.k]),bw=n?108:130,base=H-46;
+ const col=(x,arr,c,lab)=>arr.map((l,i)=>{const yy=base-(i+1)*28;return `<rect x="${x-bw/2}" y="${yy}" width="${bw}" height="24" rx="2" fill="${c==='var(--sl)'?'var(--slf)':'var(--redf)'}"/><text x="${x}" y="${yy+17}" text-anchor="middle" font-size="13" font-weight="600" fill="#fff" style="stroke:none">${l.s}</text>`}).join('')+`<text x="${x}" y="${base+28}" text-anchor="middle" font-size="${n?14:16}" font-weight="600" fill="${c}">${lab} · ${arr.length}</text>`;
+ ls.innerHTML=`<line x1="16" y1="${base+4}" x2="${W-16}" y2="${base+4}" stroke="var(--ink)" stroke-width="2"/>${col(W*0.28,ins,'var(--sl)','Estado')}${col(W*0.72,outs,'var(--red)','Mercado')}`;
+}
+levs.addEventListener('click',ev=>{const b=ev.target.closest('button[data-k]');if(!b)return;lv[b.dataset.k]=+b.dataset.v;renderLev();const f=document.getElementById(b.id);if(f)f.focus()});
+pre.addEventListener('click',ev=>{const b=ev.target.closest('button[data-i]');if(!b)return;Object.assign(lv,MOD[+b.dataset.i].f);renderLev();pre.querySelectorAll('button[data-i]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'))});
+levs.addEventListener('click',()=>pre.querySelectorAll('button[data-i]').forEach(x=>x.setAttribute('aria-pressed','false')));
+const roL=new ResizeObserver(drawLev);roL.observe(ls);
+renderLev();
+
+
+const fmt=(x,d=1)=>Number(x).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+const rg=(id,l,min,max,st,v,u='')=>`<div class="rg"><label for="${id}">${l}</label><input type="range" id="${id}" min="${min}" max="${max}" step="${st}" value="${v}"><output id="${id}-o" data-u="${u}"></output></div>`;
+const DOC=[
+ {k:'lib',n:'Ortodoxia liberal',who:'Economía clásica y neoclásica, tal como Trevijano la caracteriza.',
+  ax:[['A1','Los precios y los salarios son flexibles. Si en un mercado la oferta supera a la demanda, el precio baja; si la demanda supera a la oferta, sube. Cada mercado tiende así a vaciarse, es decir, a un precio p* en el que la cantidad ofrecida coincide con la demandada. En el mercado de trabajo, ese precio es el salario real, y el vaciado significa que todo el que quiere trabajar a ese salario encuentra empleo.','O(p*) = D(p*),   Oᴸ(w/P) = Dᴸ(w/P)'],['A2','El tipo de interés es el precio que equilibra el ahorro y la inversión. Un interés más alto premia el ahorro y encarece el crédito, de modo que el ahorro aumenta y la inversión disminuye cuando sube r. Existe, por tanto, un tipo r* al que todo lo que se ahorra se invierte. De aquí procede la ley de Say: en conjunto no puede faltar demanda, porque lo que no se consume se invierte.','S(r*) = I(r*),   S′(r) > 0,   I′(r) < 0'],['A3','La utilidad marginal del dinero es constante: un euro adicional satisface lo mismo al rico que al pobre. Según Trevijano, así razonaban los economistas de la época (p. 130); Marshall, en realidad, solo la suponía constante como simplificación para gastos pequeños.','u′(y) = constante']],
+  no:[['p','precio de un bien'],['p*','precio de equilibrio'],['O(p), D(p)','cantidades ofrecida y demandada al precio p'],['w/P','salario real: salario nominal w dividido por el nivel de precios P'],['Oᴸ, Dᴸ','oferta y demanda de trabajo'],['r','tipo de interés'],['S(r), I(r)','ahorro e inversión al tipo r'],['S′, I′','variación del ahorro y de la inversión cuando sube r'],['u′(y)','utilidad marginal de la renta y']],
+  pr:[['P1','Por A1, en el mercado de trabajo no puede haber paro duradero; por A2, en el conjunto de la economía no puede faltar demanda. La economía tiende, por tanto, al pleno empleo, y el paro que se observe es transitorio o voluntario.',''],['P2','De A3 se sigue que una transferencia de renta entre personas no altera la suma de utilidades, porque cada unidad monetaria rinde lo mismo a cualquiera.','']],
+  pol:'La política que se deduce es la abstención. Ante la depresión, lo mejor es no hacer nada y mantener el presupuesto equilibrado.',
+  tre:'Trevijano califica esta posición de «dogmatismo» y de «derrotismo» (p. 131), y recoge la frase de Schumpeter según la cual «la recuperación sólo será efectiva si se produce por sí misma». Conviene matizar el retrato: las objeciones liberales a la redistribución se referían sobre todo a los incentivos y a la acumulación de capital, y en 1932 economistas como Pigou o los de Chicago ya pedían gasto público contra la depresión. Las dos doctrinas siguientes atacan, respectivamente, A3 y A2.',w:'lib'},
+ {k:'pig',n:'Pigou',who:'Arthur C. Pigou, The Economics of Welfare (1920).',
+  ax:[['A1','La utilidad marginal del dinero es positiva y decreciente.','u′(y) > 0,   u″(y) < 0'],['A2','Las utilidades de distintas personas son comparables, y todas comparten la misma función u.',''],['A3','El bienestar social es la suma de las utilidades individuales.','W = Σ u(yᵢ)']],
+  pr:[['P1','Sea y<sub>r</sub> > y<sub>p</sub>. Una transferencia pequeña δ del rico al pobre cambia el bienestar en','ΔW ≈ δ · [u′(y<sub>p</sub>) − u′(y<sub>r</sub>)]'],['P2','Por A1, u′(y<sub>p</sub>) > u′(y<sub>r</sub>), de modo que ΔW > 0 para transferencias pequeñas. Para transferencias finitas y con u = ln y, el bienestar aumenta mientras δ < y<sub>r</sub> − y<sub>p</sub>, y alcanza su máximo cuando δ = (y<sub>r</sub> − y<sub>p</sub>)/2, es decir, cuando las rentas se igualan.','']],
+  no:[['y','renta de una persona'],['u(y)','utilidad o satisfacción que proporciona la renta y'],['u′(y)','utilidad marginal: lo que añade una unidad más de renta'],['u″(y)','variación de la utilidad marginal; si es negativa, la utilidad marginal decrece'],['W','bienestar social'],['Σ u(yᵢ)','suma de las utilidades de todas las personas i'],['yᵣ, yₚ','rentas del rico y del pobre'],['δ','cantidad transferida del rico al pobre'],['ΔW','variación del bienestar social'],['ln y','logaritmo natural de y']],
+  pol:'La política que se deduce es la redistribución de la renta nacional mediante impuestos y transferencias.',
+  tre:'Trevijano resume el argumento con fidelidad: «El pobre disfruta más que el rico de un incremento de sus ingresos» (p. 130). De este modo, según Trevijano, la teoría liberal regaló a sus adversarios uno de los dos pilares del Estado de bienestar. Pero la creencia que, según Trevijano, Pigou «desmontó» no era la doctrina común: la utilidad marginal decreciente de la renta ya estaba en Bentham y en Edgeworth, y Pigou sistematizó el argumento. Además, condicionaba la redistribución a que no redujera el «dividendo nacional», es decir, la renta total. A esto se añade que A2 es el supuesto más discutido: Lionel Robbins objetó en 1932 que las comparaciones interpersonales de utilidad carecen de base científica.',w:'pig'},
+ {k:'key',n:'Keynes',who:'John Maynard Keynes, Teoría general de la ocupación, el interés y el dinero (1936).',
+  ax:[['A1','A corto plazo, la demanda agregada determina la producción.','Y = C + I + G'],['A2','El consumo depende de la renta con una propensión marginal a consumir menor que uno.','C = C₀ + cY,   0 < c < 1'],['A3','La inversión depende de las expectativas de beneficio y, en una depresión, apenas responde al tipo de interés.',''],['A4','En una depresión aumenta la preferencia por la liquidez, de modo que por debajo de cierto tipo de interés el público retiene todo el dinero adicional. El propio Keynes trataba esta «trampa de la liquidez» como un caso límite del que no conocía ejemplos.',''],['A5','Los salarios son también un componente de la demanda, porque determinan la capacidad adquisitiva de los trabajadores.','']],
+  pr:[['P1','De A1 y A2 se obtienen la renta de equilibrio y el multiplicador.','Y* = (C₀ + I + G) / (1 − c),   k = 1 / (1 − c)'],['P2','El ahorro se iguala con la inversión mediante variaciones de la renta, y no del tipo de interés. Por eso Y* puede quedar por debajo del pleno empleo, y el paro involuntario es compatible con el equilibrio.',''],['P3','Por A5, una rebaja salarial reduce el consumo y, con él, Y*. No restablece el pleno empleo.',''],['P4','Por A4, la política monetaria no consigue bajar el tipo de interés; por A3, aunque lo bajara, la inversión apenas respondería. Son dos mecanismos distintos que el texto (p. 131) presenta juntos.',''],['P5','Un aumento del gasto público ΔG financiado con deuda eleva la renta en','ΔY = k · ΔG']],
+  no:[['Y','renta nacional, igual a la producción total'],['C','consumo de los hogares'],['I','inversión privada'],['G','gasto público'],['C₀','consumo autónomo: el que se realiza aunque la renta sea nula'],['c','propensión marginal a consumir: parte de cada unidad adicional de renta que se consume'],['Y*','renta de equilibrio'],['k','multiplicador: cuántas veces aumenta la renta por cada unidad de gasto adicional'],['ΔG','aumento del gasto público'],['ΔY','aumento de la renta que provoca'],['Brecha','diferencia entre la renta de pleno empleo y Y*']],
+  pol:'La política que se deduce es el gasto público con déficit, financiado con la emisión de deuda que absorbe el ahorro ocioso del sector privado.',
+  tre:'Trevijano resume las proposiciones P2 a P4 y la política que se deduce de P5 (p. 131), aunque no menciona el multiplicador. Recuerda además que la práctica precedió a la teoría: Hitler, los economistas suecos y Roosevelt aplicaron el gasto con déficit antes de 1936. También propone dos lecturas propias. La primera es política, porque la división entre macroeconomía y microeconomía habría sido un «ardid» que dio al Estado la hegemonía sobre el mercado (p. 130). La segunda es epistemológica: la división no procede «de la intimidad del proceso económico, que es único», sino de que solo los agregados pueden conocerse. Por eso Keynes habría ofrecido una teoría particular de la depresión y no una teoría general (p. 130). Esta segunda lectura tiene apoyo en el propio Keynes: en el capítulo 24 admite que, alcanzado el pleno empleo, la teoría clásica vuelve a valer, y la síntesis neoclásica de Hicks (1937) leyó su teoría como un caso particular. Los términos «macroeconomía» y «microeconomía» son, en cambio, posteriores a la Teoría general.',w:'key'},
+ {k:'fri',n:'Friedman',who:'Milton Friedman y la Escuela de Chicago.',
+  ax:[['A1','La ecuación cuantitativa relaciona la cantidad de dinero con el gasto nominal.','M · V = P · Y'],['A2','La velocidad de circulación V es estable o, al menos, predecible.',''],['A3','A largo plazo, la producción tiende a su nivel natural, que no depende de la cantidad de dinero, y el paro tiende a su tasa natural uⁿ.',''],['A4','Rige la curva de Phillips aumentada con expectativas (Friedman, 1968; Phelps, 1967), según la cual la inflación depende de la esperada y de la distancia entre el paro y su tasa natural.','π = πᵉ − β · (u − uⁿ)']],
+  pr:[['P1','En tasas de variación, A1 implica','π ≈ ΔM/M + ΔV/V − ΔY/Y'],['P2','Por A2 y A3, a largo plazo la inflación depende solo del crecimiento de la cantidad de dinero que excede al de la producción.',''],['P3','Por A4, una política expansiva solo reduce el paro mientras la inflación supera la esperada. Cuando las expectativas se ajustan, el paro vuelve a uⁿ con más inflación: la disyuntiva existe a corto plazo, pero no a largo plazo.',''],['P4','La estanflación de los años setenta, con inflación y paro a la vez, parecía confirmar P3 frente a la curva de Phillips original, y dio prestigio al monetarismo.','']],
+  no:[['M','cantidad de dinero'],['V','velocidad de circulación del dinero'],['P','nivel general de precios'],['Y','producción real'],['π','tasa de inflación'],['πᵉ','inflación esperada'],['u','tasa de paro'],['uⁿ','tasa natural de paro'],['β','sensibilidad de la inflación al paro'],['ΔM/M, ΔV/V, ΔY/Y','tasas de variación del dinero, de la velocidad y de la producción'],['W, A, μ','salario nominal, productividad del trabajo y margen de las empresas (modelo interactivo)']],
+  pol:'La política que se deduce es una regla de crecimiento monetario fijada por ley. Friedman desconfiaba de un banco central independiente con poder discrecional; la doctrina de la independencia procede de otros autores (Kydland y Prescott, 1977; Barro y Gordon, 1983) y del modelo del Bundesbank. Tampoco era una doctrina de «no hacer nada»: Friedman y Schwartz (1963) culparon a la Reserva Federal de la Gran Depresión por dejar caer la masa monetaria.',
+  tre:'Trevijano sostiene que Friedman «desprecia el papel inflacionista de los grandes agentes de los precios en un mercado de competencia imperfecta» (p. 135): gobiernos, monopolios, oligopolios, multinacionales, patronales y sindicatos. La objeción pertenece a la tradición de los «precios administrados» (Means, Galbraith, Kaldor) y de las políticas de rentas, como los Pactos de la Moncloa. Friedman respondía que el poder de monopolio explica precios relativos altos, pero no una subida continua de todos los precios. El desacuerdo de fondo es causal y consiste en saber si la cantidad de dinero es exógena, es decir, si la decide el banco central, o si se acomoda a los salarios y márgenes ya fijados, como sostiene la tesis del dinero endógeno. La inestabilidad de la velocidad de circulación en los años ochenta, que llevó a abandonar los objetivos monetarios, da en parte la razón a Trevijano. El modelo interactivo de esta doctrina enlaza las dos relaciones: la fijación de precios por margen y la ecuación cuantitativa.',w:'fri'}
+];
+const W={
+ lib:()=>`<div class="wg"><div class="note">Cadena deductiva de la ortodoxia</div><div class="res" style="font-size:22px">A1 + A2 ⟹ P1 ⟹ no intervenir</div><p>Si el ahorro y la inversión se igualan por el tipo de interés y los salarios se ajustan, cualquier paro desaparece por sí solo. La intervención del Estado sería entonces innecesaria o perjudicial.</p><p class="note">Esta cadena reconstruye la doctrina tal como la presenta Trevijano, que la simplifica.</p><div class="res" style="font-size:22px">A3 ⟹ P2 ⟹ no redistribuir</div><p style="margin:0">Si el dinero rinde lo mismo al rico que al pobre, redistribuir no mejora el bienestar total y solo perturba el mercado.</p></div>`,
+ pig:()=>`<div class="wg"><div class="note">Ejemplo numérico con utilidad logarítmica, u(y) = ln y, una función habitual para ilustrar el argumento.</div>${rg('pp','Renta del pobre, y<sub>p</sub>',5,150,5,20)}${rg('pr','Renta del rico, y<sub>r</sub>',10,300,10,100)}${rg('pd','Transferencia del rico al pobre, δ',0,50,1,10)}<div class="res" id="pres"></div><p id="ptxt" style="margin:0"></p></div>`,
+ key:()=>`<div class="wg"><div class="note">Modelo renta-gasto simplificado, sin impuestos ni importaciones. Con ellos el multiplicador es menor, y las estimaciones empíricas suelen situarlo entre 0,5 y 2.</div>${rg('kc','Propensión marginal a consumir, c',0.5,0.8,0.05,0.6)}${rg('kg','Gasto público adicional, ΔG',0,60,5,20)}${rg('kb','Brecha hasta el pleno empleo',0,200,10,100)}<div class="res" id="kres"></div><div class="meter"><span>Brecha</span><div class="track"><div class="bar" id="kbb" style="background:var(--mute)"></div></div></div><div class="meter"><span>ΔY</span><div class="track"><div class="bar" id="kyb"></div></div></div><p id="ktxt" style="margin:0"></p></div>`,
+ fri:()=>`<div class="wg"><div class="note">El modelo presenta los dos lados del dilema en tasas de variación (%). Las dos relaciones se cumplen a la vez: la primera fija la inflación a partir de los costes, y la segunda indica cuánto puede crecer la producción con esa inflación.</div><div class="wsub" style="margin-top:6px;border:0;padding:0">1. Los precios se fijan por margen sobre costes: P = (1 + μ) · W / A, donde W es el salario, A la productividad y μ el margen</div>${rg('fw','Subida de salarios nominales',0,20,1,8,' %')}${rg('fa','Crecimiento de la productividad',0,5,0.5,2,' %')}${rg('fu','Aumento del margen de las empresas',-3,5,0.5,1,' %')}<div class="res" id="fres2"></div><div class="wsub">2. La ecuación cuantitativa determina el crecimiento real compatible: ΔY/Y = ΔM/M + ΔV/V − π</div>${rg('fm','Crecimiento del dinero, ΔM/M',0,20,1,10,' %')}${rg('fv','Variación de la velocidad, ΔV/V',-5,5,1,0,' %')}<div class="res" id="fres"></div><p id="ftxt" style="margin:0"></p></div>`
+};
+const val=id=>+document.getElementById(id).value;
+const setO=(id,t)=>{const o=document.getElementById(id+'-o');if(o)o.textContent=t};
+function upd(){
+ const d=DOC[curD];
+ if(d.w==='pig'){let yp=val('pp'),yr=val('pr'),dl=Math.min(val('pd'),yr-1);setO('pp',yp);setO('pr',yr);setO('pd',dl);
+  const dw=Math.log(yp+dl)+Math.log(yr-dl)-Math.log(yp)-Math.log(yr);
+  document.getElementById('pres').textContent='ΔW = '+(dw>=0?'+':'')+fmt(dw,3);
+  document.getElementById('ptxt').textContent=`La utilidad marginal del pobre vale ${fmt(1/yp,3)} y la del rico ${fmt(1/yr,3)}. `+(dl===0?'Sin transferencia, el bienestar no cambia.':dw>0?`La transferencia aumenta el bienestar total, porque es menor que la diferencia de rentas (${yr-yp}). El máximo se alcanza con δ = ${fmt((yr-yp)/2,1)}.`:'La transferencia reduce el bienestar total, porque supera la diferencia inicial de rentas.');}
+ if(d.w==='key'){const c=val('kc'),g=val('kg'),gap=val('kb');setO('kc',fmt(c,2));setO('kg',g);setO('kb',gap);
+  const k=1/(1-c),dy=Math.round(k*g*10)/10,mx=Math.max(gap,dy,1);
+  document.getElementById('kres').innerHTML='<span style="margin-right:1.2em">k = '+fmt(k,1)+'</span><span>ΔY = '+fmt(dy,0)+'</span>';
+  document.getElementById('kbb').style.width=(gap/mx*100)+'%';document.getElementById('kyb').style.width=(dy/mx*100)+'%';
+  document.getElementById('ktxt').textContent=`Con c = ${fmt(c,2)}, el multiplicador vale ${fmt(k,1)} y un gasto adicional de ${g} eleva la renta en ${fmt(dy,0)}. `+(dy>gap?`La brecha queda cubierta y sobran ${fmt(dy-gap,0)} unidades de demanda, que ya no crean empleo sino inflación: es el puente hacia los años setenta.`:dy===gap?'La brecha queda cubierta exactamente y la economía alcanza el pleno empleo.':`Todavía faltan ${fmt(gap-dy,0)} unidades para el pleno empleo.`);}
+ if(d.w==='fri'){const m=val('fm'),v=val('fv'),w=val('fw'),a=val('fa'),u=val('fu');
+  [['fm',m,0],['fv',v,0],['fw',w,0],['fa',a,1],['fu',u,1]].forEach(([i,x,dd])=>setO(i,fmt(x,dd)+' %'));
+  const pc=w-a+u,g=m+v-pc;
+  document.getElementById('fres2').textContent='π ≈ '+fmt(pc,1)+' %';
+  document.getElementById('fres').textContent='ΔY/Y ≈ '+(g>=0?'+':'')+fmt(g,1)+' %';
+  document.getElementById('ftxt').textContent=g<0?'Si el banco central no acomoda esa inflación de costes con más dinero, la producción cae: hay inflación y paro a la vez, es decir, estanflación. Acomodarla, en cambio, perpetúa la inflación. Ese es el dilema real entre Friedman y la objeción de Trevijano.':'Con este crecimiento del dinero, la inflación de costes queda acomodada y la producción puede crecer. Si el banco central restringe el dinero sin que cambien salarios y márgenes, el ajuste recae sobre la producción y el empleo.';}
+}
+let curD=0;
+const dtabs=document.getElementById('dtabs'),docEl=document.getElementById('doc');
+dtabs.innerHTML=DOC.map((d,i)=>`<button id="dt-${d.k}" data-i="${i}" aria-pressed="false">${d.n}</button>`).join('');
+const li=(a,cls)=>`<ol class="ax ${cls}">${a.map(x=>`<li><span class="id">${x[0]}</span><span>${x[1]}${x[2]?`<span class="eq">${x[2]}</span>`:''}</span></li>`).join('')}</ol>`;
+function docShow(i){curD=i;const d=DOC[i];dtabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
+ docEl.innerHTML=`<div class="doc"><div><span class="auth">${d.who}</span><h3>Supuestos</h3>${li(d.ax,'')}<h3>Proposiciones</h3>${li(d.pr,'pr')}<div class="pol">${d.pol}</div><h3>Notación</h3><dl class="nt">${d.no.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl></div><div>${W[d.w]()}<div class="tre"><h3>Qué retiene o critica Trevijano</h3><p>${d.tre}</p></div></div></div>`;
+ if(d.w!=='lib')upd();}
+dtabs.addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)docShow(+b.dataset.i)});
+docEl.addEventListener('input',upd);
+docShow(2);
+
+
+const BL=[
+ {k:'b68',y:'1968',n:'La reacción cultural (pp. 131–134)',t:'Según Trevijano, los hijos de la riqueza se sublevaron contra el ideal que había forjado la pobreza de sus padres: producir. El texto define el 68 como «una crisis cultural del sentido de la economía productiva» (p. 132), una crisis que dio prioridad a las libertades civiles sobre la libertad política (p. 133). Trevijano relata, como testimonio propio, que en marzo de 1968 presentó a Servan-Schreiber en el hotel Meliá-Princesa de Madrid ante más de dos mil personas que gritaron «¡LIBERTAD!»; conviene matizar que fuera «la primera vez que se criticó en público a la dictadura», pues hubo protestas públicas en 1956, 1962 y 1966. Concluye que «las rebeliones de 1968 transformaron la idea democrática en sentido neoliberal» (p. 134).',hit:'base'},
+ {k:'b73',y:'1973',n:'El segundo atentado: la energía (p. 135)',t:'Los países árabes recuperaron el control del petróleo y volvieron a vincular la energía a la propiedad territorial. El texto menciona a continuación el crecimiento cero del Club de Roma, que habría hecho imposible sostener el Estado de bienestar con una renta estancada. Ese informe, <i>Los límites del crecimiento</i>, se publicó en 1972, un año antes de la crisis del petróleo.',hit:'L'},
+ {k:'bmon',y:'1979–92',n:'El golpe decisivo: el monetarismo (p. 135)',t:'Friedman atribuyó la inflación al crecimiento de la masa monetaria. Según Trevijano, de esa doctrina se sigue que basta con entregar la política económica a banqueros autónomos, que ganan con tipos de interés altos y con una prohibición constitucional del déficit. Trevijano concluye que ese programa es «exactamente el Tratado de la Unión Europea de Maastricht» (p. 135). Conviene precisar que Friedman no defendía la independencia de los bancos centrales y que Maastricht limitó el déficit sin prohibirlo (secciones 2.3 y 3.3).',hit:'R'}
+];
+const hit={};
+const bl=document.getElementById('bl'),ts=document.getElementById('tsvg');
+bl.innerHTML=BL.map((b,i)=>`<div class="bli"><button id="${b.k}" data-i="${i}" aria-pressed="false" aria-describedby="${b.k}-t"><span class="y">${b.y}</span><b>${b.n}</b></button><p class="t" id="${b.k}-t">${b.t}</p></div>`).join('')+'<button class="reset" id="breset">Reconstruir el edificio</button>';
+function crack(x,y,h,seed){let s=seed,d=`M${x} ${y}`,cx=x,cy=y;for(let i=0;i<6;i++){s=s*16807%2147483647;cx+=((s%100)/100-0.5)*14;cy+=h/6;d+=`L${cx.toFixed(1)} ${cy.toFixed(1)}`}return `<path d="${d}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`}
+function drawT(){
+ const W=ts.clientWidth,H=ts.clientHeight;if(!W||!H)return;
+ const n=W<520,m=Math.max(16,W*0.08),bw=W-2*m,baseY=H-58,pillH=H*0.42,roofY=baseY-pillH,pw=Math.max(92,Math.min(120,bw*0.26));
+ const lx=m+bw*0.22-pw/2,rx=m+bw*0.78-pw/2,all=hit.base&&hit.L&&hit.R;
+ const tilt=all?7:(hit.L&&!hit.R?-3:(hit.R&&!hit.L?3:0));
+ const pill=(x,label,sub,broken,seed)=>`<rect x="${x}" y="${roofY}" width="${pw}" height="${pillH}" fill="var(--bg)" stroke="var(--sl)" stroke-width="2" ${broken?'stroke-dasharray="6 4" opacity=".8"':''}/>
+  ${broken?crack(x+pw*0.5,roofY,pillH,seed):''}
+  <text x="${x+pw/2}" y="${roofY+pillH/2-6}" text-anchor="middle" font-size="${n?13:15}" font-weight="600" fill="var(--sl)">${label}</text>
+  <text x="${x+pw/2}" y="${roofY+pillH/2+14}" text-anchor="middle" font-size="13" fill="var(--mute)">${sub}</text>`;
+ ts.innerHTML=`<g transform="rotate(${tilt} ${W/2} ${roofY})"><path d="M${m-8} ${roofY}L${W/2} ${roofY-H*0.17}L${W-m+8} ${roofY}Z" fill="${all?'none':'var(--slf)'}" ${all?'stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 4"':''}/>
+ <text x="${W/2}" y="${roofY-14}" text-anchor="middle" font-size="${n?14:17}" font-weight="600" fill="${all?'var(--ink)':'#fff'}" style="stroke:none">Estado de bienestar</text></g>
+ ${pill(lx,'Redistribuir','Pigou',hit.L,7)}
+ ${pill(rx,'Déficit','Keynes',hit.R,11)}
+ <rect x="${m-8}" y="${baseY}" width="${bw+16}" height="26" fill="${hit.base?'var(--mute)':'var(--ink)'}"/>
+ ${hit.base?crack(W*0.35,baseY,26,3)+crack(W*0.62,baseY,26,5):''}
+ <text x="${W/2}" y="${baseY+52}" text-anchor="middle" font-size="13" fill="var(--mute)">Base: la ética de la producción</text>
+ ${all?`<text x="${W/2}" y="${roofY-H*0.17-12}" text-anchor="middle" font-size="15" font-weight="600" fill="var(--red)">El mercado vuelve a vencer al Estado</text>`:''}`;
+}
+bl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+ if(b.id==='breset'){for(const k in hit)delete hit[k];bl.querySelectorAll('button[data-i]').forEach(x=>x.setAttribute('aria-pressed','false'));drawT();return}
+ const o=BL[+b.dataset.i],on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on?'true':'false');hit[o.hit]=on;drawT();});
+const roT=new ResizeObserver(drawT);roT.observe(ts);
+const tocA=[...document.querySelectorAll('.toc a')];
+if('IntersectionObserver' in window){
+const ioT=new IntersectionObserver(es=>{for(const en of es){if(en.isIntersecting){tocA.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false'))}}},{rootMargin:'-30% 0px -60% 0px'});
+tocA.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)ioT.observe(s)});
+}
+}
+</script>
+</body>
+</html>
