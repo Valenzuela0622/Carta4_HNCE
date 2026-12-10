@@ -1144,6 +1144,13 @@ renderLev();
 
 const fmt=(x,d=1)=>Number(x).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
 const rg=(id,l,min,max,st,v,u='')=>`<div class="rg"><label for="${id}">${l}</label><input type="range" id="${id}" min="${min}" max="${max}" step="${st}" value="${v}"><output id="${id}-o" data-u="${u}"></output></div>`;
+/* RETRATOS OPCIONALES. Para mostrar un retrato, pega en "src" la dirección de la imagen
+   (en Wikimedia Commons: cambia "wiki/File:" por "wiki/Special:FilePath/" y añade "?width=480" al final),
+   en "pagina" la dirección de su ficha y en "credito" el autor y la licencia. Si "src" está vacío, no se muestra nada. */
+const RETRATOS={
+ key:{src:'',pagina:'',pie:'John Maynard Keynes.',credito:''},
+ fri:{src:'',pagina:'',pie:'Milton Friedman.',credito:''}
+};
 const DOC=[
  {k:'lib',n:'Ortodoxia liberal',who:'Economía clásica y neoclásica, tal como Trevijano la caracteriza.',
   ax:[['A1','Los precios y los salarios son flexibles. Si en un mercado la oferta supera a la demanda, el precio baja; si la demanda supera a la oferta, sube. Cada mercado tiende así a vaciarse, es decir, a un precio p* en el que la cantidad ofrecida coincide con la demandada. En el mercado de trabajo, ese precio es el salario real, y el vaciado significa que todo el que quiere trabajar a ese salario encuentra empleo.','O(p*) = D(p*),   Oᴸ(w/P) = Dᴸ(w/P)'],['A2','El tipo de interés es el precio que equilibra el ahorro y la inversión. Un interés más alto premia el ahorro y encarece el crédito, de modo que el ahorro aumenta y la inversión disminuye cuando sube r. Existe, por tanto, un tipo r* al que todo lo que se ahorra se invierte. De aquí procede la ley de Say: en conjunto no puede faltar demanda, porque lo que no se consume se invierte.','S(r*) = I(r*),   S′(r) > 0,   I′(r) < 0'],['A3','La utilidad marginal del dinero es constante: un euro adicional satisface lo mismo al rico que al pobre. Según Trevijano, así razonaban los economistas de la época (p. 130); Marshall, en realidad, solo la suponía constante como simplificación para gastos pequeños.','u′(y) = constante']],
@@ -1201,7 +1208,7 @@ const dtabs=document.getElementById('dtabs'),docEl=document.getElementById('doc'
 dtabs.innerHTML=DOC.map((d,i)=>`<button id="dt-${d.k}" data-i="${i}" aria-pressed="false">${d.n}</button>`).join('');
 const li=(a,cls)=>`<ol class="ax ${cls}">${a.map(x=>`<li><span class="id">${x[0]}</span><span>${x[1]}${x[2]?`<span class="eq">${x[2]}</span>`:''}</span></li>`).join('')}</ol>`;
 function docShow(i){curD=i;const d=DOC[i];dtabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
- docEl.innerHTML=`<div class="doc"><div><span class="auth">${d.who}</span><h3>Supuestos</h3>${li(d.ax,'')}<h3>Proposiciones</h3>${li(d.pr,'pr')}<div class="pol">${d.pol}</div><h3>Notación</h3><dl class="nt">${d.no.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl></div><div>${W[d.w]()}<div class="tre"><h3>Qué retiene o critica Trevijano</h3><p>${d.tre}</p></div></div></div>`;
+ docEl.innerHTML=`<div class="doc"><div><span class="auth">${d.who}</span><h3>Supuestos</h3>${li(d.ax,'')}<h3>Proposiciones</h3>${li(d.pr,'pr')}<div class="pol">${d.pol}</div><h3>Notación</h3><dl class="nt">${d.no.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl></div><div>${W[d.w]()}<div class="tre"><h3>Qué retiene o critica Trevijano</h3><p>${d.tre}</p></div>${RETRATOS[d.k]&&RETRATOS[d.k].src?`<figure class="efig" style="max-width:240px"><img class="ext" src="${RETRATOS[d.k].src}" alt="${RETRATOS[d.k].pie}" loading="lazy"><figcaption>${RETRATOS[d.k].pie} <a href="${RETRATOS[d.k].pagina}">${RETRATOS[d.k].credito}</a></figcaption></figure>`:''}</div></div>`;extFig(docEl);
  if(d.w!=='lib')upd();}
 dtabs.addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)docShow(+b.dataset.i)});
 docEl.addEventListener('input',upd);
