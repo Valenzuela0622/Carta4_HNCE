@@ -9,3 +9,5 @@ Las citas entre comillas angulares con indicación de página reproducen literal
 ## Licencia
 
 © 2026 Javier Valenzuela Reina. El texto, los esquemas y el código de esta guía se publican con la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es); el texto completo está en el archivo `LICENSE`. La licencia no se aplica a las citas del libro de Antonio García-Trevijano, cuyos derechos corresponden a sus titulares, ni a los materiales de terceros enlazados desde la página.
+
+Las imágenes proceden de Wikimedia Commons, se enlazan desde sus servidores y conservan sus propias licencias (dominio público o CC BY-SA 3.0), que se indican al pie de cada una; no están cubiertas por la licencia de esta guía.
