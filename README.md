@@ -1,10 +1,10 @@
 # Trevijano contra la autodeterminación: la nación, el mercado y el Estado
 
-Guía de estudio interactiva para el comentario de un fragmento de Antonio García-Trevijano (pp. 125–158) sobre la autodeterminación de Cataluña y el País Vasco y sobre la economía política del Estado.
+Guía de estudio interactiva para el comentario de la Cuarta carta, «A la juventud no nacionalista» (pp. 125–159), de *Del hecho nacional a la conciencia de España o El discurso de la República* (Temas de Hoy, 1994), de Antonio García-Trevijano. La guía sitúa la carta en el conjunto de la primera parte del libro y trata la autodeterminación de Cataluña y el País Vasco y la economía política del Estado.
 
 La página es un único archivo autocontenido, `index.html`, que puede abrirse directamente en el navegador.
 
-Las citas entre comillas angulares con indicación de página reproducen literalmente el fragmento de Antonio García-Trevijano y se incluyen con fines de estudio y comentario.
+Las citas entre comillas angulares con indicación de página reproducen literalmente el libro de Antonio García-Trevijano y se incluyen con fines de estudio y comentario.
 
 ## Licencia
 
