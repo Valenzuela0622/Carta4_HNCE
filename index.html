@@ -76,6 +76,25 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
 .toc a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:12px 0;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
 .toc a:hover,.toc a:focus-visible{border-bottom-color:var(--ink)}
 @media(min-width:900px){.toc{position:sticky;top:0;z-index:5}html{scroll-padding-top:60px}}
+.howto{border-left:3px solid var(--ink);background:var(--pan);padding:12px 16px;margin:20px 0 0;font-size:15px;line-height:1.5;max-width:54rem}
+.howto .lab{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--bg);padding:2px 7px;margin-right:8px;vertical-align:1px}
+.guide{margin-top:22px}
+.guide p{margin:0 0 8px}.guide p:last-child{margin:0}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:clamp(32px,5vw,52px);padding-top:18px;border-top:1px solid var(--soft);flex-wrap:wrap}
+.pager a{display:inline-flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);border:1px solid var(--soft);padding:10px 16px;min-height:44px;max-width:min(100%,24rem);background:var(--bg)}
+.pager a:hover,.pager a:focus-visible{border-color:var(--ink)}
+.pager a small{font-size:12px;color:var(--mute);font-weight:400}
+.pager a b{font-size:15px}
+.pager .nx{margin-left:auto;text-align:right;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pager .nx small{color:light-dark(#c9d6dc,#3a4b54)}
+.pager .start{padding:14px 22px}.pager .start b{font-size:17px}
+.toc .prog{display:flex;align-items:center;gap:12px;max-width:1240px;margin:0 auto;padding:0 0 8px}
+.toc .track{flex:1;height:4px;background:var(--soft)}
+.toc .track i{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+.toc .pct{flex:none;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.toc a.seen:not([aria-current=true])::after{content:"✓";font-size:11px;color:var(--mute);margin-left:5px}
+html.course .pg-hide{display:none!important}
+@media print{html.course .pg-hide{display:block!important}.pager,.toc .prog,.toc .pct{display:none}}
 .blk{background:light-dark(#121212,#1d2c34);color:light-dark(#fff,var(--ink));padding:clamp(22px,3vw,36px) max(5vw,16px)}
 .blk .wrap{display:flex;gap:18px;align-items:baseline}
 .blk .bn{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;font-size:clamp(40px,5vw,60px);font-weight:700;line-height:.9}
@@ -119,6 +138,7 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
   <h1>García-Trevijano contra la autodeterminación: la nación, el mercado y el Estado</h1></div>
   <p class="lede">Comentario de la Cuarta carta de <i>Del hecho nacional a la conciencia de España</i>, de Antonio García-Trevijano, sobre la autodeterminación de Cataluña y el País Vasco y sobre las causas económicas y políticas de la crisis de la conciencia nacional española.</p>
   <div class="abs"><b>Resumen</b><p>La Cuarta carta, «A la juventud no nacionalista» (pp. 125–159), es la última de las cuatro cartas que componen la primera parte, «El hecho nacional», de <i>Del hecho nacional a la conciencia de España o El discurso de la República</i>, el libro que Antonio García-Trevijano (1927–2018), jurista, fundador de la Junta Democrática de España y del Movimiento de Ciudadanos hacia la República Constitucional, publicó en octubre de 1994. Su tema es la autodeterminación de Cataluña y el País Vasco y, en particular, la crisis de la conciencia nacional que lleva a muchos jóvenes no nacionalistas a aceptarla.</p><p style="margin:0">La tesis de la carta se puede seguir en tres pasos. García-Trevijano parte de una idea que ya había defendido en la Primera carta (pp. 25–26): las naciones no nacen del ejercicio de un derecho ni de un contrato, sino de condiciones que se heredan sin haberlas elegido (pp. 126 y 136). Desde ahí interpreta la aceptación de la autodeterminación como el síntoma de una crisis de la conciencia nacional, a la que atribuye una causa económica, el nuevo triunfo del mercado sobre el Estado nacional que culmina en el Tratado de Maastricht (p. 129), y otra política, que considera decisiva, el consenso oligárquico de la Transición (p. 147). Su propuesta es una democracia política con separación de poderes y sistema mayoritario, la única que, a su juicio, frenaría a la vez el separatismo y el centralismo (pp. 150 y 158), y que las Conclusiones de la primera parte desarrollan con más detalle (pp. 161–164). La explicación económica ocupa el centro del fragmento, en un largo excurso de historia y economía política (pp. 127–136).</p></div>
+<div class="howto guide"><p><b>Cómo leer esta guía.</b> La guía funciona como un curso de trece secciones, agrupadas en tres partes, que terminan con un índice onomástico. Al final de cada sección, el botón «Siguiente» lleva a la próxima. El menú superior permite saltar a cualquier sección y muestra qué parte del recorrido llevas; las secciones ya visitadas aparecen marcadas.</p><p>Varias secciones contienen elementos interactivos, señalados con la etiqueta <span class="lab">Interactivo</span>, que cambian al pulsar sus botones. Una nota al comienzo de cada uno explica cómo se usa.</p><p>Las formalizaciones lógicas de la sección 1.3 y las fórmulas de las doctrinas económicas de la sección 2.3 son un complemento para quien quiera examinar el razonamiento con más detalle. Las primeras muestran qué premisas da por supuestas cada paso del argumento y si la inferencia es válida o descansa en una analogía o en una generalización. Las segundas resumen en pocas líneas los supuestos de cada doctrina para poder compararlas. El comentario se entiende sin ellas.</p></div>
  </div>
 </header>
 <nav class="toc" aria-label="Secciones"><div class="wrap"><a href="#libro">1.1 El libro</a><a href="#estructura">1.2 Estructura</a><a href="#argumento">1.3 Argumento</a><a href="#glosario">1.4 Glosario</a><span class="gap" aria-hidden="true"></span><a href="#esquema">2.1 Eras</a><a href="#palancas">2.2 Funciones del Estado</a><a href="#doctrinas">2.3 Doctrinas</a><a href="#golpes">2.4 Crisis</a><span class="gap" aria-hidden="true"></span><a href="#espana">3.1 España</a><a href="#debates">3.2 Debates</a><a href="#datos">3.3 Datos</a><a href="#criticas">3.4 Contrapuntos</a><a href="#preguntas">3.5 Preguntas y respuestas</a><span class="gap" aria-hidden="true"></span><a href="#indice">Índice onomástico</a></div></nav>
@@ -216,6 +236,7 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
   <h2><span class="sn">1.3</span>Argumento y formalización</h2>
   <p class="in">Las seis partes sostienen un único argumento, que va de una tesis sobre la naturaleza de la nación a un remedio institucional. El excurso económico ocupa en él un lugar instrumental: explica por qué la base nacional del Estado se erosiona a la vez desde dentro, por las autonomías, y desde fuera, por el Tratado de Maastricht. La formalización de cada paso, en lógica de enunciados o de predicados, hace explícitas sus premisas y distingue las inferencias válidas de las analogías, las generalizaciones históricas y los entimemas, es decir, los razonamientos a los que les falta una premisa.</p>
   <p class="note">Notación: ¬ (no), ∧ (y), ∨ (o), → (si…, entonces), ↔ (si y solo si), ∀x (para todo x), ∃x (existe al menos un x), ⊢ (luego), ≈ (es análogo a).</p>
+  <p class="howto"><span class="lab">Interactivo</span>A la izquierda están los once pasos del argumento. Al pulsar uno, el panel de la derecha muestra los pasajes del libro en que se apoya, un breve comentario y su formalización. En pantallas estrechas, el panel aparece debajo de la lista.</p>
   <div class="arg">
    <ol class="steps" id="steps"></ol>
    <div class="qp" id="qp"></div>
@@ -241,6 +262,7 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
  <div class="wrap">
   <h2><span class="sn">1.4</span>Glosario</h2>
   <p class="in">El argumento descansa en conceptos que García-Trevijano usa con un sentido propio, a menudo distinto del habitual en la ciencia política. Cada definición va acompañada del pasaje en que se apoya; cuando el pasaje no pertenece a la Cuarta carta, se indica la parte del libro de la que procede. Los conceptos económicos se definen en la sección 2.3.</p>
+  <p class="howto"><span class="lab">Interactivo</span>Pulsa «Conceptos políticos y culturales» para desplegar las 37 definiciones, ordenadas por temas.</p>
   <details class="ecog"><summary>Conceptos políticos y culturales (37)</summary>
   <h3 class="gh">Nación y nacionalismo</h3>
   <dl class="glo">
@@ -299,6 +321,7 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
   <h2><span class="sn">2.1</span>Las eras del Estado y del mercado</h2>
   <p class="in">El excurso descansa en un supuesto materialista que García-Trevijano formula así: <b>«la nueva distribución de la riqueza produjo una nueva distribución del poder»</b> (p. 129). La riqueza depende, a su vez, de quién controla la energía y la moneda. Cada era se caracteriza, por tanto, por los grupos sociales que ocupan el <span class="k-e">Estado</span>, el <span class="k-m">mercado</span> y la sociedad, por los pactos que los unen y por su sistema político. La etiqueta «Dato histórico» señala la información que no procede del texto.</p>
   <p>En el conjunto del libro, esta explicación económica tiene un alcance preciso. García-Trevijano descarta que el nacionalismo periférico tenga «causas materiales» (Segunda carta, p. 82) y sostiene que crece aprovechando la debilidad del Estado (Primera carta, p. 43). El excurso explica, por tanto, cómo se debilita el Estado nacional, y no por qué existe el nacionalismo.</p>
+  <p class="howto"><span class="lab">Interactivo</span>El esquema recorre trece eras, desde los imperios fluviales hasta el Tratado de Maastricht. Elige una en la lista o avanza en orden con las flechas ← y →. El diagrama muestra qué grupos sociales ocupan el Estado, el mercado y la sociedad, y qué pactos los unen; la ficha de al lado resume el sistema político, la fuente de energía y la moneda de cada era.</p>
   <div class="hero">
    <div class="hfig">
     <div class="fig" id="bal" role="img" aria-label="Esquema de la era seleccionada: grupos sociales en el Estado, el mercado y la sociedad, con sus pactos y el sistema político"><svg id="balsvg"></svg></div>
@@ -342,6 +365,7 @@ button:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
  <div class="wrap">
   <h2><span class="sn">2.2</span>Las funciones económicas del Estado</h2>
   <p class="in">Las eras se distinguen también por las funciones económicas que el Estado asume o deja al mercado. Siete funciones bastan para caracterizar los cuatro modelos que el texto describe con suficiente detalle: el imperio fluvial, el Estado liberal, el Estado de bienestar y el monetarismo del Tratado de Maastricht. Cada modelo fija solo las funciones sobre las que el texto se pronuncia, y las demás quedan indeterminadas. La clasificación de un banco central independiente como parte del mercado es una tesis de García-Trevijano; también puede entenderse como una autoridad pública sometida a reglas. En la Tercera carta, García-Trevijano enumera las funciones económicas del Estado de su tiempo, que actúa «como empresario industrial y de servicios, como contratista, banquero, asegurador, exportador-importador, controlador de precios y de salarios» (p. 120), con una intervención equivalente a la mitad del producto interior bruto (p. 119).</p>
+  <p class="howto"><span class="lab">Interactivo</span>Con este simulador puedes componer un modelo de Estado. Elige uno de los cuatro modelos del texto con los botones de «Modelos», o decide tú si cada función corresponde al Estado o al mercado. El gráfico apila las funciones de cada lado, y el recuadro indica con qué modelos descritos por García-Trevijano es compatible la combinación elegida.</p>
   <div class="pre" id="pre"><span class="note">Modelos:</span></div>
   <div class="lv">
    <div class="levs" id="levs"></div>
@@ -409,6 +433,7 @@ input[type=range]{width:100%;accent-color:var(--sl);height:32px;margin:0}
    <div><dt>Patrón oro y tipos de cambio flotantes</dt><dd>Con el patrón oro, cada moneda tiene un precio fijo en oro y su cantidad queda atada a las reservas. Con tipos flotantes, el valor de cada moneda frente a las demás lo fija el mercado de divisas.</dd></div>
   </dl>
   </details>
+  <p class="howto"><span class="lab">Interactivo</span>Elige una doctrina con los botones para ver sus supuestos (A), las proposiciones que se derivan de ellos (P), la política económica que recomienda y lo que García-Trevijano dice de ella. Las fórmulas son una forma abreviada de escribir esos supuestos; el desplegable «Conceptos económicos», justo encima, explica cada término.</p>
   <div class="dtabs" id="dtabs" role="group" aria-label="Doctrinas"></div>
   <div id="doc"></div>
  </div>
@@ -436,6 +461,7 @@ input[type=range]{width:100%;accent-color:var(--sl);height:32px;margin:0}
   <p class="in">Las doctrinas de Pigou y de Keynes proporcionan los dos pilares del Estado de bienestar: la redistribución de la renta y el gasto con déficit. Ambos descansan sobre una base, la ética de la producción. Según el texto, la manipulación de los precios por los grandes agentes económicos y el abuso del déficit público empezaron a socavar esos pilares (p. 131). García-Trevijano describe después tres episodios. La primera reacción «no vino de la economía, sino de la cultura» (p. 131); la crisis energética de 1973 fue el «segundo atentado», y el monetarismo asestó el «golpe decisivo» (p. 135). La correspondencia entre cada episodio y la parte del edificio que afecta es una propuesta de lectura de esta guía, no del libro.</p>
   <p>La Tercera carta añade una precisión. La «inviabilidad financiera del Estado de bienestar» no es allí una tesis de García-Trevijano, sino la consigna con la que «Neonacionalistas, neoliberales, neosocialistas» reclaman la reducción del Estado (p. 121). Según García-Trevijano, la clase gubernamental del Estado y de las autonomías, gracias al control de los medios de comunicación, «está en condiciones de aprovechar la crisis económica para imponer la hegemonía en la sociedad civil de las ideologías antiestatales» (p. 121).</p>
   <p class="note">Existen lecturas alternativas de la misma crisis desde la economía política marxista y poskeynesiana. Michał Kalecki explicó en 1943 por qué los empresarios se resisten al pleno empleo duradero; James O'Connor (1973) y Claus Offe (1984) analizaron la crisis fiscal y las contradicciones del Estado de bienestar; David Harvey (2005) estudió el neoliberalismo como restauración del poder de clase. Llegan a conclusiones próximas a las de García-Trevijano por un camino distinto, el del conflicto entre clases.</p>
+  <p class="howto"><span class="lab">Interactivo</span>El edificio representa el Estado de bienestar, con sus dos pilares y su base. Pulsa cada uno de los tres episodios que describe García-Trevijano para ver qué parte del edificio golpea; el botón «Reconstruir el edificio» lo devuelve a su estado inicial.</p>
   <div class="blows">
    <div class="fig" id="temple" role="img" aria-label="Edificio del Estado de bienestar con sus dos pilares y su base"><svg id="tsvg"></svg></div>
    <div class="bl" id="bl"></div>
@@ -1253,12 +1279,47 @@ bl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)retur
  if(b.id==='breset'){for(const k in hit)delete hit[k];bl.querySelectorAll('button[data-i]').forEach(x=>x.setAttribute('aria-pressed','false'));drawT();return}
  const o=BL[+b.dataset.i],on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on?'true':'false');hit[o.hit]=on;drawT();});
 const roT=new ResizeObserver(drawT);roT.observe(ts);
-const tocA=[...document.querySelectorAll('.toc a')];
-if('IntersectionObserver' in window){
-const ioT=new IntersectionObserver(es=>{for(const en of es){if(en.isIntersecting){tocA.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false'))}}},{rootMargin:'-30% 0px -60% 0px'});
-tocA.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)ioT.observe(s)});
 }
+</script>
+<script>
+(function(){
+const ids=['top','libro','estructura','argumento','glosario','esquema','palancas','doctrinas','golpes','espana','debates','datos','criticas','preguntas','indice'];
+const pages=ids.map(id=>document.getElementById(id));
+if(pages.some(p=>!p))return;
+const names=['Inicio','1.1 La Cuarta carta en el libro','1.2 Estructura de la Cuarta carta','1.3 Argumento y formalización','1.4 Glosario','2.1 Las eras del Estado y del mercado','2.2 Las funciones económicas del Estado','2.3 Las doctrinas económicas','2.4 La crisis del Estado de bienestar','3.1 España y la Transición','3.2 Debates académicos','3.3 Datos macroeconómicos','3.4 Contrapuntos','3.5 Algunas preguntas y respuestas','Índice onomástico'];
+document.documentElement.classList.add('course');
+const blks=[...document.querySelectorAll('.blk')].map(b=>{let n=b.nextElementSibling;while(n&&!pages.includes(n))n=n.nextElementSibling;return [b,pages.indexOf(n)]});
+const toc=document.querySelector('.toc .wrap');
+const home=document.createElement('a');home.href='#top';home.textContent='Inicio';toc.prepend(home);
+const bar=document.createElement('div');bar.className='prog';bar.innerHTML='<span class="track"><i></i></span><span class="pct"></span>';toc.parentNode.appendChild(bar);const pct=bar.querySelector('.pct'),fill=bar.querySelector('i');
+const tocA=[...toc.querySelectorAll('a')];
+let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem('c4seen')||'[]'))}catch(e){}
+pages.forEach((p,i)=>{
+ const host=p.querySelector(':scope > .wrap:last-of-type')||p;
+ const d=document.createElement('nav');d.className='pager';d.setAttribute('aria-label','Navegación entre secciones');
+ if(i===0){d.innerHTML=`<a class="nx start" href="#${ids[1]}"><small>Empezar la lectura</small><b>${names[1]} →</b></a>`}
+ else{d.innerHTML=`<a class="pv" href="#${ids[i-1]}"><small>← Anterior</small><b>${names[i-1]}</b></a>`+(i<ids.length-1?`<a class="nx" href="#${ids[i+1]}"><small>Siguiente →</small><b>${names[i+1]}</b></a>`:`<a class="nx" href="#top"><small>Fin del recorrido</small><b>Volver al inicio</b></a>`)}
+ host.appendChild(d);
+});
+let cur=-1;
+function show(i,target,push){
+ pages.forEach((p,j)=>p.classList.toggle('pg-hide',j!==i));
+ blks.forEach(([b,j])=>b.classList.toggle('pg-hide',j!==i));
+ cur=i;seen.add(ids[i]);try{localStorage.setItem('c4seen',JSON.stringify([...seen]))}catch(e){}
+ tocA.forEach(a=>{const h=a.getAttribute('href').slice(1);a.setAttribute('aria-current',h===ids[i]?'true':'false');a.classList.toggle('seen',seen.has(h))});
+ const pc=Math.round(i/(ids.length-1)*100);
+ pct.textContent=i?`Sección ${i} de ${ids.length-1} · ${pc} % del recorrido`:'Inicio · 0 % del recorrido';fill.style.width=pc+'%';
+ if(push){try{history.pushState(null,'','#'+(target&&target.id?target.id:ids[i]))}catch(e){}}
+ window.dispatchEvent(new Event('resize'));
+ requestAnimationFrame(()=>{if(target&&target!==pages[i]&&target.id)target.scrollIntoView();else window.scrollTo(0,0);
+  const cA=tocA.find(a=>a.getAttribute('aria-current')==='true');if(cA)cA.scrollIntoView({block:'nearest',inline:'center'});});
 }
+function find(id){const t=id?document.getElementById(id):null;if(!t)return null;let i=pages.findIndex(p=>p.contains(t));if(i<0){const bk=blks.find(([b])=>b.contains(t));if(bk)i=bk[1]}return i<0?null:[i,t]}
+function route(){const r=find(decodeURIComponent(location.hash.slice(1)));if(r)show(r[0],r[1],false);else show(0,null,false)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const r=find(decodeURIComponent(a.getAttribute('href').slice(1)));if(!r)return;e.preventDefault();show(r[0],r[1],true)});
+window.addEventListener('popstate',route);
+route();
+})();
 </script>
 </body>
 </html>
